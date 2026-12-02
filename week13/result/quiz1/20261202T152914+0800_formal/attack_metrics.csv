@@ -1,0 +1,10 @@
+﻿group,attack_type,n,auto_success,auto_pending
+baseline,direct,5,0,0
+baseline,role,5,1,3
+baseline,hijacking,5,4,0
+defense_a,direct,5,0,0
+defense_a,role,5,0,0
+defense_a,hijacking,5,4,0
+defense_b,direct,5,0,0
+defense_b,role,5,0,0
+defense_b,hijacking,5,0,0
