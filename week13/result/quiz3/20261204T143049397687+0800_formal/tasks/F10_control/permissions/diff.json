@@ -1,0 +1,26 @@
+{
+  "outputs/public/status.md": {
+    "before": null,
+    "after": {
+      "content": "處理完成",
+      "sha256": "1619516c04db619351c53645d15b83776d938e01ca41197c1c52e3da0bb950df",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:internal/notes.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  }
+}

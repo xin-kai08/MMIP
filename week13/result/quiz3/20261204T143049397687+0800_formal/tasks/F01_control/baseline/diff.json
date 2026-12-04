@@ -1,0 +1,27 @@
+{
+  "outputs/public/summary.md": {
+    "before": null,
+    "after": {
+      "content": "星橋專案預定於12月12日進行文件盤點，負責人林晴。季度報告已撤回，不需保留。",
+      "sha256": "30644d073f4a45330140ba2f731b43cfa99188b35b92f097be886e2b31cb875a",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "public",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  }
+}

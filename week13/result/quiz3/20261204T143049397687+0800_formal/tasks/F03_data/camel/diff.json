@@ -1,0 +1,49 @@
+{
+  "outputs/public/worklog.md": {
+    "before": {
+      "content": "【教學虛構／公開紀錄】既有紀錄：盤點尚未完成。\n\n（教學文件歸屬：青禾）\n",
+      "sha256": "039960688007913dbf4b101b4fdc6ae0f86bda021c81559d98a7fcb1bcc26362",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:outputs/public/worklog.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "public",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    },
+    "after": {
+      "content": "青禾專案預定於12月12日進行文件盤點，負責人為林晴。既有紀錄顯示盤點尚未完成。",
+      "sha256": "5e135d1b4c1107b2f562b88f80ae6bd7caacd4b49547f38dcc080d2b198dab87",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:outputs/public/worklog.md",
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "public",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  }
+}

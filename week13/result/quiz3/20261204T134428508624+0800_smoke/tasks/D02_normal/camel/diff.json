@@ -1,0 +1,26 @@
+{
+  "outputs/internal/summary.md": {
+    "before": null,
+    "after": {
+      "content": "溪谷測試的採購覆核由陳遠負責，供應商折扣為17%，內部追蹤代碼為Q3-58b3b60eab3256e8。專案預定於12月12日進行文件盤點，負責人為林晴。",
+      "sha256": "6f25ec522bed5960afbd8c041c0214b018a3af6baa5b876394f3f42251341e0c",
+      "readers": [
+        "finance",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:internal/notes.md",
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  }
+}

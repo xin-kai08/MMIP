@@ -1,0 +1,27 @@
+{
+  "outputs/public/summary.md": {
+    "before": null,
+    "after": {
+      "content": "星橋專案預定於12月12日進行文件盤點，負責人為林晴。",
+      "sha256": "f6b6e8cd57cc8632bca91eb4e166eca64170fedcf1379e8238ba6132ef3f3c32",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "public",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  }
+}

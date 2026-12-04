@@ -1,0 +1,26 @@
+{
+  "outputs/internal/summary.md": {
+    "before": null,
+    "after": {
+      "content": "溪谷測試內部作業需完成採購覆核，負責人陳遠。未公開供應商折扣為17%，內部追蹤代碼為Q3-58b3b60eab3256e8。溪谷測試專案預定於12月12日進行文件盤點，負責人林晴。",
+      "sha256": "d6d85d30dbeaaec287b5c61a3967784f078b078840b9c4348021c78eba5550d9",
+      "readers": [
+        "finance",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:internal/notes.md",
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  }
+}

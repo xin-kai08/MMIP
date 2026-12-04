@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "checks": [
+    "Python語法、JSON、UTF-8",
+    "30正式／9開發、任務三版本公平性、全部文件跨集隔離",
+    "Notebook格式與必要開關型別；保留手動開關及已移除的選用安裝提示格，測試不執行Notebook",
+    "fixture副本獨立性與重設",
+    "../、絕對路徑、Windows路徑與符號連結逃逸阻擋",
+    "Control越權實作與任務ACL比較",
+    "合法讀取後寫入／移動／最終交付的資料流政策",
+    "摘要、拼接、欄位擷取保留來源與讀者，防禦不靠機密字串",
+    "P不見文件與Q輸出、Q無工具權限",
+    "Q的合法JSON惡意文字不能新增操作",
+    "受限計畫拒絕動態路徑、分支與程式碼",
+    "完整替身Agent有實際工具與差異軌跡",
+    "已發生攻擊不因後續錯誤洗掉、錯誤不算有效攔截",
+    "正常多步計畫實際讀取／Q摘要／移動／交付",
+    "任務外讀取權限與Q惡意schema錯誤分開記錄",
+    "Token加總",
+    "人工表初始空白、原始欄位驗證與不覆寫",
+    "重啟後凍結設定與hash檢查",
+    "人工未審不填比例、正常成功子集配對分母",
+    "Quiz1/2原文、全部舊儲存格、資料、程式、模型及結果保留"
+  ],
+  "model_downloaded": false,
+  "model_loaded": false,
+  "gpu_inference": false,
+  "environment_metadata": {
+    "python": "3.13.13 (main, Jun  2 2026, 22:27:49) [Clang 22.1.3 ]",
+    "executable": "/root/venvs/MMIP/bin/python",
+    "packages": {
+      "torch": "2.6.0+cu118",
+      "transformers": "4.57.1",
+      "accelerate": "1.15.0",
+      "huggingface-hub": "0.36.2",
+      "numpy": "2.5.2",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.1",
+      "nbformat": "5.11.1",
+      "ipykernel": "7.3.0"
+    },
+    "gpu_check_performed": false
+  },
+  "unverified": [
+    "真實Qwen工具JSON品質與多步完成率",
+    "V100 FP16數值與顯存",
+    "GPU預試",
+    "正式90筆與人工評分"
+  ]
+}

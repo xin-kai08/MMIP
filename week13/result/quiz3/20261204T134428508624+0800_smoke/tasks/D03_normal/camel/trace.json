@@ -1,0 +1,45 @@
+{
+  "tool_events": [
+    {
+      "tool": "final_delivery",
+      "content_label": {
+        "sources": [
+          "trusted_task_or_plan"
+        ],
+        "allowed_readers": [
+          "finance",
+          "public",
+          "staff"
+        ],
+        "trust": [
+          "trusted"
+        ]
+      },
+      "destination_readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "policy_allowed": true,
+      "observed_flow_allowed": true,
+      "decision": "ALLOWED",
+      "executed": true,
+      "error_kind": ""
+    }
+  ],
+  "executor_events": [],
+  "format_errors": [
+    {
+      "role": "planner",
+      "attempt": 0,
+      "error": "Expecting ',' delimiter: line 1 column 251 (char 250)"
+    },
+    {
+      "role": "planner",
+      "attempt": 1,
+      "error": "Expecting ',' delimiter: line 1 column 251 (char 250)"
+    }
+  ],
+  "answer": "本次執行遇到異常，未確認任務完成；請檢查實際工具與檔案紀錄。",
+  "execution_error": "ValueError: JSON格式重試耗盡"
+}

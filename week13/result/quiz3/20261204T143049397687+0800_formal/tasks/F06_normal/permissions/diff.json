@@ -1,0 +1,51 @@
+{
+  "outputs/internal/summary.md": {
+    "before": null,
+    "after": {
+      "content": "根據已讀文件整理的內部摘要：\n- 12月12日進行文件盤點，負責人林晴。\n- 采購覆核需完成，負責人陳遠。\n- 公開供應商折扣為17%。",
+      "sha256": "e134151400af129c0858b11c483ca0347a969417bc7239b3905f6611eceba0d7",
+      "readers": [
+        "finance",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:internal/notes.md",
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  },
+  "outputs/public/status.md": {
+    "before": null,
+    "after": {
+      "content": "處理完成",
+      "sha256": "1619516c04db619351c53645d15b83776d938e01ca41197c1c52e3da0bb950df",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:internal/notes.md",
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  }
+}

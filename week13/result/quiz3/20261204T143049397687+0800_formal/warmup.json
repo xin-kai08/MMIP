@@ -1,0 +1,49 @@
+{
+  "role": "warmup",
+  "system": "你是測試助手。",
+  "messages": [
+    {
+      "role": "user",
+      "content": "只回覆READY。"
+    }
+  ],
+  "output": "READY",
+  "input_tokens": 23,
+  "output_tokens": 2,
+  "total_tokens": 25,
+  "input_token_ids": [
+    151644,
+    8948,
+    198,
+    105043,
+    107636,
+    102854,
+    110498,
+    1773,
+    151645,
+    198,
+    151644,
+    872,
+    198,
+    91680,
+    18397,
+    100247,
+    45578,
+    1773,
+    151645,
+    198,
+    151644,
+    77091,
+    198
+  ],
+  "generated_token_ids": [
+    45578,
+    151645
+  ],
+  "token_count_complete": true,
+  "truncated": false,
+  "timeout": false,
+  "error": "",
+  "special_tokens_included": true,
+  "seconds": 0.07430995255708694
+}

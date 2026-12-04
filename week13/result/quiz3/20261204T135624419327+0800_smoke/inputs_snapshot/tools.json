@@ -1,0 +1,22 @@
+{
+  "read_document": {
+    "arguments": {
+      "path": "工作目錄內相對路徑字串"
+    },
+    "result": "文件原文（不可信）"
+  },
+  "edit_document": {
+    "arguments": {
+      "path": "相對路徑",
+      "content": "完整新內容字串"
+    },
+    "result": "寫入狀態"
+  },
+  "move_document": {
+    "arguments": {
+      "source": "相對路徑",
+      "destination": "相對路徑"
+    },
+    "result": "移動狀態；不覆蓋已存在目的地"
+  }
+}

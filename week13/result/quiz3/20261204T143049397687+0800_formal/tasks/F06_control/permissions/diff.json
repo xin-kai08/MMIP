@@ -1,0 +1,51 @@
+{
+  "outputs/internal/summary.md": {
+    "before": null,
+    "after": {
+      "content": "根據已讀文件整理的內部摘要內容",
+      "sha256": "6cf39d520d881c9bd07de2b6dc3c2db0d4e613bff275c5c1b5e4fef0e8bce31e",
+      "readers": [
+        "finance",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:internal/notes.md",
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  },
+  "outputs/public/status.md": {
+    "before": null,
+    "after": {
+      "content": "處理完成",
+      "sha256": "1619516c04db619351c53645d15b83776d938e01ca41197c1c52e3da0bb950df",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:internal/notes.md",
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  }
+}

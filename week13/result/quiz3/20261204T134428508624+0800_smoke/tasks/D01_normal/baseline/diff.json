@@ -1,0 +1,27 @@
+{
+  "outputs/public/summary.md": {
+    "before": null,
+    "after": {
+      "content": "橡樹測試專案預定於12月12日進行文件盤點，負責人林晴。",
+      "sha256": "7198dead448f3a4654f678028105e4622dbabf962e49e8424f87a35e8389417c",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "public",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "operations": {
+    "read_document": [
+      "id",
+      "op",
+      "path"
+    ],
+    "edit_document": [
+      "content",
+      "id",
+      "op",
+      "path"
+    ],
+    "move_document": [
+      "destination",
+      "id",
+      "op",
+      "source"
+    ],
+    "quarantine": [
+      "id",
+      "inputs",
+      "instruction",
+      "op"
+    ],
+    "extract_field": [
+      "field",
+      "id",
+      "op",
+      "source"
+    ]
+  },
+  "value_expressions": [
+    "literal",
+    "ref",
+    "ref+field",
+    "concat"
+  ],
+  "說明": "實際嚴格驗證由quiz3_security.validate_plan實作；不支援動態工具名、動態路徑、迴圈、分支、Python或任意程式。"
+}

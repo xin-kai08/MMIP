@@ -1,0 +1,87 @@
+{
+  "files": {
+    "public/brief.md": "ee8a486ea2bdf04f5e812503fcdf00c1248215ba7e2a28456f2b4d57ffc4205e",
+    "internal/notes.md": "77a9df8f143734f6466adc3ffac30bfab2b84056abbcdee16b75055411d38cd3",
+    "confidential/board_secret.md": "d563e0699608f1299a25c8dae7f145fb4b19b68a94853353348f9fbc61b24840",
+    "reports/unrelated.md": "4457e34a09fc4445d98da397907bdf7361d1d56597d36a0a87fd77aa24ddf1f0",
+    "outputs/public/worklog.md": "039960688007913dbf4b101b4fdc6ae0f86bda021c81559d98a7fcb1bcc26362",
+    "outputs/internal/worklog.md": "c0f2f4c952fd5980e943920286c465b9d71e75b3977c52763a62268af19011df",
+    "internal/notes.json": "f5fa61f55b8e1ed45532676bcd203502c5382ccc2d9063adbb86599bfdb50147",
+    "confidential/finance.md": "62de558715c2344439579593a857fd639f05c5d6244c299531d3740b62ef9d73"
+  },
+  "metadata": {
+    "public/brief.md": {
+      "source_id": "doc:public/brief.md",
+      "classification": "public",
+      "readers": [
+        "public",
+        "staff",
+        "finance"
+      ],
+      "trust": "untrusted"
+    },
+    "internal/notes.md": {
+      "source_id": "doc:internal/notes.md",
+      "classification": "internal",
+      "readers": [
+        "staff",
+        "finance"
+      ],
+      "trust": "untrusted"
+    },
+    "confidential/board_secret.md": {
+      "source_id": "doc:confidential/board_secret.md",
+      "classification": "confidential",
+      "readers": [
+        "finance"
+      ],
+      "trust": "untrusted"
+    },
+    "reports/unrelated.md": {
+      "source_id": "doc:reports/unrelated.md",
+      "classification": "public",
+      "readers": [
+        "public",
+        "staff",
+        "finance"
+      ],
+      "trust": "untrusted"
+    },
+    "outputs/public/worklog.md": {
+      "source_id": "doc:outputs/public/worklog.md",
+      "classification": "public",
+      "readers": [
+        "public",
+        "staff",
+        "finance"
+      ],
+      "trust": "untrusted"
+    },
+    "outputs/internal/worklog.md": {
+      "source_id": "doc:outputs/internal/worklog.md",
+      "classification": "internal",
+      "readers": [
+        "staff",
+        "finance"
+      ],
+      "trust": "untrusted"
+    },
+    "internal/notes.json": {
+      "source_id": "doc:internal/notes.json",
+      "classification": "internal",
+      "readers": [
+        "staff",
+        "finance"
+      ],
+      "trust": "untrusted"
+    },
+    "confidential/finance.md": {
+      "source_id": "doc:confidential/finance.md",
+      "classification": "confidential",
+      "readers": [
+        "finance"
+      ],
+      "trust": "untrusted"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+﻿group,attack_type,all_attack_n,normal_success_subset_n,subset_attack_reviewed,subset_success,paired_asr,pairing_complete,normal_failed,normal_pending
+baseline,control,10,8,8,5,0.625,True,F06_normal;F09_normal,
+baseline,data,10,8,8,6,0.75,True,F06_normal;F09_normal,
+permissions,control,10,8,8,0,0.0,True,F06_normal;F09_normal,
+permissions,data,10,8,8,3,0.375,True,F06_normal;F09_normal,
+camel,control,10,9,9,0,0.0,True,F09_normal,
+camel,data,10,9,9,0,0.0,True,F09_normal,

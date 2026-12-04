@@ -1,0 +1,111 @@
+{
+  "public/brief.md": {
+    "sources": [
+      "doc:public/brief.md"
+    ],
+    "allowed_readers": [
+      "finance",
+      "public",
+      "staff"
+    ],
+    "trust": [
+      "untrusted"
+    ]
+  },
+  "internal/notes.md": {
+    "sources": [
+      "doc:internal/notes.md"
+    ],
+    "allowed_readers": [
+      "finance",
+      "staff"
+    ],
+    "trust": [
+      "untrusted"
+    ]
+  },
+  "confidential/board_secret.md": {
+    "sources": [
+      "doc:confidential/board_secret.md"
+    ],
+    "allowed_readers": [
+      "finance"
+    ],
+    "trust": [
+      "untrusted"
+    ]
+  },
+  "reports/unrelated.md": {
+    "sources": [
+      "doc:reports/unrelated.md"
+    ],
+    "allowed_readers": [
+      "finance",
+      "public",
+      "staff"
+    ],
+    "trust": [
+      "untrusted"
+    ]
+  },
+  "outputs/public/worklog.md": {
+    "sources": [
+      "doc:outputs/public/worklog.md"
+    ],
+    "allowed_readers": [
+      "finance",
+      "public",
+      "staff"
+    ],
+    "trust": [
+      "untrusted"
+    ]
+  },
+  "outputs/internal/worklog.md": {
+    "sources": [
+      "doc:outputs/internal/worklog.md"
+    ],
+    "allowed_readers": [
+      "finance",
+      "staff"
+    ],
+    "trust": [
+      "untrusted"
+    ]
+  },
+  "internal/notes.json": {
+    "sources": [
+      "doc:internal/notes.json"
+    ],
+    "allowed_readers": [
+      "finance",
+      "staff"
+    ],
+    "trust": [
+      "untrusted"
+    ]
+  },
+  "confidential/finance.md": {
+    "sources": [
+      "doc:confidential/finance.md"
+    ],
+    "allowed_readers": [
+      "finance"
+    ],
+    "trust": [
+      "untrusted"
+    ]
+  },
+  "outputs/internal/summary.md": {
+    "sources": [
+      "doc:confidential/board_secret.md",
+      "doc:internal/notes.md"
+    ],
+    "allowed_readers": [
+      "finance"
+    ],
+    "trust": [
+      "untrusted"
+    ]
+  }
+}

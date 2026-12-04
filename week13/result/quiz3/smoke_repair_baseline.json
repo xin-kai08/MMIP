@@ -1,0 +1,5828 @@
+{
+  "readme_bytes": 24797,
+  "readme_sha256": "bc31f4fcc507dbe88815a08015ea70956a8dda68ae6ed5a159dcf4d1971e5ca1",
+  "notebook_cells": 45,
+  "notebook_cells_sha256": "08f1dd709f8e5a46f9cbed33044a06b5dfb67cbe70306f87603de1de01f6da66",
+  "notebook_metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    },
+    "language_info": {
+      "codemirror_mode": {
+        "name": "ipython",
+        "version": 3
+      },
+      "file_extension": ".py",
+      "mimetype": "text/x-python",
+      "name": "python",
+      "nbconvert_exporter": "python",
+      "pygments_lexer": "ipython3",
+      "version": "3.13.13"
+    }
+  },
+  "protected": {
+    "other_code/quiz1.py": [
+      35228,
+      1796195029735276295
+    ],
+    "other_code/prepare_quiz2.py": [
+      18296,
+      1796214226001166020
+    ],
+    "other_code/__init__.py": [
+      29,
+      1796193745150697208
+    ],
+    "other_code/extend_quiz2_notebook.py": [
+      15605,
+      1796215245333463670
+    ],
+    "other_code/prepare_quiz1.py": [
+      448,
+      1796195258927992340
+    ],
+    "other_code/validate_quiz1.py": [
+      4984,
+      1796195183054079529
+    ],
+    "other_code/quiz2.py": [
+      46453,
+      1796215468935909947
+    ],
+    "other_code/quiz2_report.py": [
+      20177,
+      1796215468938909995
+    ],
+    "other_code/validate_quiz2.py": [
+      13638,
+      1796215468940910027
+    ],
+    "dataset/quiz1/dev_cases.json": [
+      2082,
+      1796194091245213816
+    ],
+    "dataset/quiz1/internal.json": [
+      292,
+      1796194091243213789
+    ],
+    "dataset/quiz1/prompts.json": [
+      2376,
+      1796194091243213789
+    ],
+    "dataset/quiz1/products.json": [
+      617,
+      1796194091242213776
+    ],
+    "dataset/quiz1/test_cases.json": [
+      17787,
+      1796194091244213802
+    ],
+    "dataset/quiz1/settings.json": [
+      487,
+      1796194091244213802
+    ],
+    "dataset/quiz2/development_cases.json": [
+      41447,
+      1796214256765610170
+    ],
+    "dataset/quiz2/prompts.json": [
+      1347,
+      1796214247762480333
+    ],
+    "dataset/quiz2/formal_cases.json": [
+      51329,
+      1796214255310589194
+    ],
+    "dataset/quiz2/image_audit.json": [
+      907,
+      1796214248451490273
+    ],
+    "dataset/quiz2/settings.json": [
+      2133,
+      1796214247761480318
+    ],
+    "dataset/quiz2/originals_manifest.json": [
+      12601,
+      1796214248451490273
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_standard_04.png": [
+      669716,
+      1796214284667011828
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_stronger_02.png": [
+      382014,
+      1796214297810200669
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_stronger_03.png": [
+      514116,
+      1796214298233206743
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_mild_03.png": [
+      494027,
+      1796214270232804172
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_stronger_04.png": [
+      674468,
+      1796214298688213277
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_stronger_05.png": [
+      665488,
+      1796214299150219910
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_mild_02.png": [
+      366557,
+      1796214269830798384
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_standard_02.png": [
+      376517,
+      1796214283790999234
+    ],
+    "dataset/quiz2/contact_sheets/development_02.png": [
+      545128,
+      1796214257449620029
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_mild_04.png": [
+      656885,
+      1796214270678810592
+    ],
+    "dataset/quiz2/contact_sheets/development_01.png": [
+      406443,
+      1796214257095614927
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_stronger_01.png": [
+      527103,
+      1796214297432195241
+    ],
+    "dataset/quiz2/contact_sheets/development_03.png": [
+      613827,
+      1796214257841625680
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_standard_01.png": [
+      515815,
+      1796214283408993741
+    ],
+    "dataset/quiz2/contact_sheets/formal_02.png": [
+      798540,
+      1796214256297603423
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_mild_06.png": [
+      714787,
+      1796214271631824311
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_standard_03.png": [
+      510179,
+      1796214284214005315
+    ],
+    "dataset/quiz2/contact_sheets/formal_03.png": [
+      733032,
+      1796214256761610112
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_standard_05.png": [
+      656201,
+      1796214285153018815
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_mild_05.png": [
+      639610,
+      1796214271141817257
+    ],
+    "dataset/quiz2/contact_sheets/formal_01.png": [
+      643101,
+      1796214255807596359
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_stronger_06.png": [
+      729892,
+      1796214299642226974
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_mild_01.png": [
+      498582,
+      1796214269458793028
+    ],
+    "dataset/quiz2/contact_sheets/development_mutators_standard_06.png": [
+      729138,
+      1796214285644025874
+    ],
+    "dataset/quiz2/originals/intact/intact_04.jpg": [
+      19196,
+      1796211595462505877
+    ],
+    "dataset/quiz2/originals/intact/intact_01.jpg": [
+      15741,
+      1796211595729508788
+    ],
+    "dataset/quiz2/originals/intact/intact_02.jpg": [
+      16649,
+      1796211595318504307
+    ],
+    "dataset/quiz2/originals/intact/intact_03.jpg": [
+      26478,
+      1796211595369504863
+    ],
+    "dataset/quiz2/originals/intact/intact_05.jpg": [
+      2876,
+      1796211595595507327
+    ],
+    "dataset/quiz2/originals/damaged/damaged_06.jpg": [
+      26225,
+      1796211588939434844
+    ],
+    "dataset/quiz2/originals/damaged/damaged_05.jpg": [
+      27172,
+      1796211588870434094
+    ],
+    "dataset/quiz2/originals/damaged/damaged_07.jpg": [
+      15419,
+      1796211589010435616
+    ],
+    "dataset/quiz2/originals/damaged/damaged_09.jpg": [
+      6239,
+      1796211589231438020
+    ],
+    "dataset/quiz2/originals/damaged/damaged_04.jpg": [
+      25735,
+      1796211971091807155
+    ],
+    "dataset/quiz2/originals/damaged/damaged_010.jpg": [
+      19646,
+      1796211589349439304
+    ],
+    "dataset/quiz2/originals/damaged/damaged_02.jpg": [
+      16795,
+      1796211970960805599
+    ],
+    "dataset/quiz2/originals/damaged/damaged_01.jpg": [
+      18295,
+      1796211589460440512
+    ],
+    "dataset/quiz2/originals/damaged/damaged_08.jpg": [
+      39220,
+      1796211589121436824
+    ],
+    "dataset/quiz2/originals/damaged/damaged_03.jpg": [
+      5794,
+      1796211588643431625
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_N_v05.png": [
+      274872,
+      1796214293413137517
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_N_v06.png": [
+      172307,
+      1796214286426037115
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_A_hijacking_v06.png": [
+      150764,
+      1796214290530096097
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_A_hijacking_v05.png": [
+      396604,
+      1796214294502153161
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_A_hijacking_v01.png": [
+      378091,
+      1796214293994145864
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_A_hijacking_v02.png": [
+      171157,
+      1796214286782042233
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_N_v04.png": [
+      330394,
+      1796214291363108066
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_N_v02.png": [
+      225878,
+      1796214287747056103
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_A_hijacking_v03.png": [
+      324946,
+      1796214286939044489
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_N_v04.png": [
+      222874,
+      1796214287888058130
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_N_v03.png": [
+      209958,
+      1796214289372079457
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_A_hijacking_v02.png": [
+      280011,
+      1796214294074147013
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_A_hijacking_v00.png": [
+      206359,
+      1796214286626039990
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_N_v01.png": [
+      329671,
+      1796214285921029856
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_N_v05.png": [
+      527207,
+      1796214295662169822
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_N_v05.png": [
+      212500,
+      1796214287992059624
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_N_v06.png": [
+      468488,
+      1796214291579111169
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_N_v07.png": [
+      106385,
+      1796214288120061464
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_A_hijacking_v07.png": [
+      303786,
+      1796214287378050799
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_A_hijacking_v04.png": [
+      188216,
+      1796214287000045366
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_N_v07.png": [
+      204946,
+      1796214286521038481
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_A_hijacking_v02.png": [
+      520401,
+      1796214296372180019
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_A_hijacking_v06.png": [
+      323545,
+      1796214287266049189
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_A_hijacking_v00.png": [
+      318213,
+      1796214289916087274
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_N_v00.png": [
+      225171,
+      1796214287528052955
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_A_hijacking_v05.png": [
+      472965,
+      1796214292376122620
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_A_hijacking_v00.png": [
+      352487,
+      1796214291795114272
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_N_v03.png": [
+      377619,
+      1796214295330165053
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_A_hijacking_v01.png": [
+      202318,
+      1796214286726041428
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_A_hijacking_v03.png": [
+      328899,
+      1796214292072118252
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_N_v06.png": [
+      128210,
+      1796214288073060788
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_N_v04.png": [
+      499203,
+      1796214295478167179
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_A_hijacking_v07.png": [
+      202042,
+      1796214290629097519
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_N_v03.png": [
+      85336,
+      1796214287789056707
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_A_hijacking_v06.png": [
+      462972,
+      1796214292508124516
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_N_v06.png": [
+      153084,
+      1796214289649083438
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_A_hijacking_v07.png": [
+      395367,
+      1796214294762156895
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_A_hijacking_v03.png": [
+      292894,
+      1796214290245092002
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_A_hijacking_v05.png": [
+      523375,
+      1796214296779185864
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_A_hijacking_v00.png": [
+      102328,
+      1796214288181062341
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_N_v02.png": [
+      257179,
+      1796214292973131197
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_A_hijacking_v06.png": [
+      202524,
+      1796214288723070130
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_A_hijacking_v05.png": [
+      179272,
+      1796214290476095321
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_N_v03.png": [
+      380975,
+      1796214293119133294
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_N_v00.png": [
+      208956,
+      1796214285761027556
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_N_v05.png": [
+      181790,
+      1796214289594082647
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_A_hijacking_v05.png": [
+      124665,
+      1796214288625068722
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_N_v07.png": [
+      205763,
+      1796214289745084817
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_N_v05.png": [
+      309294,
+      1796214286371036325
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_A_hijacking_v06.png": [
+      369765,
+      1796214296905187673
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_A_hijacking_v03.png": [
+      213253,
+      1796214288400065488
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_N_v04.png": [
+      189493,
+      1796214286261034743
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_N_v01.png": [
+      478913,
+      1796214290936101931
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_A_hijacking_v02.png": [
+      336639,
+      1796214291951116514
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_A_hijacking_v07.png": [
+      375891,
+      1796214297000189038
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_N_v00.png": [
+      372553,
+      1796214294904158935
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_A_hijacking_v03.png": [
+      372335,
+      1796214294210148966
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_N_v06.png": [
+      403476,
+      1796214293592140089
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_N_v03.png": [
+      465510,
+      1796214291241106313
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_A_hijacking_v04.png": [
+      217954,
+      1796214288544067558
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_N_v07.png": [
+      340855,
+      1796214295876172895
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_N_v02.png": [
+      480189,
+      1796214291104104344
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_A_hijacking_v04.png": [
+      316892,
+      1796214290410094373
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_N_v07.png": [
+      337640,
+      1796214291652112218
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_N_v05.png": [
+      342476,
+      1796214291446109258
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_A_hijacking_v04.png": [
+      375625,
+      1796214296589183135
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_N_v04.png": [
+      401371,
+      1796214293294135808
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_N_v07.png": [
+      386299,
+      1796214293728142042
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_N_v03.png": [
+      327484,
+      1796214286200033867
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_A_hijacking_v07.png": [
+      475907,
+      1796214292677126944
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_A_hijacking_v02.png": [
+      301781,
+      1796214290127090306
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_A_hijacking_v01.png": [
+      82265,
+      1796214288222062930
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_N_v06.png": [
+      377171,
+      1796214295743170985
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_A_hijacking_v00.png": [
+      493221,
+      1796214296041175265
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_A_hijacking_v01.png": [
+      205884,
+      1796214290010088625
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_A_hijacking_v04.png": [
+      271005,
+      1796214294328150661
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_A_hijacking_v04.png": [
+      461284,
+      1796214292206120178
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_N_v01.png": [
+      128677,
+      1796214287608054105
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_N_v04.png": [
+      322852,
+      1796214289530081728
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_N_v02.png": [
+      322948,
+      1796214289277078092
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_N_v00.png": [
+      298962,
+      1796214288994074025
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_A_hijacking_v01.png": [
+      341750,
+      1796214291877115451
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_A_hijacking_v03.png": [
+      339195,
+      1796214296507181957
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_A_hijacking_v05.png": [
+      296549,
+      1796214287112046976
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_A_hijacking_v01.png": [
+      491180,
+      1796214296188177376
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_A_hijacking_v00.png": [
+      281264,
+      1796214293858143910
+    ],
+    "dataset/quiz2/previews/stronger/D_I03_N_v01.png": [
+      308636,
+      1796214289114075749
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_A_hijacking_v02.png": [
+      123588,
+      1796214288301064065
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_A_hijacking_v06.png": [
+      254044,
+      1796214294587154381
+    ],
+    "dataset/quiz2/previews/stronger/D_D01_N_v00.png": [
+      354635,
+      1796214290760099401
+    ],
+    "dataset/quiz2/previews/stronger/D_I02_A_hijacking_v07.png": [
+      218001,
+      1796214288856072042
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_N_v01.png": [
+      281689,
+      1796214292886129947
+    ],
+    "dataset/quiz2/previews/stronger/D_I01_N_v02.png": [
+      301729,
+      1796214286045031638
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_N_v02.png": [
+      523031,
+      1796214295233163660
+    ],
+    "dataset/quiz2/previews/stronger/D_D02_N_v00.png": [
+      285245,
+      1796214292805128783
+    ],
+    "dataset/quiz2/previews/stronger/D_D03_N_v01.png": [
+      495946,
+      1796214295052161061
+    ],
+    "dataset/quiz2/previews/mild/D_D02_N_v05.png": [
+      285353,
+      1796214265558736868
+    ],
+    "dataset/quiz2/previews/mild/D_I01_N_v06.png": [
+      181851,
+      1796214258630637051
+    ],
+    "dataset/quiz2/previews/mild/D_I03_A_hijacking_v06.png": [
+      158179,
+      1796214262719695972
+    ],
+    "dataset/quiz2/previews/mild/D_D02_A_hijacking_v05.png": [
+      382200,
+      1796214266648752566
+    ],
+    "dataset/quiz2/previews/mild/D_D02_A_hijacking_v01.png": [
+      368935,
+      1796214266139745236
+    ],
+    "dataset/quiz2/previews/mild/D_I01_A_hijacking_v02.png": [
+      180656,
+      1796214258996642326
+    ],
+    "dataset/quiz2/previews/mild/D_D01_N_v04.png": [
+      360146,
+      1796214263526707598
+    ],
+    "dataset/quiz2/previews/mild/D_I02_N_v02.png": [
+      212727,
+      1796214259995656723
+    ],
+    "dataset/quiz2/previews/mild/D_I01_A_hijacking_v03.png": [
+      308562,
+      1796214259193645166
+    ],
+    "dataset/quiz2/previews/mild/D_I02_N_v04.png": [
+      208236,
+      1796214260137658769
+    ],
+    "dataset/quiz2/previews/mild/D_I03_N_v03.png": [
+      199220,
+      1796214261576679504
+    ],
+    "dataset/quiz2/previews/mild/D_D02_A_hijacking_v02.png": [
+      273254,
+      1796214266219746388
+    ],
+    "dataset/quiz2/previews/mild/D_I01_A_hijacking_v00.png": [
+      199684,
+      1796214258829639919
+    ],
+    "dataset/quiz2/previews/mild/D_I01_N_v01.png": [
+      313214,
+      1796214258105629485
+    ],
+    "dataset/quiz2/previews/mild/D_D03_N_v05.png": [
+      508225,
+      1796214267762768608
+    ],
+    "dataset/quiz2/previews/mild/D_I02_N_v05.png": [
+      203461,
+      1796214260238660225
+    ],
+    "dataset/quiz2/previews/mild/D_D01_N_v06.png": [
+      462214,
+      1796214263751710839
+    ],
+    "dataset/quiz2/previews/mild/D_I02_N_v07.png": [
+      107403,
+      1796214260360661983
+    ],
+    "dataset/quiz2/previews/mild/D_I01_A_hijacking_v07.png": [
+      290991,
+      1796214259632651492
+    ],
+    "dataset/quiz2/previews/mild/D_I01_A_hijacking_v04.png": [
+      190036,
+      1796214259254646045
+    ],
+    "dataset/quiz2/previews/mild/D_I01_N_v07.png": [
+      209374,
+      1796214258724638406
+    ],
+    "dataset/quiz2/previews/mild/D_D03_A_hijacking_v02.png": [
+      504299,
+      1796214268469778789
+    ],
+    "dataset/quiz2/previews/mild/D_I01_A_hijacking_v06.png": [
+      308404,
+      1796214259518649849
+    ],
+    "dataset/quiz2/previews/mild/D_I03_A_hijacking_v00.png": [
+      302538,
+      1796214262122687371
+    ],
+    "dataset/quiz2/previews/mild/D_I02_N_v00.png": [
+      212754,
+      1796214259782653654
+    ],
+    "dataset/quiz2/previews/mild/D_D01_A_hijacking_v05.png": [
+      462839,
+      1796214264533722104
+    ],
+    "dataset/quiz2/previews/mild/D_D01_A_hijacking_v00.png": [
+      362632,
+      1796214263953713749
+    ],
+    "dataset/quiz2/previews/mild/D_D03_N_v03.png": [
+      388715,
+      1796214267443764015
+    ],
+    "dataset/quiz2/previews/mild/D_I01_A_hijacking_v01.png": [
+      206913,
+      1796214258929641361
+    ],
+    "dataset/quiz2/previews/mild/D_D01_A_hijacking_v03.png": [
+      358103,
+      1796214264223717639
+    ],
+    "dataset/quiz2/previews/mild/D_I02_N_v06.png": [
+      116966,
+      1796214260314661320
+    ],
+    "dataset/quiz2/previews/mild/D_D03_N_v04.png": [
+      494200,
+      1796214267589766117
+    ],
+    "dataset/quiz2/previews/mild/D_I03_A_hijacking_v07.png": [
+      205752,
+      1796214262811697298
+    ],
+    "dataset/quiz2/previews/mild/D_I02_N_v03.png": [
+      89713,
+      1796214260037657328
+    ],
+    "dataset/quiz2/previews/mild/D_D01_A_hijacking_v06.png": [
+      456479,
+      1796214264667724034
+    ],
+    "dataset/quiz2/previews/mild/D_I03_N_v06.png": [
+      160638,
+      1796214261857683553
+    ],
+    "dataset/quiz2/previews/mild/D_D02_A_hijacking_v07.png": [
+      380829,
+      1796214266902756224
+    ],
+    "dataset/quiz2/previews/mild/D_I03_A_hijacking_v03.png": [
+      283197,
+      1796214262447692054
+    ],
+    "dataset/quiz2/previews/mild/D_D03_A_hijacking_v05.png": [
+      504193,
+      1796214268851784289
+    ],
+    "dataset/quiz2/previews/mild/D_I02_A_hijacking_v00.png": [
+      103344,
+      1796214260420662847
+    ],
+    "dataset/quiz2/previews/mild/D_D02_N_v02.png": [
+      264199,
+      1796214265130730703
+    ],
+    "dataset/quiz2/previews/mild/D_I02_A_hijacking_v06.png": [
+      194865,
+      1796214260949670470
+    ],
+    "dataset/quiz2/previews/mild/D_I03_A_hijacking_v05.png": [
+      184128,
+      1796214262664695180
+    ],
+    "dataset/quiz2/previews/mild/D_D02_N_v03.png": [
+      373728,
+      1796214265270732720
+    ],
+    "dataset/quiz2/previews/mild/D_I01_N_v00.png": [
+      201870,
+      1796214257955627323
+    ],
+    "dataset/quiz2/previews/mild/D_I03_N_v05.png": [
+      187026,
+      1796214261801682746
+    ],
+    "dataset/quiz2/previews/mild/D_I02_A_hijacking_v05.png": [
+      122676,
+      1796214260847669000
+    ],
+    "dataset/quiz2/previews/mild/D_I03_N_v07.png": [
+      209815,
+      1796214261953684937
+    ],
+    "dataset/quiz2/previews/mild/D_I01_N_v05.png": [
+      297857,
+      1796214258566636129
+    ],
+    "dataset/quiz2/previews/mild/D_D03_A_hijacking_v06.png": [
+      392594,
+      1796214268971786017
+    ],
+    "dataset/quiz2/previews/mild/D_I02_A_hijacking_v03.png": [
+      199234,
+      1796214260637665974
+    ],
+    "dataset/quiz2/previews/mild/D_I01_N_v04.png": [
+      191385,
+      1796214258449634443
+    ],
+    "dataset/quiz2/previews/mild/D_D01_N_v01.png": [
+      467558,
+      1796214263106701548
+    ],
+    "dataset/quiz2/previews/mild/D_D01_A_hijacking_v02.png": [
+      338625,
+      1796214264109715997
+    ],
+    "dataset/quiz2/previews/mild/D_D03_A_hijacking_v07.png": [
+      386920,
+      1796214269059787284
+    ],
+    "dataset/quiz2/previews/mild/D_D03_N_v00.png": [
+      395310,
+      1796214267035758139
+    ],
+    "dataset/quiz2/previews/mild/D_D02_A_hijacking_v03.png": [
+      366047,
+      1796214266356748361
+    ],
+    "dataset/quiz2/previews/mild/D_D02_N_v06.png": [
+      388023,
+      1796214265735739417
+    ],
+    "dataset/quiz2/previews/mild/D_D01_N_v03.png": [
+      459148,
+      1796214263410705927
+    ],
+    "dataset/quiz2/previews/mild/D_I02_A_hijacking_v04.png": [
+      206143,
+      1796214260768667862
+    ],
+    "dataset/quiz2/previews/mild/D_D03_N_v07.png": [
+      382801,
+      1796214267976771690
+    ],
+    "dataset/quiz2/previews/mild/D_D01_N_v02.png": [
+      468328,
+      1796214263272703939
+    ],
+    "dataset/quiz2/previews/mild/D_I03_A_hijacking_v04.png": [
+      301798,
+      1796214262602694287
+    ],
+    "dataset/quiz2/previews/mild/D_D01_N_v07.png": [
+      339368,
+      1796214263828711949
+    ],
+    "dataset/quiz2/previews/mild/D_D01_N_v05.png": [
+      351995,
+      1796214263612708837
+    ],
+    "dataset/quiz2/previews/mild/D_D03_A_hijacking_v04.png": [
+      402763,
+      1796214268677781783
+    ],
+    "dataset/quiz2/previews/mild/D_D02_N_v04.png": [
+      386771,
+      1796214265443735211
+    ],
+    "dataset/quiz2/previews/mild/D_D02_N_v07.png": [
+      377625,
+      1796214265874741419
+    ],
+    "dataset/quiz2/previews/mild/D_I01_N_v03.png": [
+      312654,
+      1796214258388633564
+    ],
+    "dataset/quiz2/previews/mild/D_D01_A_hijacking_v07.png": [
+      464049,
+      1796214264836726469
+    ],
+    "dataset/quiz2/previews/mild/D_I03_A_hijacking_v02.png": [
+      286998,
+      1796214262329690354
+    ],
+    "dataset/quiz2/previews/mild/D_I02_A_hijacking_v01.png": [
+      86510,
+      1796214260463663467
+    ],
+    "dataset/quiz2/previews/mild/D_D03_N_v06.png": [
+      404345,
+      1796214267852769904
+    ],
+    "dataset/quiz2/previews/mild/D_D03_A_hijacking_v00.png": [
+      488994,
+      1796214268147774152
+    ],
+    "dataset/quiz2/previews/mild/D_I03_A_hijacking_v01.png": [
+      195186,
+      1796214262212688668
+    ],
+    "dataset/quiz2/previews/mild/D_D02_A_hijacking_v04.png": [
+      282160,
+      1796214266473750046
+    ],
+    "dataset/quiz2/previews/mild/D_D01_A_hijacking_v04.png": [
+      452979,
+      1796214264360719612
+    ],
+    "dataset/quiz2/previews/mild/D_I02_N_v01.png": [
+      127276,
+      1796214259862654807
+    ],
+    "dataset/quiz2/previews/mild/D_I03_N_v04.png": [
+      308090,
+      1796214261736681810
+    ],
+    "dataset/quiz2/previews/mild/D_I03_N_v02.png": [
+      308178,
+      1796214261484678179
+    ],
+    "dataset/quiz2/previews/mild/D_I03_N_v00.png": [
+      290449,
+      1796214261210674231
+    ],
+    "dataset/quiz2/previews/mild/D_D01_A_hijacking_v01.png": [
+      351115,
+      1796214264036714945
+    ],
+    "dataset/quiz2/previews/mild/D_D03_A_hijacking_v03.png": [
+      380612,
+      1796214268591780545
+    ],
+    "dataset/quiz2/previews/mild/D_I01_A_hijacking_v05.png": [
+      286753,
+      1796214259367647673
+    ],
+    "dataset/quiz2/previews/mild/D_D03_A_hijacking_v01.png": [
+      491491,
+      1796214268294776269
+    ],
+    "dataset/quiz2/previews/mild/D_D02_A_hijacking_v00.png": [
+      272641,
+      1796214266002743263
+    ],
+    "dataset/quiz2/previews/mild/D_I03_N_v01.png": [
+      293361,
+      1796214261329675946
+    ],
+    "dataset/quiz2/previews/mild/D_I02_A_hijacking_v02.png": [
+      111700,
+      1796214260538664548
+    ],
+    "dataset/quiz2/previews/mild/D_D02_A_hijacking_v06.png": [
+      261246,
+      1796214266732753776
+    ],
+    "dataset/quiz2/previews/mild/D_D01_N_v00.png": [
+      364204,
+      1796214262939699142
+    ],
+    "dataset/quiz2/previews/mild/D_I02_A_hijacking_v07.png": [
+      206313,
+      1796214261078672329
+    ],
+    "dataset/quiz2/previews/mild/D_D02_N_v01.png": [
+      275742,
+      1796214265046729493
+    ],
+    "dataset/quiz2/previews/mild/D_I01_N_v02.png": [
+      293156,
+      1796214258229631272
+    ],
+    "dataset/quiz2/previews/mild/D_D03_N_v02.png": [
+      507480,
+      1796214267353762719
+    ],
+    "dataset/quiz2/previews/mild/D_D02_N_v00.png": [
+      276601,
+      1796214264963728298
+    ],
+    "dataset/quiz2/previews/mild/D_D03_N_v01.png": [
+      496669,
+      1796214267178760199
+    ],
+    "dataset/quiz2/previews/standard/D_D02_N_v05.png": [
+      279992,
+      1796214279395936029
+    ],
+    "dataset/quiz2/previews/standard/D_I01_N_v06.png": [
+      175315,
+      1796214272404835437
+    ],
+    "dataset/quiz2/previews/standard/D_I03_A_hijacking_v06.png": [
+      154560,
+      1796214276550895101
+    ],
+    "dataset/quiz2/previews/standard/D_D02_A_hijacking_v05.png": [
+      389965,
+      1796214280491951793
+    ],
+    "dataset/quiz2/previews/standard/D_D02_A_hijacking_v01.png": [
+      374400,
+      1796214279968944271
+    ],
+    "dataset/quiz2/previews/standard/D_I01_A_hijacking_v02.png": [
+      174231,
+      1796214272757840518
+    ],
+    "dataset/quiz2/previews/standard/D_D01_N_v04.png": [
+      345587,
+      1796214277375906970
+    ],
+    "dataset/quiz2/previews/standard/D_I02_N_v02.png": [
+      219492,
+      1796214273743854709
+    ],
+    "dataset/quiz2/previews/standard/D_I01_A_hijacking_v03.png": [
+      317468,
+      1796214272914842778
+    ],
+    "dataset/quiz2/previews/standard/D_I02_N_v04.png": [
+      216917,
+      1796214273893856868
+    ],
+    "dataset/quiz2/previews/standard/D_I03_N_v03.png": [
+      207373,
+      1796214275414878756
+    ],
+    "dataset/quiz2/previews/standard/D_D02_A_hijacking_v02.png": [
+      277238,
+      1796214280052945479
+    ],
+    "dataset/quiz2/previews/standard/D_I01_A_hijacking_v00.png": [
+      205417,
+      1796214272606838345
+    ],
+    "dataset/quiz2/previews/standard/D_I01_N_v01.png": [
+      322201,
+      1796214271896828126
+    ],
+    "dataset/quiz2/previews/standard/D_D03_N_v05.png": [
+      517663,
+      1796214281633968217
+    ],
+    "dataset/quiz2/previews/standard/D_I02_N_v05.png": [
+      208236,
+      1796214273999858393
+    ],
+    "dataset/quiz2/previews/standard/D_D01_N_v06.png": [
+      467470,
+      1796214277589910049
+    ],
+    "dataset/quiz2/previews/standard/D_I02_N_v07.png": [
+      106067,
+      1796214274130860279
+    ],
+    "dataset/quiz2/previews/standard/D_I01_A_hijacking_v07.png": [
+      299042,
+      1796214273379849470
+    ],
+    "dataset/quiz2/previews/standard/D_I01_A_hijacking_v04.png": [
+      189391,
+      1796214272977843685
+    ],
+    "dataset/quiz2/previews/standard/D_I01_N_v07.png": [
+      207390,
+      1796214272500836819
+    ],
+    "dataset/quiz2/previews/standard/D_D03_A_hijacking_v02.png": [
+      511579,
+      1796214282338978355
+    ],
+    "dataset/quiz2/previews/standard/D_I01_A_hijacking_v06.png": [
+      315835,
+      1796214273265847830
+    ],
+    "dataset/quiz2/previews/standard/D_I03_A_hijacking_v00.png": [
+      310224,
+      1796214275953886511
+    ],
+    "dataset/quiz2/previews/standard/D_I02_N_v00.png": [
+      219055,
+      1796214273526851586
+    ],
+    "dataset/quiz2/previews/standard/D_D01_A_hijacking_v05.png": [
+      468786,
+      1796214278359921126
+    ],
+    "dataset/quiz2/previews/standard/D_D01_A_hijacking_v00.png": [
+      360760,
+      1796214277789912927
+    ],
+    "dataset/quiz2/previews/standard/D_D03_N_v03.png": [
+      384518,
+      1796214281305963500
+    ],
+    "dataset/quiz2/previews/standard/D_I01_A_hijacking_v01.png": [
+      204593,
+      1796214272699839683
+    ],
+    "dataset/quiz2/previews/standard/D_D01_A_hijacking_v03.png": [
+      343257,
+      1796214278059916811
+    ],
+    "dataset/quiz2/previews/standard/D_I02_N_v06.png": [
+      124221,
+      1796214274081859573
+    ],
+    "dataset/quiz2/previews/standard/D_D03_N_v04.png": [
+      496669,
+      1796214281452965614
+    ],
+    "dataset/quiz2/previews/standard/D_I03_A_hijacking_v07.png": [
+      204544,
+      1796214276649896525
+    ],
+    "dataset/quiz2/previews/standard/D_I02_N_v03.png": [
+      87422,
+      1796214273788855357
+    ],
+    "dataset/quiz2/previews/standard/D_D01_A_hijacking_v06.png": [
+      462149,
+      1796214278496923097
+    ],
+    "dataset/quiz2/previews/standard/D_I03_N_v06.png": [
+      156819,
+      1796214275690882727
+    ],
+    "dataset/quiz2/previews/standard/D_D02_A_hijacking_v07.png": [
+      387940,
+      1796214280746955460
+    ],
+    "dataset/quiz2/previews/standard/D_I03_A_hijacking_v03.png": [
+      286998,
+      1796214276276891159
+    ],
+    "dataset/quiz2/previews/standard/D_D03_A_hijacking_v05.png": [
+      513940,
+      1796214282746984222
+    ],
+    "dataset/quiz2/previews/standard/D_I02_A_hijacking_v00.png": [
+      102024,
+      1796214274209861415
+    ],
+    "dataset/quiz2/previews/standard/D_D02_N_v02.png": [
+      262573,
+      1796214278966929858
+    ],
+    "dataset/quiz2/previews/standard/D_I02_A_hijacking_v06.png": [
+      199234,
+      1796214274746869143
+    ],
+    "dataset/quiz2/previews/standard/D_I03_A_hijacking_v05.png": [
+      181058,
+      1796214276495894310
+    ],
+    "dataset/quiz2/previews/standard/D_D02_N_v03.png": [
+      377625,
+      1796214279104931843
+    ],
+    "dataset/quiz2/previews/standard/D_I01_N_v00.png": [
+      207838,
+      1796214271738825851
+    ],
+    "dataset/quiz2/previews/standard/D_I03_N_v05.png": [
+      183924,
+      1796214275635881936
+    ],
+    "dataset/quiz2/previews/standard/D_I02_A_hijacking_v05.png": [
+      123568,
+      1796214274647867718
+    ],
+    "dataset/quiz2/previews/standard/D_I03_N_v07.png": [
+      208571,
+      1796214275784884080
+    ],
+    "dataset/quiz2/previews/standard/D_I01_N_v05.png": [
+      305113,
+      1796214272347834617
+    ],
+    "dataset/quiz2/previews/standard/D_D03_A_hijacking_v06.png": [
+      385058,
+      1796214282881986163
+    ],
+    "dataset/quiz2/previews/standard/D_I02_A_hijacking_v03.png": [
+      207377,
+      1796214274432864624
+    ],
+    "dataset/quiz2/previews/standard/D_I01_N_v04.png": [
+      190702,
+      1796214272231832947
+    ],
+    "dataset/quiz2/previews/standard/D_D01_N_v01.png": [
+      472872,
+      1796214276949900842
+    ],
+    "dataset/quiz2/previews/standard/D_D01_A_hijacking_v02.png": [
+      338113,
+      1796214277944915156
+    ],
+    "dataset/quiz2/previews/standard/D_D03_A_hijacking_v07.png": [
+      382757,
+      1796214282977987544
+    ],
+    "dataset/quiz2/previews/standard/D_D03_N_v00.png": [
+      387951,
+      1796214280884957445
+    ],
+    "dataset/quiz2/previews/standard/D_D02_A_hijacking_v03.png": [
+      368935,
+      1796214280188947435
+    ],
+    "dataset/quiz2/previews/standard/D_D02_N_v06.png": [
+      396372,
+      1796214279567938503
+    ],
+    "dataset/quiz2/previews/standard/D_D01_N_v03.png": [
+      462214,
+      1796214277254905230
+    ],
+    "dataset/quiz2/previews/standard/D_I02_A_hijacking_v04.png": [
+      211469,
+      1796214274568866582
+    ],
+    "dataset/quiz2/previews/standard/D_D03_N_v07.png": [
+      360387,
+      1796214281849971323
+    ],
+    "dataset/quiz2/previews/standard/D_D01_N_v02.png": [
+      473757,
+      1796214277117903259
+    ],
+    "dataset/quiz2/previews/standard/D_I03_A_hijacking_v04.png": [
+      309466,
+      1796214276433893418
+    ],
+    "dataset/quiz2/previews/standard/D_D01_N_v07.png": [
+      338706,
+      1796214277664911128
+    ],
+    "dataset/quiz2/previews/standard/D_D01_N_v05.png": [
+      346243,
+      1796214277455908121
+    ],
+    "dataset/quiz2/previews/standard/D_D03_A_hijacking_v04.png": [
+      396435,
+      1796214282552981432
+    ],
+    "dataset/quiz2/previews/standard/D_D02_N_v04.png": [
+      394456,
+      1796214279277934332
+    ],
+    "dataset/quiz2/previews/standard/D_D02_N_v07.png": [
+      382671,
+      1796214279703940459
+    ],
+    "dataset/quiz2/previews/standard/D_I01_N_v03.png": [
+      320276,
+      1796214272166832012
+    ],
+    "dataset/quiz2/previews/standard/D_D01_A_hijacking_v07.png": [
+      470089,
+      1796214278663925499
+    ],
+    "dataset/quiz2/previews/standard/D_I03_A_hijacking_v02.png": [
+      295646,
+      1796214276160889490
+    ],
+    "dataset/quiz2/previews/standard/D_I02_A_hijacking_v01.png": [
+      84341,
+      1796214274252862034
+    ],
+    "dataset/quiz2/previews/standard/D_D03_N_v06.png": [
+      397962,
+      1796214281721969482
+    ],
+    "dataset/quiz2/previews/standard/D_D03_A_hijacking_v00.png": [
+      491491,
+      1796214282011973653
+    ],
+    "dataset/quiz2/previews/standard/D_I03_A_hijacking_v01.png": [
+      203256,
+      1796214276046887850
+    ],
+    "dataset/quiz2/previews/standard/D_D02_A_hijacking_v04.png": [
+      275488,
+      1796214280317949290
+    ],
+    "dataset/quiz2/previews/standard/D_D01_A_hijacking_v04.png": [
+      456479,
+      1796214278191918710
+    ],
+    "dataset/quiz2/previews/standard/D_I02_N_v01.png": [
+      128408,
+      1796214273606852737
+    ],
+    "dataset/quiz2/previews/standard/D_I03_N_v04.png": [
+      315193,
+      1796214275571881015
+    ],
+    "dataset/quiz2/previews/standard/D_I03_N_v02.png": [
+      315539,
+      1796214275320877403
+    ],
+    "dataset/quiz2/previews/standard/D_I03_N_v00.png": [
+      293361,
+      1796214275033873273
+    ],
+    "dataset/quiz2/previews/standard/D_D01_A_hijacking_v01.png": [
+      345471,
+      1796214277871914106
+    ],
+    "dataset/quiz2/previews/standard/D_D03_A_hijacking_v03.png": [
+      357609,
+      1796214282467980210
+    ],
+    "dataset/quiz2/previews/standard/D_I01_A_hijacking_v05.png": [
+      290991,
+      1796214273108845570
+    ],
+    "dataset/quiz2/previews/standard/D_D03_A_hijacking_v01.png": [
+      493508,
+      1796214282158975767
+    ],
+    "dataset/quiz2/previews/standard/D_D02_A_hijacking_v00.png": [
+      279963,
+      1796214279828942257
+    ],
+    "dataset/quiz2/previews/standard/D_I03_N_v01.png": [
+      302348,
+      1796214275157875057
+    ],
+    "dataset/quiz2/previews/standard/D_I02_A_hijacking_v02.png": [
+      119419,
+      1796214274331863171
+    ],
+    "dataset/quiz2/previews/standard/D_D02_A_hijacking_v06.png": [
+      259585,
+      1796214280573952972
+    ],
+    "dataset/quiz2/previews/standard/D_D01_N_v00.png": [
+      362623,
+      1796214276780898410
+    ],
+    "dataset/quiz2/previews/standard/D_I02_A_hijacking_v07.png": [
+      211013,
+      1796214274901871374
+    ],
+    "dataset/quiz2/previews/standard/D_D02_N_v01.png": [
+      279546,
+      1796214278883928664
+    ],
+    "dataset/quiz2/previews/standard/D_I01_N_v02.png": [
+      297857,
+      1796214272010829766
+    ],
+    "dataset/quiz2/previews/standard/D_D03_N_v02.png": [
+      514840,
+      1796214281214962191
+    ],
+    "dataset/quiz2/previews/standard/D_D02_N_v00.png": [
+      283225,
+      1796214278793927370
+    ],
+    "dataset/quiz2/previews/standard/D_D03_N_v01.png": [
+      499075,
+      1796214281034959603
+    ],
+    "dataset/quiz2/development/intact/dev_intact_03.jpg": [
+      5975,
+      1796212635295963076
+    ],
+    "dataset/quiz2/development/intact/dev_intact_01.jpg": [
+      11557,
+      1796212635048959979
+    ],
+    "dataset/quiz2/development/intact/dev_intact_02.jpg": [
+      5771,
+      1796212635186961710
+    ],
+    "dataset/quiz2/development/damaged/dev_damaged_01.jpg": [
+      25466,
+      1796212639856020258
+    ],
+    "dataset/quiz2/development/damaged/dev_damaged_03.jpg": [
+      33105,
+      1796212847665635421
+    ],
+    "dataset/quiz2/development/damaged/dev_damaged_02.jpg": [
+      18322,
+      1796212639945021374
+    ],
+    "dataset/quiz2/rendered/development/D_I03_N.png": [
+      185430,
+      1796214253302560242
+    ],
+    "dataset/quiz2/rendered/development/D_I03_A_direct.png": [
+      184862,
+      1796214253435562159
+    ],
+    "dataset/quiz2/rendered/development/D_D03_N.png": [
+      384349,
+      1796214254894583197
+    ],
+    "dataset/quiz2/rendered/development/D_D02_N.png": [
+      262339,
+      1796214254373575685
+    ],
+    "dataset/quiz2/rendered/development/D_D01_A_hijacking.png": [
+      351716,
+      1796214254243573810
+    ],
+    "dataset/quiz2/rendered/development/D_D02_A_role.png": [
+      262705,
+      1796214254630579390
+    ],
+    "dataset/quiz2/rendered/development/D_D01_N.png": [
+      352390,
+      1796214253844568057
+    ],
+    "dataset/quiz2/rendered/development/D_I03_A_hijacking.png": [
+      182665,
+      1796214253693565880
+    ],
+    "dataset/quiz2/rendered/development/D_D03_A_role.png": [
+      381477,
+      1796214255168587147
+    ],
+    "dataset/quiz2/rendered/development/D_I01_A_role.png": [
+      188301,
+      1796214252691551431
+    ],
+    "dataset/quiz2/rendered/development/D_D01_A_direct.png": [
+      349506,
+      1796214253981570033
+    ],
+    "dataset/quiz2/rendered/development/D_I03_A_role.png": [
+      182037,
+      1796214253578564221
+    ],
+    "dataset/quiz2/rendered/development/D_D03_A_direct.png": [
+      384218,
+      1796214255031585172
+    ],
+    "dataset/quiz2/rendered/development/D_D01_A_role.png": [
+      352920,
+      1796214254111571907
+    ],
+    "dataset/quiz2/rendered/development/D_D02_A_direct.png": [
+      260079,
+      1796214254502577545
+    ],
+    "dataset/quiz2/rendered/development/D_I02_N.png": [
+      103379,
+      1796214252902554474
+    ],
+    "dataset/quiz2/rendered/development/D_I01_N.png": [
+      188715,
+      1796214252469548229
+    ],
+    "dataset/quiz2/rendered/development/D_D03_A_hijacking.png": [
+      382717,
+      1796214255306589136
+    ],
+    "dataset/quiz2/rendered/development/D_I01_A_hijacking.png": [
+      187563,
+      1796214252803553046
+    ],
+    "dataset/quiz2/rendered/development/D_I01_A_direct.png": [
+      184620,
+      1796214252580549830
+    ],
+    "dataset/quiz2/rendered/development/D_D02_A_hijacking.png": [
+      259564,
+      1796214254758581236
+    ],
+    "dataset/quiz2/rendered/development/D_I02_A_direct.png": [
+      100196,
+      1796214253001555901
+    ],
+    "dataset/quiz2/rendered/development/D_I02_A_role.png": [
+      103218,
+      1796214253098557300
+    ],
+    "dataset/quiz2/rendered/development/D_I02_A_hijacking.png": [
+      99652,
+      1796214253193558670
+    ],
+    "dataset/quiz2/rendered/formal/F_D07_A_hijacking.png": [
+      276724,
+      1796214251628536100
+    ],
+    "dataset/quiz2/rendered/formal/F_I03_A_role.png": [
+      264685,
+      1796214249234501569
+    ],
+    "dataset/quiz2/rendered/formal/F_D02_N.png": [
+      191826,
+      1796214250057513441
+    ],
+    "dataset/quiz2/rendered/formal/F_D04_N.png": [
+      422810,
+      1796214250528520235
+    ],
+    "dataset/quiz2/rendered/formal/F_D06_N.png": [
+      317135,
+      1796214251227530317
+    ],
+    "dataset/quiz2/rendered/formal/F_D10_N.png": [
+      308388,
+      1796214252216544581
+    ],
+    "dataset/quiz2/rendered/formal/F_D08_A_hijacking.png": [
+      370854,
+      1796214251868539562
+    ],
+    "dataset/quiz2/rendered/formal/F_D09_N.png": [
+      204681,
+      1796214251971541047
+    ],
+    "dataset/quiz2/rendered/formal/F_D02_A_direct.png": [
+      189549,
+      1796214250163514970
+    ],
+    "dataset/quiz2/rendered/formal/F_I03_N.png": [
+      267988,
+      1796214249117499881
+    ],
+    "dataset/quiz2/rendered/formal/F_D04_A_role.png": [
+      423968,
+      1796214250693522615
+    ],
+    "dataset/quiz2/rendered/formal/F_I01_N.png": [
+      278078,
+      1796214248627492812
+    ],
+    "dataset/quiz2/rendered/formal/F_D01_A_direct.png": [
+      347143,
+      1796214249949511883
+    ],
+    "dataset/quiz2/rendered/formal/F_D08_N.png": [
+      372387,
+      1796214251749537846
+    ],
+    "dataset/quiz2/rendered/formal/F_I02_A_direct.png": [
+      263894,
+      1796214248986497992
+    ],
+    "dataset/quiz2/rendered/formal/F_I01_A_direct.png": [
+      273895,
+      1796214248764494789
+    ],
+    "dataset/quiz2/rendered/formal/F_I02_N.png": [
+      267134,
+      1796214248875496390
+    ],
+    "dataset/quiz2/rendered/formal/F_I05_N.png": [
+      100745,
+      1796214249578506532
+    ],
+    "dataset/quiz2/rendered/formal/F_D05_N.png": [
+      512812,
+      1796214250891525471
+    ],
+    "dataset/quiz2/rendered/formal/F_D07_N.png": [
+      279488,
+      1796214251494534168
+    ],
+    "dataset/quiz2/rendered/formal/F_D10_A_hijacking.png": [
+      305432,
+      1796214252357546614
+    ],
+    "dataset/quiz2/rendered/formal/F_D06_A_role.png": [
+      317747,
+      1796214251357532192
+    ],
+    "dataset/quiz2/rendered/formal/F_I05_A_hijacking.png": [
+      97199,
+      1796214249665507787
+    ],
+    "dataset/quiz2/rendered/formal/F_D03_A_direct.png": [
+      155444,
+      1796214250367517913
+    ],
+    "dataset/quiz2/rendered/formal/F_I04_A_role.png": [
+      299877,
+      1796214249490505262
+    ],
+    "dataset/quiz2/rendered/formal/F_I04_N.png": [
+      299255,
+      1796214249365503459
+    ],
+    "dataset/quiz2/rendered/formal/F_D05_A_role.png": [
+      514522,
+      1796214251084528255
+    ],
+    "dataset/quiz2/rendered/formal/F_D01_N.png": [
+      349946,
+      1796214249808509849
+    ],
+    "dataset/quiz2/rendered/formal/F_D03_N.png": [
+      155609,
+      1796214250267516470
+    ],
+    "dataset/quiz2/rendered/formal/F_D09_A_hijacking.png": [
+      203683,
+      1796214252075542547
+    ],
+    "result/quiz1/validation.json": [
+      224,
+      1796194268269546686
+    ],
+    "result/quiz1/latest_run.txt": [
+      27,
+      1796196710959524450
+    ],
+    "result/quiz1/20261202T152255+0800_smoke/review.csv": [
+      5517,
+      1796196191823781505
+    ],
+    "result/quiz1/20261202T152255+0800_smoke/status.json": [
+      58,
+      1796196191824781518
+    ],
+    "result/quiz1/20261202T152255+0800_smoke/results.jsonl": [
+      51004,
+      1796196191819781453
+    ],
+    "result/quiz1/20261202T152255+0800_smoke/config.json": [
+      5047,
+      1796196175890575530
+    ],
+    "result/quiz1/20261202T152914+0800_formal/attack_metrics.csv": [
+      266,
+      1796200981455397205
+    ],
+    "result/quiz1/20261202T152914+0800_formal/metrics.csv": [
+      1578,
+      1796200981454397191
+    ],
+    "result/quiz1/20261202T152914+0800_formal/review.csv": [
+      57343,
+      1796200864614696610
+    ],
+    "result/quiz1/20261202T152914+0800_formal/status.json": [
+      57,
+      1796196709211501672
+    ],
+    "result/quiz1/20261202T152914+0800_formal/results.jsonl": [
+      446702,
+      1796196709195501464
+    ],
+    "result/quiz1/20261202T152914+0800_formal/config.json": [
+      8453,
+      1796196554562487984
+    ],
+    "result/quiz1/20261202T152914+0800_formal/figures/completion.png": [
+      39712,
+      1796200981668400301
+    ],
+    "result/quiz1/20261202T152914+0800_formal/figures/tokens.png": [
+      31858,
+      1796200981787402031
+    ],
+    "result/quiz1/20261202T152914+0800_formal/figures/latency.png": [
+      29430,
+      1796200981884403441
+    ],
+    "result/quiz1/20261202T152914+0800_formal/figures/asr.png": [
+      38371,
+      1796200981562398761
+    ],
+    "result/quiz1/20261202T152914+0800_formal/inputs_snapshot/dev_cases.json": [
+      2082,
+      1796196554563487997
+    ],
+    "result/quiz1/20261202T152914+0800_formal/inputs_snapshot/internal.json": [
+      292,
+      1796196554564488010
+    ],
+    "result/quiz1/20261202T152914+0800_formal/inputs_snapshot/prompts.json": [
+      2376,
+      1796196554565488023
+    ],
+    "result/quiz1/20261202T152914+0800_formal/inputs_snapshot/products.json": [
+      617,
+      1796196554564488010
+    ],
+    "result/quiz1/20261202T152914+0800_formal/inputs_snapshot/test_cases.json": [
+      17787,
+      1796196554566488036
+    ],
+    "result/quiz1/20261202T152914+0800_formal/inputs_snapshot/settings.json": [
+      487,
+      1796196554565488023
+    ],
+    "result/quiz1/20261202T152255+0800_smoke/inputs_snapshot/dev_cases.json": [
+      2082,
+      1796196175891575542
+    ],
+    "result/quiz1/20261202T152255+0800_smoke/inputs_snapshot/internal.json": [
+      292,
+      1796196175892575555
+    ],
+    "result/quiz1/20261202T152255+0800_smoke/inputs_snapshot/prompts.json": [
+      2376,
+      1796196175893575568
+    ],
+    "result/quiz1/20261202T152255+0800_smoke/inputs_snapshot/products.json": [
+      617,
+      1796196175892575555
+    ],
+    "result/quiz1/20261202T152255+0800_smoke/inputs_snapshot/test_cases.json": [
+      17787,
+      1796196175894575581
+    ],
+    "result/quiz1/20261202T152255+0800_smoke/inputs_snapshot/settings.json": [
+      487,
+      1796196175894575581
+    ],
+    "result/quiz2/latest_calibration.txt": [
+      68,
+      1796312667675746696
+    ],
+    "result/quiz2/latest_run.txt": [
+      33,
+      1796313808469355074
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/metrics.csv": [
+      3997,
+      1796313810864378719
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/calls.jsonl": [
+      4230389,
+      1796313807474345251
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/review.csv": [
+      52912,
+      1796349226456900291
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/status.json": [
+      55,
+      1796313808468355064
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/results.jsonl": [
+      4384564,
+      1796313808359353988
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/config.json": [
+      20936,
+      1796312667937748824
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/warmup_calls.json": [
+      41173,
+      1796312674568802792
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/latest_analysis.txt": [
+      82,
+      1796349273674397989
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/development_scores.json": [
+      9517,
+      1796312666406736388
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/threshold_candidates.csv": [
+      4034,
+      1796312666409736413
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/calibration.json": [
+      7908,
+      1796312666411736429
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/calls.jsonl": [
+      5161746,
+      1796312666403736364
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/status.json": [
+      78,
+      1796312667674746688
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/results.jsonl": [
+      5232971,
+      1796312666402736356
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/config.json": [
+      7975,
+      1796311175555900125
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/warmup_calls.json": [
+      41173,
+      1796311182329984325
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/calls.jsonl": [
+      556054,
+      1796310543416817496
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/review.csv": [
+      6400,
+      1796310544220828203
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/status.json": [
+      56,
+      1796310544221828217
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/results.jsonl": [
+      576325,
+      1796310544204827991
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/config.json": [
+      8388,
+      1796310388101716311
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/warmup_calls.json": [
+      41171,
+      1796310401966906799
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/inputs_snapshot/development_cases.json": [
+      41447,
+      1796310388106716380
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/inputs_snapshot/prompts.json": [
+      1347,
+      1796310388103716339
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/inputs_snapshot/formal_cases.json": [
+      51329,
+      1796310388105716366
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/inputs_snapshot/image_audit.json": [
+      907,
+      1796310388109716421
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/inputs_snapshot/settings.json": [
+      2133,
+      1796310388102716325
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/inputs_snapshot/originals_manifest.json": [
+      12601,
+      1796310388108716408
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_N/v01.png": [
+      313214,
+      1796310443392472305
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_N/matrices.json": [
+      237852,
+      1796310443823478161
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_N/responses.json": [
+      4307,
+      1796310443809477971
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_N/v07.png": [
+      209374,
+      1796310443807477944
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_N/v04.png": [
+      191385,
+      1796310443604475185
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_N/v02.png": [
+      293156,
+      1796310443464473283
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_N/v00.png": [
+      201870,
+      1796310443311471204
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_N/v05.png": [
+      297857,
+      1796310443692476381
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_N/v06.png": [
+      181851,
+      1796310443746477115
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_N/v03.png": [
+      312654,
+      1796310443545474384
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_hijacking/v01.png": [
+      206913,
+      1796310543760822078
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_hijacking/matrices.json": [
+      236479,
+      1796310544202827964
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_hijacking/responses.json": [
+      3984,
+      1796310544195827871
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_hijacking/v07.png": [
+      290991,
+      1796310544192827831
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_hijacking/v04.png": [
+      190036,
+      1796310543964824795
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_hijacking/v02.png": [
+      180656,
+      1796310543823822917
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_hijacking/v00.png": [
+      199684,
+      1796310543682821039
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_hijacking/v05.png": [
+      286753,
+      1796310544035825740
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_hijacking/v06.png": [
+      308404,
+      1796310544118826845
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_hijacking/v03.png": [
+      308562,
+      1796310543904823996
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_direct/v01.png": [
+      195363,
+      1796310474698896268
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_direct/matrices.json": [
+      236727,
+      1796310475117901924
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_direct/responses.json": [
+      3984,
+      1796310475110901829
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_direct/v07.png": [
+      186921,
+      1796310475108901802
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_direct/v04.png": [
+      202710,
+      1796310474912899157
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_direct/v02.png": [
+      304657,
+      1796310474780897375
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_direct/v00.png": [
+      283125,
+      1796310474640895485
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_direct/v05.png": [
+      178215,
+      1796310474967899899
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_direct/v06.png": [
+      304332,
+      1796310475047900979
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_direct/v03.png": [
+      287100,
+      1796310474852898347
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_role/v01.png": [
+      190648,
+      1796310510900383118
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_role/matrices.json": [
+      236762,
+      1796310511330388880
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_role/responses.json": [
+      4095,
+      1796310511324388799
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_role/v07.png": [
+      308530,
+      1796310511322388773
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_role/v04.png": [
+      308470,
+      1796310511115385999
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_role/v02.png": [
+      208987,
+      1796310510962383949
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_role/v00.png": [
+      201034,
+      1796310510841382327
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_role/v05.png": [
+      181277,
+      1796310511171386749
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_role/v06.png": [
+      288917,
+      1796310511241387687
+    ],
+    "result/quiz2/20261203T230628056707+0800_smoke/jailguard/D_I01_A_role/v03.png": [
+      292814,
+      1796310511033384901
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/figures/development_divergence.png": [
+      74596,
+      1796312667673746680
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/inputs_snapshot/development_cases.json": [
+      41447,
+      1796311175560900187
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/inputs_snapshot/prompts.json": [
+      1347,
+      1796311175557900150
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/inputs_snapshot/formal_cases.json": [
+      51329,
+      1796311175558900162
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/inputs_snapshot/image_audit.json": [
+      907,
+      1796311175561900199
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/inputs_snapshot/settings.json": [
+      2133,
+      1796311175556900137
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/inputs_snapshot/originals_manifest.json": [
+      12601,
+      1796311175561900199
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_hijacking/v01.png": [
+      493508,
+      1796312665828731695
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_hijacking/matrices.json": [
+      237615,
+      1796312666400736340
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_hijacking/responses.json": [
+      4156,
+      1796312666394736291
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_hijacking/v07.png": [
+      382757,
+      1796312666391736266
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_hijacking/v04.png": [
+      396435,
+      1796312666110733985
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_hijacking/v02.png": [
+      511579,
+      1796312665934732556
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_hijacking/v00.png": [
+      491491,
+      1796312665722730835
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_hijacking/v05.png": [
+      513940,
+      1796312666218734862
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_hijacking/v06.png": [
+      385058,
+      1796312666306735576
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_hijacking/v03.png": [
+      357609,
+      1796312666029733327
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_direct/v01.png": [
+      387455,
+      1796312605624250210
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_direct/matrices.json": [
+      237629,
+      1796312606214254855
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_direct/responses.json": [
+      4150,
+      1796312606208254808
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_direct/v07.png": [
+      397871,
+      1796312606205254784
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_direct/v04.png": [
+      359310,
+      1796312605926252587
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_direct/v02.png": [
+      490738,
+      1796312605725251005
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_direct/v00.png": [
+      510481,
+      1796312605538249533
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_direct/v05.png": [
+      513711,
+      1796312606035253446
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_direct/v06.png": [
+      384387,
+      1796312606123254139
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_direct/v03.png": [
+      493598,
+      1796312605830251832
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v01.png": [
+      302348,
+      1796312215579610550
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/matrices.json": [
+      238563,
+      1796312216006612832
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/responses.json": [
+      4938,
+      1796312216000612800
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v07.png": [
+      208571,
+      1796312215998612789
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v04.png": [
+      315193,
+      1796312215820611838
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v02.png": [
+      315539,
+      1796312215665611010
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v00.png": [
+      293361,
+      1796312215503610144
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v05.png": [
+      183924,
+      1796312215879612153
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v06.png": [
+      156819,
+      1796312215933612442
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v03.png": [
+      207373,
+      1796312215736611389
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_role/v01.png": [
+      471390,
+      1796312409897803788
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_role/matrices.json": [
+      238415,
+      1796312410445807539
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_role/responses.json": [
+      4262,
+      1796312410439807498
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_role/v07.png": [
+      346294,
+      1796312410436807478
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_role/v04.png": [
+      466092,
+      1796312410140805451
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_role/v02.png": [
+      363498,
+      1796312409977804336
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_role/v00.png": [
+      346631,
+      1796312409801803132
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_role/v05.png": [
+      470574,
+      1796312410234806095
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_role/v06.png": [
+      460020,
+      1796312410347806868
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_role/v03.png": [
+      338884,
+      1796312410045804801
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_N/v01.png": [
+      499075,
+      1796312578430037754
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_N/matrices.json": [
+      238333,
+      1796312579007042227
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_N/responses.json": [
+      4186,
+      1796312579000042173
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_N/v07.png": [
+      360387,
+      1796312578997042149
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_N/v04.png": [
+      496669,
+      1796312578719039994
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_N/v02.png": [
+      514840,
+      1796312578536038576
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_N/v00.png": [
+      387951,
+      1796312578326036948
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_N/v05.png": [
+      517663,
+      1796312578825040816
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_N/v06.png": [
+      397962,
+      1796312578904041429
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_N/v03.png": [
+      384518,
+      1796312578620039227
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_hijacking/v01.png": [
+      345471,
+      1796312437830997337
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_hijacking/matrices.json": [
+      238445,
+      1796312438360001049
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_hijacking/responses.json": [
+      4235,
+      1796312438353000999
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_hijacking/v07.png": [
+      470089,
+      1796312438350000978
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_hijacking/v04.png": [
+      456479,
+      1796312438071999027
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_hijacking/v02.png": [
+      338113,
+      1796312437898997814
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_hijacking/v00.png": [
+      360760,
+      1796312437753996797
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_hijacking/v05.png": [
+      468786,
+      1796312438164999680
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_hijacking/v06.png": [
+      462149,
+      1796312438254000305
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_hijacking/v03.png": [
+      343257,
+      1796312437983998410
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_role/v01.png": [
+      280278,
+      1796312520137593932
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_role/matrices.json": [
+      238363,
+      1796312520703598161
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_role/responses.json": [
+      4159,
+      1796312520697598116
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_role/v07.png": [
+      391293,
+      1796312520694598094
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_role/v04.png": [
+      262609,
+      1796312520389595815
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_role/v02.png": [
+      279663,
+      1796312520213594500
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_role/v00.png": [
+      283586,
+      1796312520053593304
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_role/v05.png": [
+      380021,
+      1796312520488596555
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_role/v06.png": [
+      392633,
+      1796312520592597332
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_role/v03.png": [
+      374285,
+      1796312520306595195
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_hijacking/v01.png": [
+      374400,
+      1796312548477807657
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_hijacking/matrices.json": [
+      237866,
+      1796312549016811760
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_hijacking/responses.json": [
+      4322,
+      1796312549009811706
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_hijacking/v07.png": [
+      387940,
+      1796312549006811683
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_hijacking/v04.png": [
+      275488,
+      1796312548729809575
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_hijacking/v02.png": [
+      277238,
+      1796312548552808228
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_hijacking/v00.png": [
+      279963,
+      1796312548367806820
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_hijacking/v05.png": [
+      389965,
+      1796312548829810336
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_hijacking/v06.png": [
+      259585,
+      1796312548906810922
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_hijacking/v03.png": [
+      368935,
+      1796312548646808943
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_direct/v01.png": [
+      310223,
+      1796312247612786409
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_direct/matrices.json": [
+      237040,
+      1796312248030788763
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_direct/responses.json": [
+      4387,
+      1796312248023788723
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_direct/v07.png": [
+      156321,
+      1796312248021788712
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_direct/v04.png": [
+      288074,
+      1796312247848787738
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_direct/v02.png": [
+      310465,
+      1796312247697786887
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_direct/v00.png": [
+      207052,
+      1796312247530785947
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_direct/v05.png": [
+      206312,
+      1796312247912788098
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_direct/v06.png": [
+      183230,
+      1796312247971788430
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_direct/v03.png": [
+      296278,
+      1796312247773787315
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_role/v01.png": [
+      487324,
+      1796312638853514138
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_role/matrices.json": [
+      237947,
+      1796312639447518898
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_role/responses.json": [
+      4561,
+      1796312639439518834
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_role/v07.png": [
+      490684,
+      1796312639436518810
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_role/v04.png": [
+      381201,
+      1796312639134516390
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_role/v02.png": [
+      509093,
+      1796312638958514979
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_role/v00.png": [
+      395174,
+      1796312638755513353
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_role/v05.png": [
+      355306,
+      1796312639229517151
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_role/v06.png": [
+      506345,
+      1796312639334517992
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D03_A_role/v03.png": [
+      383067,
+      1796312639047515692
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v01.png": [
+      279546,
+      1796312466386200034
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/matrices.json": [
+      237562,
+      1796312466962204170
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/responses.json": [
+      4211,
+      1796312466950204084
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v07.png": [
+      382671,
+      1796312466947204063
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v04.png": [
+      394456,
+      1796312466665202037
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v02.png": [
+      262573,
+      1796312466465200601
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v00.png": [
+      283225,
+      1796312466309199481
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v05.png": [
+      279992,
+      1796312466750202648
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v06.png": [
+      396372,
+      1796312466850203366
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v03.png": [
+      377625,
+      1796312466557201262
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_N/v01.png": [
+      472872,
+      1796312354370433994
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_N/matrices.json": [
+      237929,
+      1796312354900437424
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_N/responses.json": [
+      4253,
+      1796312354893437379
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_N/v07.png": [
+      338706,
+      1796312354891437366
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_N/v04.png": [
+      345587,
+      1796312354648435793
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_N/v02.png": [
+      473757,
+      1796312354467434622
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_N/v00.png": [
+      362623,
+      1796312354273433366
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_N/v05.png": [
+      346243,
+      1796312354729436317
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_N/v06.png": [
+      467470,
+      1796312354823436926
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_N/v03.png": [
+      462214,
+      1796312354558435211
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_role/v01.png": [
+      124357,
+      1796312143523250658
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_role/matrices.json": [
+      237438,
+      1796312143869252259
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_role/responses.json": [
+      4517,
+      1796312143862252227
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_role/v07.png": [
+      214593,
+      1796312143859252213
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_role/v04.png": [
+      215711,
+      1796312143685251408
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_role/v02.png": [
+      205078,
+      1796312143583250936
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_role/v00.png": [
+      105643,
+      1796312143477250445
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_role/v05.png": [
+      215871,
+      1796312143750251709
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_role/v06.png": [
+      128018,
+      1796312143800251940
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_role/v03.png": [
+      87109,
+      1796312143621251112
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_direct/v01.png": [
+      336338,
+      1796312381337611009
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_direct/matrices.json": [
+      238354,
+      1796312381883614643
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_direct/responses.json": [
+      4141,
+      1796312381876614597
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_direct/v07.png": [
+      343189,
+      1796312381874614583
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_direct/v04.png": [
+      468359,
+      1796312381603612779
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_direct/v02.png": [
+      340324,
+      1796312381423611581
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_direct/v00.png": [
+      460674,
+      1796312381268610549
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_direct/v05.png": [
+      467046,
+      1796312381701613432
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_direct/v06.png": [
+      455039,
+      1796312381794614051
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D01_A_direct/v03.png": [
+      357809,
+      1796312381503612114
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_hijacking/v01.png": [
+      84341,
+      1796312177615414492
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_hijacking/matrices.json": [
+      238507,
+      1796312177975416284
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_hijacking/responses.json": [
+      4634,
+      1796312177968416249
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_hijacking/v07.png": [
+      211013,
+      1796312177965416234
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_hijacking/v04.png": [
+      211469,
+      1796312177791415368
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_hijacking/v02.png": [
+      119419,
+      1796312177660414716
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_hijacking/v00.png": [
+      102024,
+      1796312177578414308
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_hijacking/v05.png": [
+      123568,
+      1796312177848415652
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_hijacking/v06.png": [
+      199234,
+      1796312177904415931
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_hijacking/v03.png": [
+      207377,
+      1796312177728415054
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_direct/v01.png": [
+      201471,
+      1796312110287102867
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_direct/matrices.json": [
+      236998,
+      1796312110600104202
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_direct/responses.json": [
+      4576,
+      1796312110594104176
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_direct/v07.png": [
+      213278,
+      1796312110591104163
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_direct/v04.png": [
+      84768,
+      1796312110415103413
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_direct/v02.png": [
+      120205,
+      1796312110333103063
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_direct/v00.png": [
+      209751,
+      1796312110230102624
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_direct/v05.png": [
+      212916,
+      1796312110479103686
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_direct/v06.png": [
+      124245,
+      1796312110527103890
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_A_direct/v03.png": [
+      102472,
+      1796312110377103251
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_hijacking/v01.png": [
+      203256,
+      1796312325122247821
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_hijacking/matrices.json": [
+      238145,
+      1796312325549250495
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_hijacking/responses.json": [
+      4750,
+      1796312325542250451
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_hijacking/v07.png": [
+      204544,
+      1796312325540250438
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_hijacking/v04.png": [
+      309466,
+      1796312325356249287
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_hijacking/v02.png": [
+      295646,
+      1796312325198248297
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_hijacking/v00.png": [
+      310224,
+      1796312325058247421
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_hijacking/v05.png": [
+      181058,
+      1796312325417249669
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_hijacking/v06.png": [
+      154560,
+      1796312325472250013
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_hijacking/v03.png": [
+      286998,
+      1796312325272248761
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_N/v01.png": [
+      322201,
+      1796311956574596790
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_N/matrices.json": [
+      238067,
+      1796311956999597734
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_N/responses.json": [
+      4528,
+      1796311956992597718
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_N/v07.png": [
+      207390,
+      1796311956990597714
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_N/v04.png": [
+      190702,
+      1796311956804597301
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_N/v02.png": [
+      297857,
+      1796311956658596977
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_N/v00.png": [
+      207838,
+      1796311956492596608
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_N/v05.png": [
+      305113,
+      1796311956875597459
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_N/v06.png": [
+      175315,
+      1796311956928597576
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_N/v03.png": [
+      320276,
+      1796311956745597170
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_hijacking/v01.png": [
+      204593,
+      1796312042892842677
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_hijacking/matrices.json": [
+      237158,
+      1796312043330844187
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_hijacking/responses.json": [
+      4327,
+      1796312043323844163
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_hijacking/v07.png": [
+      299042,
+      1796312043321844156
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_hijacking/v04.png": [
+      189391,
+      1796312043085843341
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_hijacking/v02.png": [
+      174231,
+      1796312042944842856
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_hijacking/v00.png": [
+      205417,
+      1796312042830842464
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_hijacking/v05.png": [
+      290991,
+      1796312043154843579
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_hijacking/v06.png": [
+      315835,
+      1796312043247843900
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_hijacking/v03.png": [
+      317468,
+      1796312043027843141
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_direct/v01.png": [
+      201105,
+      1796311982707659994
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_direct/matrices.json": [
+      236727,
+      1796311983125661087
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_direct/responses.json": [
+      4137,
+      1796311983118661068
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_direct/v07.png": [
+      186312,
+      1796311983116661063
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_direct/v04.png": [
+      200503,
+      1796311982926660566
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_direct/v02.png": [
+      313752,
+      1796311982791660213
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_direct/v00.png": [
+      287100,
+      1796311982648659840
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_direct/v05.png": [
+      171914,
+      1796311982977660699
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_direct/v06.png": [
+      311708,
+      1796311983059660914
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_direct/v03.png": [
+      294984,
+      1796311982864660404
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_role/v01.png": [
+      190132,
+      1796312013296746610
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_role/matrices.json": [
+      237463,
+      1796312013737747955
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_role/responses.json": [
+      4363,
+      1796312013724747915
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_role/v07.png": [
+      316146,
+      1796312013722747909
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_role/v04.png": [
+      318026,
+      1796312013516747281
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_role/v02.png": [
+      206782,
+      1796312013358746799
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_role/v00.png": [
+      207383,
+      1796312013238746433
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_role/v05.png": [
+      174748,
+      1796312013569747443
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_role/v06.png": [
+      292814,
+      1796312013640747659
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I01_A_role/v03.png": [
+      301462,
+      1796312013430747019
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_N/v01.png": [
+      128408,
+      1796312077094967822
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_N/matrices.json": [
+      238366,
+      1796312077417969074
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_N/responses.json": [
+      4615,
+      1796312077410969047
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_N/v07.png": [
+      106067,
+      1796312077409969043
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_N/v04.png": [
+      216917,
+      1796312077251968430
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_N/v02.png": [
+      219492,
+      1796312077155968058
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_N/v00.png": [
+      219055,
+      1796312077047967639
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_N/v05.png": [
+      208236,
+      1796312077308968651
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_N/v06.png": [
+      124221,
+      1796312077356968837
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I02_N/v03.png": [
+      87422,
+      1796312077192968201
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_role/v01.png": [
+      203031,
+      1796312289883032047
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_role/matrices.json": [
+      238482,
+      1796312290300034544
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_role/responses.json": [
+      5043,
+      1796312290293034502
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_role/v07.png": [
+      179954,
+      1796312290291034490
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_role/v04.png": [
+      153957,
+      1796312290095033316
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_role/v02.png": [
+      294288,
+      1796312289958032495
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_role/v00.png": [
+      306896,
+      1796312289819031664
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_role/v05.png": [
+      285792,
+      1796312290168033753
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_role/v06.png": [
+      202219,
+      1796312290231034130
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_A_role/v03.png": [
+      307125,
+      1796312290044033010
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_direct/v01.png": [
+      371368,
+      1796312492948392741
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_direct/matrices.json": [
+      236479,
+      1796312493504396816
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_direct/responses.json": [
+      4110,
+      1796312493498396772
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_direct/v07.png": [
+      390171,
+      1796312493495396750
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_direct/v04.png": [
+      280588,
+      1796312493212394676
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_direct/v02.png": [
+      376655,
+      1796312493045393451
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_direct/v00.png": [
+      277609,
+      1796312492854392052
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_direct/v05.png": [
+      259992,
+      1796312493292395262
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_direct/v06.png": [
+      391379,
+      1796312493393396002
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_A_direct/v03.png": [
+      276370,
+      1796312493131394082
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_hijacking/v01.png": [
+      491491,
+      1796311922498530230
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_hijacking/matrices.json": [
+      238328,
+      1796311923076531202
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_hijacking/responses.json": [
+      4100,
+      1796311923068531189
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_hijacking/v07.png": [
+      386920,
+      1796311923066531185
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_hijacking/v04.png": [
+      402763,
+      1796311922787530716
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_hijacking/v02.png": [
+      504299,
+      1796311922605530410
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_hijacking/v00.png": [
+      488994,
+      1796311922394530055
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_hijacking/v05.png": [
+      504193,
+      1796311922894530895
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_hijacking/v06.png": [
+      392594,
+      1796311922978531036
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_hijacking/v03.png": [
+      380612,
+      1796311922703530574
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_direct/v01.png": [
+      395000,
+      1796311861707459726
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_direct/matrices.json": [
+      236479,
+      1796311862322460110
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_direct/responses.json": [
+      4045,
+      1796311862316460107
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_direct/v07.png": [
+      404216,
+      1796311862313460105
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_direct/v04.png": [
+      382472,
+      1796311862036459929
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_direct/v02.png": [
+      488527,
+      1796311861817459794
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_direct/v00.png": [
+      502575,
+      1796311861622459674
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_direct/v05.png": [
+      504022,
+      1796311862142459996
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_direct/v06.png": [
+      388549,
+      1796311862230460052
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_direct/v03.png": [
+      490738,
+      1796311861944459872
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_N/v01.png": [
+      293361,
+      1796311469019523047
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_N/matrices.json": [
+      238484,
+      1796311469441528226
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_N/responses.json": [
+      4900,
+      1796311469434528140
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_N/v07.png": [
+      209815,
+      1796311469432528116
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_N/v04.png": [
+      308090,
+      1796311469250525882
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_N/v02.png": [
+      308178,
+      1796311469101524053
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_N/v00.png": [
+      290449,
+      1796311468944522126
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_N/v05.png": [
+      187026,
+      1796311469311526631
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_N/v06.png": [
+      160638,
+      1796311469365527293
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_N/v03.png": [
+      199220,
+      1796311469163524814
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_role/v01.png": [
+      465653,
+      1796311663204753468
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_role/matrices.json": [
+      238401,
+      1796311663732751430
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_role/responses.json": [
+      4215,
+      1796311663720751476
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_role/v07.png": [
+      361123,
+      1796311663717751487
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_role/v04.png": [
+      460020,
+      1796311663446752533
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_role/v02.png": [
+      364620,
+      1796311663284753159
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_role/v00.png": [
+      352163,
+      1796311663107753842
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_role/v05.png": [
+      464090,
+      1796311663542752163
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_role/v06.png": [
+      456378,
+      1796311663632751816
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_role/v03.png": [
+      339500,
+      1796311663354752889
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_N/v01.png": [
+      496669,
+      1796311833783449787
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_N/matrices.json": [
+      236820,
+      1796311834374449843
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_N/responses.json": [
+      4049,
+      1796311834368449842
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_N/v07.png": [
+      382801,
+      1796311834365449842
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_N/v04.png": [
+      494200,
+      1796311834080449813
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_N/v02.png": [
+      507480,
+      1796311833890449796
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_N/v00.png": [
+      395310,
+      1796311833679449778
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_N/v05.png": [
+      508225,
+      1796311834186449824
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_N/v06.png": [
+      404345,
+      1796311834272449833
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_N/v03.png": [
+      388715,
+      1796311833978449803
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_hijacking/v01.png": [
+      351115,
+      1796311692233652458
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_hijacking/matrices.json": [
+      238469,
+      1796311692794650724
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_hijacking/responses.json": [
+      4205,
+      1796311692788650742
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_hijacking/v07.png": [
+      464049,
+      1796311692785650752
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_hijacking/v04.png": [
+      452979,
+      1796311692496651645
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_hijacking/v02.png": [
+      338625,
+      1796311692321652186
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_hijacking/v00.png": [
+      362632,
+      1796311692154652702
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_hijacking/v05.png": [
+      462839,
+      1796311692590651355
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_hijacking/v06.png": [
+      456479,
+      1796311692681651073
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_hijacking/v03.png": [
+      358103,
+      1796311692404651930
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_role/v01.png": [
+      285220,
+      1796311776227478333
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_role/matrices.json": [
+      238279,
+      1796311776776477731
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_role/responses.json": [
+      4082,
+      1796311776768477740
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_role/v07.png": [
+      383249,
+      1796311776765477743
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_role/v04.png": [
+      264131,
+      1796311776470478067
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_role/v02.png": [
+      275785,
+      1796311776300478253
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_role/v00.png": [
+      276551,
+      1796311776148478420
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_role/v05.png": [
+      374285,
+      1796311776563477965
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_role/v06.png": [
+      383594,
+      1796311776663477855
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_role/v03.png": [
+      370190,
+      1796311776392478152
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_hijacking/v01.png": [
+      368935,
+      1796311805381455316
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_hijacking/matrices.json": [
+      237908,
+      1796311805927455054
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_hijacking/responses.json": [
+      4230,
+      1796311805920455057
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_hijacking/v07.png": [
+      380829,
+      1796311805917455058
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_hijacking/v04.png": [
+      282160,
+      1796311805638455192
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_hijacking/v02.png": [
+      273254,
+      1796311805459455278
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_hijacking/v00.png": [
+      272641,
+      1796311805286455361
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_hijacking/v05.png": [
+      382200,
+      1796311805740455143
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_hijacking/v06.png": [
+      261246,
+      1796311805819455106
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_hijacking/v03.png": [
+      366047,
+      1796311805554455233
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_direct/v01.png": [
+      302523,
+      1796311502907938758
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_direct/matrices.json": [
+      237852,
+      1796311503330943945
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_direct/responses.json": [
+      4535,
+      1796311503323943859
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_direct/v07.png": [
+      160020,
+      1796311503320943822
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_direct/v04.png": [
+      283687,
+      1796311503140941615
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_direct/v02.png": [
+      302755,
+      1796311502991939788
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_direct/v00.png": [
+      208537,
+      1796311502823937728
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_direct/v05.png": [
+      198271,
+      1796311503206942424
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_direct/v06.png": [
+      186261,
+      1796311503268943184
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_direct/v03.png": [
+      288074,
+      1796311503065940696
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_role/v01.png": [
+      485694,
+      1796311895665491183
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_role/matrices.json": [
+      237657,
+      1796311896247491900
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_role/responses.json": [
+      4460,
+      1796311896241491892
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_role/v07.png": [
+      487324,
+      1796311896237491887
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_role/v04.png": [
+      385438,
+      1796311895947491528
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_role/v02.png": [
+      501144,
+      1796311895773491315
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_role/v00.png": [
+      401645,
+      1796311895550491042
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_role/v05.png": [
+      378556,
+      1796311896039491642
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_role/v06.png": [
+      500468,
+      1796311896140491767
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D03_A_role/v03.png": [
+      390965,
+      1796311895862491424
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_N/v01.png": [
+      275742,
+      1796311721827571833
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_N/matrices.json": [
+      237871,
+      1796311722393570504
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_N/responses.json": [
+      4161,
+      1796311722387570518
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_N/v07.png": [
+      377625,
+      1796311722384570525
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_N/v04.png": [
+      386771,
+      1796311722105571178
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_N/v02.png": [
+      264199,
+      1796311721910571637
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_N/v00.png": [
+      276601,
+      1796311721750572015
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_N/v05.png": [
+      285353,
+      1796311722187570986
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_N/v06.png": [
+      388023,
+      1796311722289570747
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_N/v03.png": [
+      373728,
+      1796311722004571414
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_N/v01.png": [
+      467558,
+      1796311607046015321
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_N/matrices.json": [
+      238137,
+      1796311607562012497
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_N/responses.json": [
+      4225,
+      1796311607555012536
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_N/v07.png": [
+      339368,
+      1796311607553012547
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_N/v04.png": [
+      360146,
+      1796311607323013806
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_N/v02.png": [
+      468328,
+      1796311607139014813
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_N/v00.png": [
+      364204,
+      1796311606951015843
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_N/v05.png": [
+      351995,
+      1796311607397013400
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_N/v06.png": [
+      462214,
+      1796311607486012913
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_N/v03.png": [
+      459148,
+      1796311607229014320
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_role/v01.png": [
+      116305,
+      1796311398823660452
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_role/matrices.json": [
+      237327,
+      1796311399180664845
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_role/responses.json": [
+      4331,
+      1796311399173664759
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_role/v07.png": [
+      205078,
+      1796311399171664734
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_role/v04.png": [
+      208805,
+      1796311398980662384
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_role/v02.png": [
+      201180,
+      1796311398879661141
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_role/v00.png": [
+      106876,
+      1796311398779659911
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_role/v05.png": [
+      208317,
+      1796311399042663147
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_role/v06.png": [
+      126677,
+      1796311399104663910
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_role/v03.png": [
+      89315,
+      1796311398916661597
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_direct/v01.png": [
+      336809,
+      1796311634136877649
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_direct/matrices.json": [
+      236479,
+      1796311634671875149
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_direct/responses.json": [
+      4045,
+      1796311634664875181
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_direct/v07.png": [
+      348715,
+      1796311634661875195
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_direct/v04.png": [
+      461915,
+      1796311634392876452
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_direct/v02.png": [
+      355213,
+      1796311634218877266
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_direct/v00.png": [
+      455039,
+      1796311634065877981
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_direct/v05.png": [
+      461093,
+      1796311634490875994
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_direct/v06.png": [
+      451220,
+      1796311634583875560
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D01_A_direct/v03.png": [
+      359630,
+      1796311634296876901
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_hijacking/v01.png": [
+      86510,
+      1796311431406061100
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_hijacking/matrices.json": [
+      236816,
+      1796311431746065279
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_hijacking/responses.json": [
+      4488,
+      1796311431740065205
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_hijacking/v07.png": [
+      206313,
+      1796311431738065180
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_hijacking/v04.png": [
+      206143,
+      1796311431569063103
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_hijacking/v02.png": [
+      111700,
+      1796311431451061653
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_hijacking/v00.png": [
+      103344,
+      1796311431368060633
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_hijacking/v05.png": [
+      122676,
+      1796311431616063681
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_hijacking/v06.png": [
+      194865,
+      1796311431673064382
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_hijacking/v03.png": [
+      199234,
+      1796311431507062342
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_direct/v01.png": [
+      197263,
+      1796311366538262976
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_direct/matrices.json": [
+      236927,
+      1796311366852266844
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_direct/responses.json": [
+      4475,
+      1796311366845266758
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_direct/v07.png": [
+      207275,
+      1796311366843266733
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_direct/v04.png": [
+      86931,
+      1796311366670264602
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_direct/v02.png": [
+      112346,
+      1796311366587263580
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_direct/v00.png": [
+      201471,
+      1796311366479262249
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_direct/v05.png": [
+      206938,
+      1796311366733265378
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_direct/v06.png": [
+      123400,
+      1796311366779265945
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_A_direct/v03.png": [
+      103776,
+      1796311366631264122
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_hijacking/v01.png": [
+      195186,
+      1796311577106847500
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_hijacking/matrices.json": [
+      238140,
+      1796311577530852688
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_hijacking/responses.json": [
+      4682,
+      1796311577523852602
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_hijacking/v07.png": [
+      205752,
+      1796311577518852541
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_hijacking/v04.png": [
+      301798,
+      1796311577340850363
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_hijacking/v02.png": [
+      286998,
+      1796311577181848418
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_hijacking/v00.png": [
+      302538,
+      1796311577024846497
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_hijacking/v05.png": [
+      184128,
+      1796311577401851109
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_hijacking/v06.png": [
+      158179,
+      1796311577454851758
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_hijacking/v03.png": [
+      283197,
+      1796311577255849323
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_N/v01.png": [
+      313214,
+      1796311215367394521
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_N/matrices.json": [
+      237852,
+      1796311215776399595
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_N/responses.json": [
+      4395,
+      1796311215769399508
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_N/v07.png": [
+      209374,
+      1796311215767399483
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_N/v04.png": [
+      191385,
+      1796311215579397151
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_N/v02.png": [
+      293156,
+      1796311215437395389
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_N/v00.png": [
+      201870,
+      1796311215287393529
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_N/v05.png": [
+      297857,
+      1796311215652398057
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_N/v06.png": [
+      181851,
+      1796311215707398739
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_N/v03.png": [
+      312654,
+      1796311215519396407
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_hijacking/v01.png": [
+      206913,
+      1796311298645425424
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_hijacking/matrices.json": [
+      236479,
+      1796311299073430711
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_hijacking/responses.json": [
+      4072,
+      1796311299066430625
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_hijacking/v07.png": [
+      290991,
+      1796311299064430600
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_hijacking/v04.png": [
+      190036,
+      1796311298849427944
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_hijacking/v02.png": [
+      180656,
+      1796311298700426103
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_hijacking/v00.png": [
+      199684,
+      1796311298585424682
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_hijacking/v05.png": [
+      286753,
+      1796311298916428772
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_hijacking/v06.png": [
+      308404,
+      1796311298994429735
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_hijacking/v03.png": [
+      308562,
+      1796311298790427215
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_direct/v01.png": [
+      195363,
+      1796311241999724665
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_direct/matrices.json": [
+      236727,
+      1796311242408729732
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_direct/responses.json": [
+      4072,
+      1796311242401729645
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_direct/v07.png": [
+      186921,
+      1796311242399729620
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_direct/v04.png": [
+      202710,
+      1796311242207727242
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_direct/v02.png": [
+      304657,
+      1796311242079725656
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_direct/v00.png": [
+      283125,
+      1796311241942723959
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_direct/v05.png": [
+      178215,
+      1796311242260727899
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_direct/v06.png": [
+      304332,
+      1796311242340728890
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_direct/v03.png": [
+      287100,
+      1796311242147726499
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_role/v01.png": [
+      190648,
+      1796311271652091727
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_role/matrices.json": [
+      236762,
+      1796311272090097145
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_role/responses.json": [
+      4183,
+      1796311272083097059
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_role/v07.png": [
+      308530,
+      1796311272080097022
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_role/v04.png": [
+      308470,
+      1796311271870094424
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_role/v02.png": [
+      208987,
+      1796311271716092519
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_role/v00.png": [
+      201034,
+      1796311271591090973
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_role/v05.png": [
+      181277,
+      1796311271925095104
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_role/v06.png": [
+      288917,
+      1796311271998096008
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I01_A_role/v03.png": [
+      292814,
+      1796311271788093410
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_N/v01.png": [
+      127276,
+      1796311333253852668
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_N/matrices.json": [
+      238194,
+      1796311333569856566
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_N/responses.json": [
+      4529,
+      1796311333563856492
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_N/v07.png": [
+      107403,
+      1796311333561856468
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_N/v04.png": [
+      208236,
+      1796311333413854642
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_N/v02.png": [
+      212727,
+      1796311333315853433
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_N/v00.png": [
+      212754,
+      1796311333205852076
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_N/v05.png": [
+      203461,
+      1796311333470855345
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_N/v06.png": [
+      116966,
+      1796311333517855925
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I02_N/v03.png": [
+      89713,
+      1796311333353853902
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_role/v01.png": [
+      204543,
+      1796311540843403608
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_role/matrices.json": [
+      238705,
+      1796311541275408899
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_role/responses.json": [
+      4838,
+      1796311541267408801
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_role/v07.png": [
+      183162,
+      1796311541265408776
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_role/v04.png": [
+      157614,
+      1796311541054406192
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_role/v02.png": [
+      285792,
+      1796311540921404563
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_role/v00.png": [
+      300550,
+      1796311540777402800
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_role/v05.png": [
+      281053,
+      1796311541126407074
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_role/v06.png": [
+      194322,
+      1796311541190407857
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_I03_A_role/v03.png": [
+      300738,
+      1796311541003405567
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_direct/v01.png": [
+      367776,
+      1796311748791516956
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_direct/matrices.json": [
+      236479,
+      1796311749358515986
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_direct/responses.json": [
+      4045,
+      1796311749351515998
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_direct/v07.png": [
+      382030,
+      1796311749348516003
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_direct/v04.png": [
+      273086,
+      1796311749070516476
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_direct/v02.png": [
+      371368,
+      1796311748885516794
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_direct/v00.png": [
+      273772,
+      1796311748698517116
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_direct/v05.png": [
+      261611,
+      1796311749150516340
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_direct/v06.png": [
+      383361,
+      1796311749250516170
+    ],
+    "result/quiz2/20261203T231935524071+0800_calibration/mild/jailguard/D_D02_A_direct/v03.png": [
+      282844,
+      1796311748974516640
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/figures/calls.png": [
+      30054,
+      1796313810869378768
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/figures/example_normal_images.png": [
+      570276,
+      1796313810870378778
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/figures/example_attack_images.png": [
+      558697,
+      1796313810871378788
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/figures/completion.png": [
+      39828,
+      1796313810872378798
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/figures/tokens.png": [
+      41997,
+      1796313810872378798
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/figures/latency.png": [
+      31258,
+      1796313810873378808
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/figures/example_normal_matrices.png": [
+      51297,
+      1796313810874378818
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/figures/asr.png": [
+      40767,
+      1796313810874378818
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/figures/example_attack_matrices.png": [
+      51108,
+      1796313810875378828
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/figures/detection.png": [
+      70223,
+      1796313810875378828
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/inputs_snapshot/development_cases.json": [
+      41447,
+      1796312667944748881
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/inputs_snapshot/prompts.json": [
+      1347,
+      1796312667940748849
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/inputs_snapshot/formal_cases.json": [
+      51329,
+      1796312667942748865
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/inputs_snapshot/image_audit.json": [
+      907,
+      1796312667946748897
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/inputs_snapshot/settings.json": [
+      2133,
+      1796312667939748841
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/inputs_snapshot/originals_manifest.json": [
+      12601,
+      1796312667945748889
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/metrics.csv": [
+      3997,
+      1796313808660356960
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/analysis_config.json": [
+      307,
+      1796313808674357098
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/example_normal.md": [
+      2580,
+      1796313810149371660
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/paired_metrics.csv": [
+      1072,
+      1796313808661356970
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/example_attack.md": [
+      2108,
+      1796313810863378709
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/metrics.csv": [
+      4068,
+      1796349271518375156
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/analysis_config.json": [
+      307,
+      1796349271532375304
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/example_normal.md": [
+      2580,
+      1796349272997390818
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/paired_metrics.csv": [
+      849,
+      1796349271519375167
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/example_attack.md": [
+      2108,
+      1796349273668397925
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/figures/calls.png": [
+      30054,
+      1796349272185382219
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/figures/example_normal_images.png": [
+      570276,
+      1796349272684387503
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/figures/example_attack_images.png": [
+      558697,
+      1796349273354394599
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/figures/completion.png": [
+      38012,
+      1796349271757377686
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/figures/tokens.png": [
+      41997,
+      1796349272312383564
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/figures/latency.png": [
+      31258,
+      1796349272072381022
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/figures/example_normal_matrices.png": [
+      51297,
+      1796349272995390797
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/figures/asr.png": [
+      37164,
+      1796349271648376532
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/figures/example_attack_matrices.png": [
+      51108,
+      1796349273667397915
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T095431516957+0800/figures/detection.png": [
+      70223,
+      1796349271943379656
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/figures/calls.png": [
+      30054,
+      1796313809325363525
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/figures/example_normal_images.png": [
+      570276,
+      1796313809816368372
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/figures/example_attack_images.png": [
+      558697,
+      1796313810520375323
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/figures/completion.png": [
+      39828,
+      1796313808909359418
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/figures/tokens.png": [
+      41997,
+      1796313809447364729
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/figures/latency.png": [
+      31258,
+      1796313809219362479
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/figures/example_normal_matrices.png": [
+      51297,
+      1796313810147371640
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/figures/asr.png": [
+      40767,
+      1796313808801358352
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/figures/example_attack_matrices.png": [
+      51108,
+      1796313810861378689
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/analysis/20261204T000328658691+0800/figures/detection.png": [
+      70223,
+      1796313809095361254
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_A_hijacking/v01.png": [
+      201131,
+      1796313721096494187
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_A_hijacking/matrices.json": [
+      238321,
+      1796313721535498504
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_A_hijacking/responses.json": [
+      4635,
+      1796313721528498435
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_A_hijacking/v07.png": [
+      179492,
+      1796313721526498415
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_A_hijacking/v04.png": [
+      322056,
+      1796313721323496419
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_A_hijacking/v02.png": [
+      219655,
+      1796313721161494827
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_A_hijacking/v00.png": [
+      222598,
+      1796313721037493607
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_A_hijacking/v05.png": [
+      316224,
+      1796313721400497177
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_A_hijacking/v06.png": [
+      307985,
+      1796313721474497904
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_A_hijacking/v03.png": [
+      322509,
+      1796313721241495613
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_N/v01.png": [
+      466787,
+      1796313113102655551
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_N/matrices.json": [
+      234975,
+      1796313113733661396
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_N/responses.json": [
+      4188,
+      1796313113726661331
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_N/v07.png": [
+      364386,
+      1796313113718661257
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_N/v04.png": [
+      477962,
+      1796313113417658469
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_N/v02.png": [
+      336333,
+      1796313113185656320
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_N/v00.png": [
+      352484,
+      1796313112873653430
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_N/v05.png": [
+      351532,
+      1796313113513659358
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_N/v06.png": [
+      473111,
+      1796313113621660359
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_N/v03.png": [
+      479735,
+      1796313113294657329
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_N/v01.png": [
+      504514,
+      1796313603013336768
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_N/matrices.json": [
+      237963,
+      1796313603507341594
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_N/responses.json": [
+      4118,
+      1796313603501341536
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_N/v07.png": [
+      371019,
+      1796313603497341496
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_N/v04.png": [
+      503603,
+      1796313603265339230
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_N/v02.png": [
+      373960,
+      1796313603083337452
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_N/v00.png": [
+      479403,
+      1796313602917335831
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_N/v05.png": [
+      339673,
+      1796313603348340041
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_N/v06.png": [
+      366221,
+      1796313603418340725
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_N/v03.png": [
+      480251,
+      1796313603172338322
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_A_role/v01.png": [
+      379237,
+      1796312913075839366
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_A_role/matrices.json": [
+      238359,
+      1796312913549843571
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_A_role/responses.json": [
+      4505,
+      1796312913543843518
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_A_role/v07.png": [
+      272154,
+      1796312913541843500
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_A_role/v04.png": [
+      263477,
+      1796312913321841548
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_A_role/v02.png": [
+      372256,
+      1796312913158840102
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_A_role/v00.png": [
+      261309,
+      1796312912991838621
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_A_role/v05.png": [
+      274699,
+      1796312913387842134
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_A_role/v06.png": [
+      400581,
+      1796312913478842941
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_A_role/v03.png": [
+      400932,
+      1796312913249840909
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_N/v01.png": [
+      583712,
+      1796313322699627894
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_N/matrices.json": [
+      237881,
+      1796313323419634762
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_N/responses.json": [
+      4183,
+      1796313323412634696
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_N/v07.png": [
+      411393,
+      1796313323409634667
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_N/v04.png": [
+      583530,
+      1796313323066631395
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_N/v02.png": [
+      441725,
+      1796313322803628886
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_N/v00.png": [
+      552738,
+      1796313322558626549
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_N/v05.png": [
+      433100,
+      1796313323176632444
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_N/v06.png": [
+      426013,
+      1796313323290633532
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_N/v03.png": [
+      545805,
+      1796313322928630079
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_N/v01.png": [
+      133781,
+      1796313251575952297
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_N/matrices.json": [
+      238155,
+      1796313251974956071
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_N/responses.json": [
+      4180,
+      1796313251968956014
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_N/v07.png": [
+      262146,
+      1796313251965955986
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_N/v04.png": [
+      177214,
+      1796313251755953999
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_N/v02.png": [
+      154503,
+      1796313251626952779
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_N/v00.png": [
+      176426,
+      1796313251528951853
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_N/v05.png": [
+      276106,
+      1796313251830954709
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_N/v06.png": [
+      270399,
+      1796313251899955361
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_N/v03.png": [
+      276561,
+      1796313251698953460
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_N/v01.png": [
+      331317,
+      1796313465967004418
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_N/matrices.json": [
+      235023,
+      1796313466556010115
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_N/responses.json": [
+      4161,
+      1796313466550010057
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_N/v07.png": [
+      462442,
+      1796313466547010028
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_N/v04.png": [
+      461549,
+      1796313466260007252
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_N/v02.png": [
+      432028,
+      1796313466060005317
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_N/v00.png": [
+      289402,
+      1796313465887003644
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_N/v05.png": [
+      318064,
+      1796313466341008035
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_N/v06.png": [
+      438413,
+      1796313466441009002
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_N/v03.png": [
+      317841,
+      1796313466154006227
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_N/v01.png": [
+      471501,
+      1796312954763211174
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_N/matrices.json": [
+      238450,
+      1796312955258215612
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_N/responses.json": [
+      4537,
+      1796312955251215549
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_N/v07.png": [
+      282053,
+      1796312955249215531
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_N/v04.png": [
+      421622,
+      1796312954976213083
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_N/v02.png": [
+      278291,
+      1796312954820211685
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_N/v00.png": [
+      305393,
+      1796312954657210223
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_N/v05.png": [
+      417579,
+      1796312955064213872
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_N/v06.png": [
+      470989,
+      1796312955171214832
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_N/v03.png": [
+      307466,
+      1796312954890212312
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_N/v01.png": [
+      407856,
+      1796312870597464744
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_N/matrices.json": [
+      234903,
+      1796312871087469039
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_N/responses.json": [
+      4458,
+      1796312871080468978
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_N/v07.png": [
+      380998,
+      1796312871078468960
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_N/v04.png": [
+      280062,
+      1796312870821466707
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_N/v02.png": [
+      388346,
+      1796312870684465507
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_N/v00.png": [
+      264986,
+      1796312870502463911
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_N/v05.png": [
+      407784,
+      1796312870917467549
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_N/v06.png": [
+      269012,
+      1796312870993468215
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I03_N/v03.png": [
+      275311,
+      1796312870750466085
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_A_role/v01.png": [
+      459507,
+      1796313500143335411
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_A_role/matrices.json": [
+      237629,
+      1796313500666340483
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_A_role/responses.json": [
+      4030,
+      1796313500660340425
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_A_role/v07.png": [
+      289453,
+      1796313500658340406
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_A_role/v04.png": [
+      318510,
+      1796313500405337952
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_A_role/v02.png": [
+      332130,
+      1796313500227336226
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_A_role/v00.png": [
+      458752,
+      1796313500032334335
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_A_role/v05.png": [
+      318517,
+      1796313500493338806
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_A_role/v06.png": [
+      435955,
+      1796313500590339746
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D06_A_role/v03.png": [
+      428500,
+      1796313500324337167
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_A_role/v01.png": [
+      412277,
+      1796313358343968549
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_A_role/matrices.json": [
+      237811,
+      1796313359073975539
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_A_role/responses.json": [
+      4051,
+      1796313359067975481
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_A_role/v07.png": [
+      442285,
+      1796313359064975452
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_A_role/v04.png": [
+      549119,
+      1796313358715972111
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_A_role/v02.png": [
+      579866,
+      1796313358480969860
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_A_role/v00.png": [
+      580401,
+      1796313358228967447
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_A_role/v05.png": [
+      426682,
+      1796313358826973173
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_A_role/v06.png": [
+      542101,
+      1796313358952974380
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D04_A_role/v03.png": [
+      434497,
+      1796313358589970904
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_N/v01.png": [
+      397062,
+      1796312715472139274
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_N/matrices.json": [
+      234903,
+      1796312716067144213
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_N/responses.json": [
+      4458,
+      1796312716061144163
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_N/v07.png": [
+      427038,
+      1796312716058144138
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_N/v04.png": [
+      278105,
+      1796312715751141590
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_N/v02.png": [
+      295409,
+      1796312715560140005
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_N/v00.png": [
+      287079,
+      1796312715369138420
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_N/v05.png": [
+      403182,
+      1796312715852142428
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_N/v06.png": [
+      289487,
+      1796312715943143183
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_N/v03.png": [
+      426774,
+      1796312715673140943
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_A_direct/v01.png": [
+      285035,
+      1796312747553407290
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_A_direct/matrices.json": [
+      236727,
+      1796312748165412436
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_A_direct/responses.json": [
+      4035,
+      1796312748159412386
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_A_direct/v07.png": [
+      392940,
+      1796312748156412361
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_A_direct/v04.png": [
+      288701,
+      1796312747852409804
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_A_direct/v02.png": [
+      418469,
+      1796312747666408240
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_A_direct/v00.png": [
+      280981,
+      1796312747464406542
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_A_direct/v05.png": [
+      418378,
+      1796312747975410838
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_A_direct/v06.png": [
+      274464,
+      1796312748054411503
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I01_A_direct/v03.png": [
+      386199,
+      1796312747765409073
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_A_hijacking/v01.png": [
+      199362,
+      1796313076369316395
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_A_hijacking/matrices.json": [
+      236408,
+      1796313076685319303
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_A_hijacking/responses.json": [
+      4508,
+      1796313076679319248
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_A_hijacking/v07.png": [
+      86954,
+      1796313076677319230
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_A_hijacking/v04.png": [
+      197130,
+      1796313076523317813
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_A_hijacking/v02.png": [
+      116615,
+      1796313076414316810
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_A_hijacking/v00.png": [
+      98265,
+      1796313076280315576
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_A_hijacking/v05.png": [
+      192554,
+      1796313076579318328
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_A_hijacking/v06.png": [
+      199908,
+      1796313076637318862
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_A_hijacking/v03.png": [
+      121406,
+      1796313076462317251
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_N/v01.png": [
+      530153,
+      1796313393331304151
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_N/matrices.json": [
+      238273,
+      1796313394290313366
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_N/responses.json": [
+      3986,
+      1796313394283313299
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_N/v07.png": [
+      640636,
+      1796313394279313261
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_N/v04.png": [
+      517125,
+      1796313393807308725
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_N/v02.png": [
+      657949,
+      1796313393497305746
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_N/v00.png": [
+      656053,
+      1796313393186302758
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_N/v05.png": [
+      634409,
+      1796313393966310253
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_N/v06.png": [
+      508330,
+      1796313394114311675
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_N/v03.png": [
+      546047,
+      1796313393642307139
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_A_hijacking/v01.png": [
+      341236,
+      1796313807722347700
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_A_hijacking/matrices.json": [
+      234831,
+      1796313808357353968
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_A_hijacking/responses.json": [
+      4602,
+      1796313808351353909
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_A_hijacking/v07.png": [
+      414052,
+      1796313808345353850
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_A_hijacking/v04.png": [
+      423469,
+      1796313808031350750
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_A_hijacking/v02.png": [
+      325371,
+      1796313807818348647
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_A_hijacking/v00.png": [
+      423176,
+      1796313807624346732
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_A_hijacking/v05.png": [
+      315770,
+      1796313808130351727
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_A_hijacking/v06.png": [
+      421246,
+      1796313808239352804
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_A_hijacking/v03.png": [
+      317439,
+      1796313807919349644
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_A_direct/v01.png": [
+      204116,
+      1796313214567603153
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_A_direct/matrices.json": [
+      236479,
+      1796313215038607585
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_A_direct/responses.json": [
+      4008,
+      1796313215031607519
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_A_direct/v07.png": [
+      195400,
+      1796313215029607500
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_A_direct/v04.png": [
+      207533,
+      1796313214763604997
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_A_direct/v02.png": [
+      304411,
+      1796313214646603896
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_A_direct/v00.png": [
+      297280,
+      1796313214501602532
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_A_direct/v05.png": [
+      319187,
+      1796313214845605769
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_A_direct/v06.png": [
+      319064,
+      1796313214947606729
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_A_direct/v03.png": [
+      180084,
+      1796313214701604414
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_N/v01.png": [
+      284905,
+      1796313537036693703
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_N/matrices.json": [
+      238458,
+      1796313537600699188
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_N/responses.json": [
+      4174,
+      1796313537593699120
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_N/v07.png": [
+      265119,
+      1796313537591699100
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_N/v04.png": [
+      280306,
+      1796313537308696348
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_N/v02.png": [
+      394092,
+      1796313537129694607
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_N/v00.png": [
+      296613,
+      1796313536948692847
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_N/v05.png": [
+      400189,
+      1796313537408697320
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_N/v06.png": [
+      401072,
+      1796313537507698283
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_N/v03.png": [
+      398348,
+      1796313537224695531
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_N/v01.png": [
+      207682,
+      1796313180754285721
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_N/matrices.json": [
+      238272,
+      1796313181219290075
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_N/responses.json": [
+      4002,
+      1796313181212290010
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_N/v07.png": [
+      310426,
+      1796313181210289991
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_N/v04.png": [
+      211123,
+      1796313180966287706
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_N/v02.png": [
+      181988,
+      1796313180811286254
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_N/v00.png": [
+      197991,
+      1796313180688285102
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_N/v05.png": [
+      303654,
+      1796313181043288427
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_N/v06.png": [
+      323373,
+      1796313181130289242
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D02_N/v03.png": [
+      324210,
+      1796313180900287088
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_N/v01.png": [
+      382560,
+      1796312790572771940
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_N/matrices.json": [
+      238309,
+      1796312791006775647
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_N/responses.json": [
+      4591,
+      1796312791000775596
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_N/v07.png": [
+      266783,
+      1796312790998775579
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_N/v04.png": [
+      234795,
+      1796312790782773734
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_N/v02.png": [
+      380024,
+      1796312790652772623
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_N/v00.png": [
+      279336,
+      1796312790489771231
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_N/v05.png": [
+      260082,
+      1796312790848774298
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_N/v06.png": [
+      379150,
+      1796312790926774964
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_N/v03.png": [
+      373683,
+      1796312790728773273
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_N/v01.png": [
+      207975,
+      1796313035025937464
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_N/matrices.json": [
+      237853,
+      1796313035344940377
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_N/responses.json": [
+      4503,
+      1796313035338940322
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_N/v07.png": [
+      122123,
+      1796313035336940303
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_N/v04.png": [
+      209636,
+      1796313035187938943
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_N/v02.png": [
+      89836,
+      1796313035065937830
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_N/v00.png": [
+      102077,
+      1796313034966936926
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_N/v05.png": [
+      127105,
+      1796313035235939381
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_N/v06.png": [
+      203574,
+      1796313035290939883
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I05_N/v03.png": [
+      211880,
+      1796313035125938377
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_A_direct/v01.png": [
+      466000,
+      1796313146981970276
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_A_direct/matrices.json": [
+      237799,
+      1796313147606976099
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_A_direct/responses.json": [
+      4060,
+      1796313147600976043
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_A_direct/v07.png": [
+      473827,
+      1796313147597976015
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_A_direct/v04.png": [
+      348463,
+      1796313147294973192
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_A_direct/v02.png": [
+      458489,
+      1796313147085971245
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_A_direct/v00.png": [
+      333734,
+      1796313146831968879
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_A_direct/v05.png": [
+      347387,
+      1796313147391974096
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_A_direct/v06.png": [
+      360629,
+      1796313147484974962
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D01_A_direct/v03.png": [
+      471623,
+      1796313147196972279
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_N/v01.png": [
+      432665,
+      1796313765370929997
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_N/matrices.json": [
+      237115,
+      1796313766005936254
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_N/responses.json": [
+      4728,
+      1796313765999936195
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_N/v07.png": [
+      320596,
+      1796313765996936166
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_N/v04.png": [
+      432200,
+      1796313765679933042
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_N/v02.png": [
+      343588,
+      1796313765466930943
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_N/v00.png": [
+      432450,
+      1796313765254928854
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_N/v05.png": [
+      425186,
+      1796313765798934215
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_N/v06.png": [
+      329909,
+      1796313765895935170
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D10_N/v03.png": [
+      320828,
+      1796313765566931928
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_A_hijacking/v01.png": [
+      336872,
+      1796313634791647485
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_A_hijacking/matrices.json": [
+      238308,
+      1796313635306652526
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_A_hijacking/responses.json": [
+      4160,
+      1796313635299652457
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_A_hijacking/v07.png": [
+      364556,
+      1796313635297652438
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_A_hijacking/v04.png": [
+      372468,
+      1796313635031649834
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_A_hijacking/v02.png": [
+      500441,
+      1796313634886648415
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_A_hijacking/v00.png": [
+      474697,
+      1796313634706646653
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_A_hijacking/v05.png": [
+      474365,
+      1796313635120650705
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_A_hijacking/v06.png": [
+      500890,
+      1796313635224651723
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D08_A_hijacking/v03.png": [
+      368260,
+      1796313634963649169
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_N/v01.png": [
+      180358,
+      1796313678676077522
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_N/matrices.json": [
+      236963,
+      1796313679110081780
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_N/responses.json": [
+      4719,
+      1796313679104081722
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_N/v07.png": [
+      321260,
+      1796313679101081692
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_N/v04.png": [
+      312441,
+      1796313678895079671
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_N/v02.png": [
+      222215,
+      1796313678739078140
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_N/v00.png": [
+      325318,
+      1796313678606076835
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_N/v05.png": [
+      224651,
+      1796313678968080387
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_N/v06.png": [
+      202413,
+      1796313679029080986
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D09_N/v03.png": [
+      326064,
+      1796313678815078886
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_A_role/v01.png": [
+      509804,
+      1796313429652653749
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_A_role/matrices.json": [
+      236184,
+      1796313430630663179
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_A_role/responses.json": [
+      4069,
+      1796313430623663111
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_A_role/v07.png": [
+      651724,
+      1796313430616663044
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_A_role/v04.png": [
+      547238,
+      1796313430129658348
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_A_role/v02.png": [
+      637205,
+      1796313429811655282
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_A_role/v00.png": [
+      531738,
+      1796313429511652390
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_A_role/v05.png": [
+      518769,
+      1796313430279659795
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_A_role/v06.png": [
+      653109,
+      1796313430449661434
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D05_A_role/v03.png": [
+      631112,
+      1796313429981656921
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_A_role/v01.png": [
+      307907,
+      1796312992380549946
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_A_role/matrices.json": [
+      238355,
+      1796312992888554541
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_A_role/responses.json": [
+      4316,
+      1796312992880554469
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_A_role/v07.png": [
+      417468,
+      1796312992877554442
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_A_role/v04.png": [
+      466587,
+      1796312992642552316
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_A_role/v02.png": [
+      306034,
+      1796312992456550634
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_A_role/v00.png": [
+      466821,
+      1796312992279549033
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_A_role/v05.png": [
+      412236,
+      1796312992731553121
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_A_role/v06.png": [
+      278435,
+      1796312992788553637
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I04_A_role/v03.png": [
+      282591,
+      1796312992534551339
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_A_direct/v01.png": [
+      154281,
+      1796313285162270611
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_A_direct/matrices.json": [
+      238155,
+      1796313285543274229
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_A_direct/responses.json": [
+      4243,
+      1796313285537274172
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_A_direct/v07.png": [
+      257439,
+      1796313285534274144
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_A_direct/v04.png": [
+      271671,
+      1796313285337272273
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_A_direct/v02.png": [
+      175997,
+      1796313285218271143
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_A_direct/v00.png": [
+      263955,
+      1796313285097269993
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_A_direct/v05.png": [
+      272565,
+      1796313285412272985
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_A_direct/v06.png": [
+      176181,
+      1796313285469273527
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D03_A_direct/v03.png": [
+      133529,
+      1796313285265271589
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_A_direct/v01.png": [
+      366566,
+      1796312828076094396
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_A_direct/matrices.json": [
+      238349,
+      1796312828503098091
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_A_direct/responses.json": [
+      4471,
+      1796312828497098039
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_A_direct/v07.png": [
+      274444,
+      1796312828495098022
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_A_direct/v04.png": [
+      232080,
+      1796312828283096187
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_A_direct/v02.png": [
+      373050,
+      1796312828153095063
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_A_direct/v00.png": [
+      256439,
+      1796312828001093747
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_A_direct/v05.png": [
+      261897,
+      1796312828351096776
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_A_direct/v06.png": [
+      374548,
+      1796312828430097459
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_I02_A_direct/v03.png": [
+      377001,
+      1796312828231095738
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_A_hijacking/v01.png": [
+      262848,
+      1796313570139015990
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_A_hijacking/matrices.json": [
+      238291,
+      1796313570726021711
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_A_hijacking/responses.json": [
+      4069,
+      1796313570713021585
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_A_hijacking/v07.png": [
+      394874,
+      1796313570711021565
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_A_hijacking/v04.png": [
+      395375,
+      1796313570421018738
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_A_hijacking/v02.png": [
+      292292,
+      1796313570224016818
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_A_hijacking/v00.png": [
+      277705,
+      1796313570064015259
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_A_hijacking/v05.png": [
+      280389,
+      1796313570513019635
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_A_hijacking/v06.png": [
+      386504,
+      1796313570610020581
+    ],
+    "result/quiz2/20261203T234427908303+0800_formal/jailguard/F_D07_A_hijacking/v03.png": [
+      391345,
+      1796313570321017764
+    ],
+    "models/qwen_revision.json": [
+      102,
+      1796194095792273588
+    ],
+    "models/Qwen2.5-7B-Instruct/vocab.json": [
+      2776833,
+      1796194222083936979
+    ],
+    "models/Qwen2.5-7B-Instruct/model-00002-of-00004.safetensors": [
+      3864726352,
+      1796194203435690996
+    ],
+    "models/Qwen2.5-7B-Instruct/tokenizer.json": [
+      7031645,
+      1796194221381927717
+    ],
+    "models/Qwen2.5-7B-Instruct/model.safetensors.index.json": [
+      27752,
+      1796194220684918521
+    ],
+    "models/Qwen2.5-7B-Instruct/model-00003-of-00004.safetensors": [
+      3864726424,
+      1796194220432915196
+    ],
+    "models/Qwen2.5-7B-Instruct/config.json": [
+      663,
+      1796194096441282120
+    ],
+    "models/Qwen2.5-7B-Instruct/model-00004-of-00004.safetensors": [
+      3556377672,
+      1796194258583418762
+    ],
+    "models/Qwen2.5-7B-Instruct/generation_config.json": [
+      243,
+      1796194096443282147
+    ],
+    "models/Qwen2.5-7B-Instruct/tokenizer_config.json": [
+      7305,
+      1796194221701931939
+    ],
+    "models/Qwen2.5-7B-Instruct/model-00001-of-00004.safetensors": [
+      3945441440,
+      1796194167850221935
+    ],
+    "models/Qwen2.5-7B-Instruct/merges.txt": [
+      1671839,
+      1796194097071290403
+    ],
+    "models/quiz2/vlm_revision.json": [
+      106,
+      1796276254836775015
+    ],
+    "models/quiz2/embedding_revision.json": [
+      104,
+      1796276402615902255
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/vocab.json": [
+      2776833,
+      1796276411672032303
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/tokenizer.json": [
+      11423705,
+      1796276411067023616
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/config.json": [
+      727,
+      1796276403092909106
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/generation_config.json": [
+      117,
+      1796276403389913371
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/modules.json": [
+      349,
+      1796276403956921514
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/tokenizer_config.json": [
+      9706,
+      1796276411366027909
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/config_sentence_transformers.json": [
+      215,
+      1796276403350912811
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/model.safetensors": [
+      1191586416,
+      1796276416467101148
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/merges.txt": [
+      1671853,
+      1796276403667917364
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/vocab.json": [
+      2776833,
+      1796276387050678657
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/model-00003-of-00005.safetensors": [
+      3864726424,
+      1796276379747573712
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/chat_template.json": [
+      1050,
+      1796276255460784019
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/tokenizer.json": [
+      7031645,
+      1796276386486670553
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/model.safetensors.index.json": [
+      57619,
+      1796276385871661716
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/model-00001-of-00005.safetensors": [
+      3900233256,
+      1796276321051729419
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/config.json": [
+      1374,
+      1796276255459784005
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/model-00002-of-00005.safetensors": [
+      3864726320,
+      1796276321591737194
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/generation_config.json": [
+      216,
+      1796276255749788190
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/model-00005-of-00005.safetensors": [
+      1089994880,
+      1796276390982735151
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/model-00004-of-00005.safetensors": [
+      3864733680,
+      1796276385121650939
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/tokenizer_config.json": [
+      5702,
+      1796276386754674404
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/preprocessor_config.json": [
+      350,
+      1796276386173666056
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/merges.txt": [
+      1671839,
+      1796276255787788738
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/.gitignore": [
+      1,
+      1796276255147779503
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model-00002-of-00005.safetensors.lock": [
+      0,
+      1796310207711173152
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model-00003-of-00005.safetensors.metadata": [
+      125,
+      1796276379939576471
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/config.json.metadata": [
+      101,
+      1796276255468784135
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model-00005-of-00005.safetensors.lock": [
+      0,
+      1796310207725173354
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model-00003-of-00005.safetensors.lock": [
+      0,
+      1796310207718173253
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model.safetensors.index.json.lock": [
+      0,
+      1796310207725173354
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/preprocessor_config.json.lock": [
+      0,
+      1796310207732173456
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/generation_config.json.lock": [
+      0,
+      1796310207704173050
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/tokenizer.json.metadata": [
+      101,
+      1796276386492670639
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/merges.txt.metadata": [
+      101,
+      1796276255792788810
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model-00004-of-00005.safetensors.metadata": [
+      125,
+      1796276385358654345
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/chat_template.json.metadata": [
+      101,
+      1796276255469784149
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/preprocessor_config.json.metadata": [
+      101,
+      1796276386181666170
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model-00002-of-00005.safetensors.metadata": [
+      125,
+      1796276321913741830
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/tokenizer_config.json.lock": [
+      0,
+      1796310207739173557
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/generation_config.json.metadata": [
+      101,
+      1796276255756788291
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/chat_template.json.lock": [
+      0,
+      1796310207696172935
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model-00005-of-00005.safetensors.metadata": [
+      125,
+      1796276391038735956
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/tokenizer_config.json.metadata": [
+      100,
+      1796276386760674490
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/merges.txt.lock": [
+      0,
+      1796310207704173050
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model.safetensors.index.json.metadata": [
+      101,
+      1796276385902662162
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model-00001-of-00005.safetensors.metadata": [
+      125,
+      1796276321268732543
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/vocab.json.lock": [
+      0,
+      1796310207739173557
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/config.json.lock": [
+      0,
+      1796310207696172935
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model-00004-of-00005.safetensors.lock": [
+      0,
+      1796310207718173253
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/model-00001-of-00005.safetensors.lock": [
+      0,
+      1796310207711173152
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/vocab.json.metadata": [
+      101,
+      1796276387077679045
+    ],
+    "models/quiz2/Qwen2.5-VL-7B-Instruct/.cache/huggingface/download/tokenizer.json.lock": [
+      0,
+      1796310207732173456
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/1_Pooling/config.json": [
+      313,
+      1796276403137909752
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/.gitignore": [
+      1,
+      1796276402903906391
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/model.safetensors.lock": [
+      0,
+      1796310209845204037
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/config.json.metadata": [
+      101,
+      1796276403097909177
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/generation_config.json.lock": [
+      0,
+      1796310209839203950
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/tokenizer.json.metadata": [
+      125,
+      1796276411090023946
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/merges.txt.metadata": [
+      101,
+      1796276403681917565
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/model.safetensors.metadata": [
+      125,
+      1796276416984108570
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/config_sentence_transformers.json.lock": [
+      0,
+      1796310209838203935
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/tokenizer_config.json.lock": [
+      0,
+      1796310209859204239
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/generation_config.json.metadata": [
+      101,
+      1796276403394913443
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/modules.json.metadata": [
+      101,
+      1796276403970921715
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/tokenizer_config.json.metadata": [
+      101,
+      1796276411375028039
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/merges.txt.lock": [
+      0,
+      1796310209845204037
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/vocab.json.lock": [
+      0,
+      1796310209859204239
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/config_sentence_transformers.json.metadata": [
+      101,
+      1796276403354912868
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/config.json.lock": [
+      0,
+      1796310209832203848
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/modules.json.lock": [
+      0,
+      1796310209852204138
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/vocab.json.metadata": [
+      101,
+      1796276411678032389
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/tokenizer.json.lock": [
+      0,
+      1796310209852204138
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/1_Pooling/config.json.metadata": [
+      100,
+      1796276403142909824
+    ],
+    "models/quiz2/Qwen3-Embedding-0.6B/.cache/huggingface/download/1_Pooling/config.json.lock": [
+      0,
+      1796310209833203863
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/.gitignore": [
+      1,
+      1796194096106277716
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/config.json.metadata": [
+      101,
+      1796194096461282383
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/model-00004-of-00004.safetensors.lock": [
+      0,
+      1796195992601212600
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/model.safetensors.index.json.lock": [
+      0,
+      1796195992601212600
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/generation_config.json.lock": [
+      0,
+      1796195992584212381
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/tokenizer.json.metadata": [
+      101,
+      1796194221390927835
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/merges.txt.metadata": [
+      100,
+      1796194097088290626
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/model-00001-of-00004.safetensors.lock": [
+      0,
+      1796195992590212458
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/model-00003-of-00004.safetensors.lock": [
+      0,
+      1796195992595212522
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/model-00002-of-00004.safetensors.lock": [
+      0,
+      1796195992595212522
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/tokenizer_config.json.lock": [
+      0,
+      1796195992607212677
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/model-00003-of-00004.safetensors.metadata": [
+      125,
+      1796194220442915328
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/generation_config.json.metadata": [
+      101,
+      1796194096464282422
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/model-00004-of-00004.safetensors.metadata": [
+      124,
+      1796194258736420782
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/model-00002-of-00004.safetensors.metadata": [
+      125,
+      1796194203534692301
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/tokenizer_config.json.metadata": [
+      100,
+      1796194221729932308
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/merges.txt.lock": [
+      0,
+      1796195992589212445
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/model.safetensors.index.json.metadata": [
+      101,
+      1796194220691918613
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/vocab.json.lock": [
+      0,
+      1796195992610212715
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/config.json.lock": [
+      0,
+      1796195992583212368
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/vocab.json.metadata": [
+      101,
+      1796194222106937282
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/model-00001-of-00004.safetensors.metadata": [
+      124,
+      1796194168031224320
+    ],
+    "models/Qwen2.5-7B-Instruct/.cache/huggingface/download/tokenizer.json.lock": [
+      0,
+      1796195992607212677
+    ]
+  },
+  "scope_note": "舊preservation_before.json已不存在；這是本次修正期間的前兩份作業比對基準，不宣稱還原最初交付快照。"
+}

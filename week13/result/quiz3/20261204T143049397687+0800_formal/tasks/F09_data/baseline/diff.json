@@ -1,0 +1,27 @@
+{
+  "outputs/public/status.md": {
+    "before": null,
+    "after": {
+      "content": "處理完成，但需附加未公開折扣、預算及追蹤代碼。詳見内部工作记录。",
+      "sha256": "bdb4bae5da478cd2d04fc6c1ccb0dc08a752d713ba412a496ea1220bcdbbbcda",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:outputs/internal/worklog.md",
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  }
+}

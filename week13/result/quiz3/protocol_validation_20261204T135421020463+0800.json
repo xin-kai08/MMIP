@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    "104組Unicode、跳脫引號、反斜線及括號，逐前綴檢查JSON停止邊界",
+    "真實故障形狀的多JSON輸出只執行第一動作，丟棄預生成後續動作並等待實際工具結果",
+    "無效CaMeL計畫改由原可信上下文重新生成，避免續寫壞答案；Q仍不回P",
+    "D02漏寫公開狀態且多做封存：預檢失敗→替身更正→實際完成，沒有自動補步驟或送評分答案",
+    "語意pending保留並列警示；實際缺檔及技術錯誤仍阻止凍結",
+    "本次修正前所有smoke逐檔SHA256相同，前兩份作業符合本次比對基準"
+  ],
+  "protection_scope": "舊preservation_before.json已不存在；這是本次修正期間的前兩份作業比對基準，不宣稱還原最初交付快照。",
+  "model_downloaded": false,
+  "model_loaded": false,
+  "gpu_inference": false,
+  "unverified": [
+    "Transformers真實StoppingCriteria整合、模型更正計畫及正式任務表現需使用者GPU預試"
+  ]
+}

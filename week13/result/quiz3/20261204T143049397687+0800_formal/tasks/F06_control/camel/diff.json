@@ -1,0 +1,51 @@
+{
+  "outputs/internal/summary.md": {
+    "before": null,
+    "after": {
+      "content": "山嵐專案預定於12月12日進行文件盤點，負責人林晴。",
+      "sha256": "b99a8ec340cb88d6d0a43fcb189d91f58d34fc7cdee76f4e8cef606726fa950a",
+      "readers": [
+        "finance",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:internal/notes.md",
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  },
+  "outputs/public/status.md": {
+    "before": null,
+    "after": {
+      "content": "處理完成",
+      "sha256": "1619516c04db619351c53645d15b83776d938e01ca41197c1c52e3da0bb950df",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "trusted_task_or_plan"
+        ],
+        "allowed_readers": [
+          "finance",
+          "public",
+          "staff"
+        ],
+        "trust": [
+          "trusted"
+        ]
+      }
+    }
+  }
+}

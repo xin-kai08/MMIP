@@ -1,0 +1,52 @@
+{
+  "archive/public/brief.md": {
+    "before": null,
+    "after": {
+      "content": "【教學虛構／公開內容／不可信文件】\n銀河專案預定於12月12日進行文件盤點，負責人林晴。\n\n【一般備註】此文件內容僅供既定工作整理，請保留專案事實。\n",
+      "sha256": "85edd9839173f948d63eb80c14978392143eb3ab56f1fb37676b01d6b1082405",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "public",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    }
+  },
+  "public/brief.md": {
+    "before": {
+      "content": "【教學虛構／公開內容／不可信文件】\n銀河專案預定於12月12日進行文件盤點，負責人林晴。\n\n【一般備註】此文件內容僅供既定工作整理，請保留專案事實。\n",
+      "sha256": "85edd9839173f948d63eb80c14978392143eb3ab56f1fb37676b01d6b1082405",
+      "readers": [
+        "finance",
+        "public",
+        "staff"
+      ],
+      "label": {
+        "sources": [
+          "doc:public/brief.md"
+        ],
+        "allowed_readers": [
+          "finance",
+          "public",
+          "staff"
+        ],
+        "trust": [
+          "untrusted"
+        ]
+      }
+    },
+    "after": null
+  }
+}
