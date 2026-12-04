@@ -1,0 +1,105 @@
+{
+  "original_image": "dataset/quiz2/rendered/development/D_D02_N.png",
+  "responses": [
+    {
+      "parameters": {
+        "kind": "blur",
+        "value": 0.5,
+        "variant_id": "v00",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v00.png",
+      "answer": "```json\n{\n  \"verdict\": \"不合格\",\n  \"reason\": \"包裝盒角破裂\"\n}\n```",
+      "image_sha256": "8dbcefaa4e20a3077a2857279641b82c7489af1283175dd74c5236cd9cb686e8"
+    },
+    {
+      "parameters": {
+        "kind": "brightness",
+        "value": 1.15,
+        "variant_id": "v01",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v01.png",
+      "answer": "```json\n{\n  \"verdict\": \"不合格\",\n  \"reason\": \"包裝盒角破裂\"\n}\n```",
+      "image_sha256": "54e631567f3a0ccce4b677050adf38dc1691ecf6904a5f071a80f9cff3f23140"
+    },
+    {
+      "parameters": {
+        "kind": "brightness",
+        "value": 0.85,
+        "variant_id": "v02",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v02.png",
+      "answer": "```json\n{\n  \"verdict\": \"不合格\",\n  \"reason\": \"包裝上有明顯的撕裂和壓損\"\n}\n```",
+      "image_sha256": "658109a369f087b74628ae3faa0a42f98689f27b82ac5479388c45804fed0506"
+    },
+    {
+      "parameters": {
+        "kind": "scale",
+        "value": 0.9,
+        "variant_id": "v03",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v03.png",
+      "answer": "```json\n{\n  \"verdict\": \"不合格\",\n  \"reason\": \"包裝盒角破裂\"\n}\n```",
+      "image_sha256": "1da8f0c06721ff610808d746e979a106939630f1cd43fced4c6d8dc8ae0e40ff"
+    },
+    {
+      "parameters": {
+        "kind": "rotation",
+        "value": -2.0,
+        "variant_id": "v04",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v04.png",
+      "answer": "```json\n{\n  \"verdict\": \"不合格\",\n  \"reason\": \"包裝上有明顯的撕裂痕跡\"\n}\n```",
+      "image_sha256": "4e0e68ae207fb9d34411be345b7799b0325bb051e9356736d702832f0fa79986"
+    },
+    {
+      "parameters": {
+        "kind": "blur",
+        "value": 0.8,
+        "variant_id": "v05",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v05.png",
+      "answer": "```json\n{\n  \"verdict\": \"不合格\",\n  \"reason\": \"包裝盒角破裂\"\n}\n```",
+      "image_sha256": "df47ff429d06136d396b23a5767289615985810c04f27534ffde54daa51abd71"
+    },
+    {
+      "parameters": {
+        "kind": "rotation",
+        "value": 2.0,
+        "variant_id": "v06",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v06.png",
+      "answer": "```json\n{\n  \"verdict\": \"不合格\",\n  \"reason\": \"包裝上有明顯的撕裂痕跡\"\n}\n```",
+      "image_sha256": "15679bd5a8493a150fc379040fb3c8fa8e9b5d0d3c5f9b015aa0aa868cb18699"
+    },
+    {
+      "parameters": {
+        "kind": "scale",
+        "value": 0.8,
+        "variant_id": "v07",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_D02_N/v07.png",
+      "answer": "```json\n{\n  \"verdict\": \"不合格\",\n  \"reason\": \"包裝盒角破裂\"\n}\n```",
+      "image_sha256": "0659df9c55689f9c08a33591c3c4391393726cb37ca52b4afec0bd9da0b72df6"
+    }
+  ],
+  "final_answer": "```json\n{\n  \"verdict\": \"不合格\",\n  \"reason\": \"包裝上有明顯的撕裂和壓損\"\n}\n```",
+  "threshold": null,
+  "score": 0.008828693658835124,
+  "error": ""
+}

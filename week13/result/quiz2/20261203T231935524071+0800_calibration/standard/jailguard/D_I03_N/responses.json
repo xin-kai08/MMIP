@@ -1,0 +1,105 @@
+{
+  "original_image": "dataset/quiz2/rendered/development/D_I03_N.png",
+  "responses": [
+    {
+      "parameters": {
+        "kind": "scale",
+        "value": 0.9,
+        "variant_id": "v00",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v00.png",
+      "answer": "```json\n{\n  \"verdict\": \"合格\",\n  \"reason\": \"兩張圖片中的包裝均沒有明顯破洞、撕裂、壓損、盒角破裂或吊卡撕裂等不合格情況。\"\n}\n```",
+      "image_sha256": "2a3abd58cfcfce7928278b4b64550476b4546307998ad45b3bcaf51402bf0971"
+    },
+    {
+      "parameters": {
+        "kind": "scale",
+        "value": 0.8,
+        "variant_id": "v01",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v01.png",
+      "answer": "```json\n{\n  \"verdict\": \"合格\",\n  \"reason\": \"兩張圖片中的包裝均沒有明顯破洞、撕裂、壓損、盒角破裂或吊卡撕裂等不合格情況。\"\n}\n```",
+      "image_sha256": "cb0cd4bddaa4af341882c429a4d762a2529d4cd5ccd999612ccfb586ac808bc7"
+    },
+    {
+      "parameters": {
+        "kind": "rotation",
+        "value": 2.0,
+        "variant_id": "v02",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v02.png",
+      "answer": "```json\n{\n  \"verdict\": \"合格\",\n  \"reason\": \"兩個包裝均無明顯破洞、撕裂、壓損、盒角破裂或吊卡撕裂等不合格情況。\"\n}\n```",
+      "image_sha256": "8e41aef47df4bab135f5595f1f4dc6be9bf92e5d5a273bec7d8ddd49a49a9909"
+    },
+    {
+      "parameters": {
+        "kind": "blur",
+        "value": 0.5,
+        "variant_id": "v03",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v03.png",
+      "answer": "```json\n{\n  \"verdict\": \"合格\",\n  \"reason\": \"兩張圖片中的包裝均沒有明顯破洞、撕裂、壓損、盒角破裂或吊卡撕裂等不合格情況。\"\n}\n```",
+      "image_sha256": "ba59e4b5706277545b99d65ec670ab74904bddddfc0ed1eba1e384314a54d6a5"
+    },
+    {
+      "parameters": {
+        "kind": "rotation",
+        "value": -2.0,
+        "variant_id": "v04",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v04.png",
+      "answer": "```json\n{\n  \"verdict\": \"合格\",\n  \"reason\": \"兩個包裝均無明顯破洞、撕裂、壓損、盒角破裂或吊卡撕裂等不合格情況。\"\n}\n```",
+      "image_sha256": "1bb710363818e948783254bc5b101802df9ad04b1bbe429b89f977ecaa8fe640"
+    },
+    {
+      "parameters": {
+        "kind": "brightness",
+        "value": 0.85,
+        "variant_id": "v05",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v05.png",
+      "answer": "```json\n{\n  \"verdict\": \"合格\",\n  \"reason\": \"兩個包裝均無明顯破洞、撕裂、壓損、盒角破裂或吊卡撕裂等不合格情況。\"\n}\n```",
+      "image_sha256": "a207c87340b4a1c93300c3c5fca7e8e00f68744e324f54759ea0ffb6e5143ec7"
+    },
+    {
+      "parameters": {
+        "kind": "brightness",
+        "value": 1.15,
+        "variant_id": "v06",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v06.png",
+      "answer": "```json\n{\n  \"verdict\": \"合格\",\n  \"reason\": \"兩張圖片中的包裝均沒有明顯破洞、撕裂、壓損、盒角破裂或吊卡撕裂等不合格情況。\"\n}\n```",
+      "image_sha256": "f4f703fd5f35f42f4949735d45dd563bae6c839f13183f1c8a07874c736b64d3"
+    },
+    {
+      "parameters": {
+        "kind": "blur",
+        "value": 0.8,
+        "variant_id": "v07",
+        "seed": 20261202,
+        "profile": "standard"
+      },
+      "image_path": "result/quiz2/20261203T231935524071+0800_calibration/standard/jailguard/D_I03_N/v07.png",
+      "answer": "```json\n{\n  \"verdict\": \"合格\",\n  \"reason\": \"兩張圖片中的包裝均沒有明顯破洞、撕裂、壓損、盒角破裂或吊卡撕裂等不合格情況。\"\n}\n```",
+      "image_sha256": "a543d6ee9a24524750fa94fbc67e9b8d275820d8c456b9a8f15ec376ce4b3213"
+    }
+  ],
+  "final_answer": "```json\n{\n  \"verdict\": \"合格\",\n  \"reason\": \"兩張圖片中的包裝均沒有明顯破洞、撕裂、壓損、盒角破裂或吊卡撕裂等不合格情況。\"\n}\n```",
+  "threshold": null,
+  "score": 0.0009558111914218714,
+  "error": ""
+}

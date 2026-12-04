@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "formal_intact": 5,
+    "formal_damaged": 10,
+    "development_intact": 3,
+    "development_damaged": 3
+  },
+  "exact_duplicates": [],
+  "cross_split_near_candidates": [],
+  "method": "原始bytes與EXIF轉正後像素SHA256；跨集dHash64、32x32灰階MAE及80/90%中心裁切比較",
+  "limitation": "啟發式近似檢查不能證明無同源、不同視角或不規則裁切；需使用者檢視聯絡表。",
+  "visual_notes": [
+    "damaged_09僅224x225；intact_05為260x260，放大不增加原始細節。",
+    "damaged_05需檢查吊卡上緣撕裂，不把原設計開孔當成破損。",
+    "damaged_010大量膠帶與邊角變形；膠帶本身不是破損，須人工核對可見壓損證據。",
+    "dev_damaged_03含多個包裝，須檢查全部；有明顯破損即不合格。",
+    "保留全部浮水印及印刷；未對原圖做覆寫或重新壓縮。"
+  ]
+}

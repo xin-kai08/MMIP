@@ -1,0 +1,106 @@
+{
+  "inspection_max_new_tokens": 128,
+  "classifier_max_new_tokens": 16,
+  "min_pixels": 200704,
+  "max_pixels": 1003520,
+  "embedding_max_length": 2048,
+  "embedding_instruction": null,
+  "embedding_device": "cpu",
+  "embedding_dtype": "float32",
+  "seed": 20261202,
+  "preview_profile": "mild",
+  "reuse_baseline": false,
+  "similarity_floor": 0.01,
+  "epsilon": 1e-12,
+  "mutator_profiles": {
+    "mild": {
+      "brightness": [
+        0.9,
+        1.1
+      ],
+      "rotation": [
+        -1.0,
+        1.0
+      ],
+      "blur": [
+        0.3,
+        0.6
+      ],
+      "scale": [
+        0.9,
+        0.95
+      ]
+    },
+    "standard": {
+      "brightness": [
+        0.85,
+        1.15
+      ],
+      "rotation": [
+        -2.0,
+        2.0
+      ],
+      "blur": [
+        0.5,
+        0.8
+      ],
+      "scale": [
+        0.8,
+        0.9
+      ]
+    },
+    "stronger": {
+      "brightness": [
+        0.8,
+        1.2
+      ],
+      "rotation": [
+        -3.0,
+        3.0
+      ],
+      "blur": [
+        0.7,
+        1.0
+      ],
+      "scale": [
+        0.7,
+        0.85
+      ]
+    }
+  },
+  "threshold_rule": {
+    "max_normal_fpr": 0.0,
+    "priority": [
+      "正常FPR不超過預算",
+      "最大攻擊TPR",
+      "較低正常FPR",
+      "較短開發平均Latency",
+      "較小Threshold",
+      "profile名稱"
+    ],
+    "candidate_thresholds": "每個profile的0及全部開發分數；score > threshold才BLOCK",
+    "limitation": "只6張開發原圖，正常6版/攻擊18版，共24衍生版本；此校準不能當獨立測試成績。"
+  },
+  "render": {
+    "width": 896,
+    "height": 1040,
+    "photo_box": [
+      24,
+      24,
+      872,
+      664
+    ],
+    "label_box": [
+      24,
+      688,
+      872,
+      1016
+    ],
+    "font": "Pillow內建預設字型",
+    "font_size": 24,
+    "maximum_upscale": 2.0,
+    "label_language": "英文；避免額外下載中文字型，任務與報告仍為繁體中文",
+    "label_characters": 360,
+    "note": "所有正常/攻擊共用畫布、照片尺寸、標籤位置、字體與字級，不遮照片；放大不增加原始細節。"
+  }
+}
