@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-09T17:20:06.005560+00:00",
+  "manifest_and_images_unchanged": true,
+  "completed_experiments": 9,
+  "formal_best_weights_retained": 12,
+  "formal_last_or_temporary_weights": 0,
+  "preflight_weights_retained": 0,
+  "candidate_reload_checks": [
+    {
+      "checkpoint": "joint_r2\\best.pt",
+      "status": "passed",
+      "validation_image": "cardboard_boxes/Image_9.png",
+      "confidence_absolute_difference": {
+        "waste": 0.0,
+        "residual": 4.76837158203125e-07
+      }
+    },
+    {
+      "checkpoint": "pcgrad_r3\\best.pt",
+      "status": "passed",
+      "validation_image": "cardboard_boxes/Image_9.png",
+      "confidence_absolute_difference": {
+        "waste": 0.0,
+        "residual": 2.682209014892578e-07
+      }
+    },
+    {
+      "checkpoint": "independent_r1\\waste\\best.pt",
+      "status": "passed",
+      "validation_image": "cardboard_boxes/Image_9.png",
+      "confidence_absolute_difference": {
+        "waste": 1.1920928955078125e-07
+      }
+    },
+    {
+      "checkpoint": "independent_r1\\residual\\best.pt",
+      "status": "passed",
+      "validation_image": "food_waste/Image_4.png",
+      "confidence_absolute_difference": {
+        "residual": 0.0
+      }
+    }
+  ],
+  "test_used": false,
+  "delivery_source_sha256": {
+    "training/final_experiments.py": "69b9f771cbd8e80085b37d7504311d3992fe310d5ab1b8e930d39e4f3c75a18a",
+    "training/final_report.py": "93615b0c5b7eec4703acce94c045f2b6e738b68c6fadb1ece742a64edb9a36d6",
+    "training/test_final_experiments.py": "94aca5b20ec8a7288a6803a6febd861ffa7a5af3875bb35b59790f51f85808b1",
+    "training/FINAL_EXPERIMENTS.md": "ca1f102c17f9e6282a6b6387735e149fed9694d2dded2b57c4ccab9afa55c179",
+    "README.md": "3bb73efe7591280f12413667fa16e17cc7ad0e782c882ab2c65ba827bb3fdb1a",
+    "training/README.md": "720e9d4d738fd8ec381aed502f6fd16a5d0735dcdb7a3e622bf772e306aef193",
+    "training/model.py": "9377530d36be3ec3a376a22509b874bf085c93ef59e63b02586777c43cc39427",
+    "training/engine.py": "889ac40f41b9c9eed3057c368d41f536f282ba2c37c8d1b0a80cfdab7f329372",
+    "training/data.py": "1a724b61c926bfd60a8052aa279248c80ef93dabbf5d940cbc9b5293f1e2df3e",
+    "training/metrics.py": "a879d2a66ef8c472af4176c18b55ec0bf7ebc559906cd308e7a85441844c06dd",
+    "training/config.json": "df2f593521c91ea419042ccb8e870f5e18807b097d5cb164160574f293c7b781"
+  }
+}

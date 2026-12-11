@@ -1,0 +1,10 @@
+﻿mode,round,status,score,backbone_lr,head_lr,directory
+joint,1,early_stopped,0.9418936603618098,1e-05,0.0001,D:\project\MMIP\middle\training\runs\final_20261209\joint_r1
+pcgrad,1,early_stopped,0.9423976751555567,1e-05,0.0001,D:\project\MMIP\middle\training\runs\final_20261209\pcgrad_r1
+independent,1,completed,0.9443234960522608,1e-05,0.0001,D:\project\MMIP\middle\training\runs\final_20261209\independent_r1
+joint,2,early_stopped,0.943634195069324,3.0000000000000004e-05,0.00030000000000000003,D:\project\MMIP\middle\training\runs\final_20261209\joint_r2
+pcgrad,2,early_stopped,0.943634195069324,3.0000000000000004e-05,0.00030000000000000003,D:\project\MMIP\middle\training\runs\final_20261209\pcgrad_r2
+independent,2,completed,0.9417133493453202,3.0000000000000004e-05,0.00030000000000000003,D:\project\MMIP\middle\training\runs\final_20261209\independent_r2
+joint,3,early_stopped,0.9373645283661758,1.5000000000000002e-05,0.00015000000000000001,D:\project\MMIP\middle\training\runs\final_20261209\joint_r3
+pcgrad,3,early_stopped,0.947412781813467,1.5000000000000002e-05,0.00015000000000000001,D:\project\MMIP\middle\training\runs\final_20261209\pcgrad_r3
+independent,3,completed,0.9180618465202584,5e-06,5e-05,D:\project\MMIP\middle\training\runs\final_20261209\independent_r3

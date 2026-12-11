@@ -1,0 +1,4 @@
+﻿mode,round,status,score,backbone_lr,head_lr,directory
+joint,1,completed,0.18749999999999997,1e-05,0.0001,D:\project\MMIP\middle\training\runs\final_preflight_20261209\joint_r1
+pcgrad,1,completed,0.18749999999999997,1e-05,0.0001,D:\project\MMIP\middle\training\runs\final_preflight_20261209\pcgrad_r1
+independent,1,completed,0.18749999999999997,1e-05,0.0001,D:\project\MMIP\middle\training\runs\final_preflight_20261209\independent_r1

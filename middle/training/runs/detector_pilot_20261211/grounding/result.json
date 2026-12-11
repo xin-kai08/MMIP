@@ -1,0 +1,59 @@
+{
+  "status": "completed",
+  "model": "grounding",
+  "device": "cuda",
+  "images": 30,
+  "reference_cases": 29,
+  "summary": [
+    {
+      "folder": "glass_beverage_bottles",
+      "images": 6,
+      "reference_cases": 6,
+      "any_proposal_iou50": 4,
+      "click_selected_iou50": 4,
+      "click_crop_diagnostic_pass": 4,
+      "no_detections": 1
+    },
+    {
+      "folder": "paper_cups",
+      "images": 6,
+      "reference_cases": 6,
+      "any_proposal_iou50": 5,
+      "click_selected_iou50": 4,
+      "click_crop_diagnostic_pass": 3,
+      "no_detections": 0
+    },
+    {
+      "folder": "plastic_water_bottles",
+      "images": 6,
+      "reference_cases": 5,
+      "any_proposal_iou50": 4,
+      "click_selected_iou50": 3,
+      "click_crop_diagnostic_pass": 3,
+      "no_detections": 1
+    },
+    {
+      "folder": "plastic_food_containers",
+      "images": 6,
+      "reference_cases": 6,
+      "any_proposal_iou50": 5,
+      "click_selected_iou50": 3,
+      "click_crop_diagnostic_pass": 3,
+      "no_detections": 0
+    },
+    {
+      "folder": "styrofoam_food_containers",
+      "images": 6,
+      "reference_cases": 6,
+      "any_proposal_iou50": 4,
+      "click_selected_iou50": 3,
+      "click_crop_diagnostic_pass": 3,
+      "no_detections": 1
+    }
+  ],
+  "fallback_triggered": true,
+  "seconds_including_load_and_render": 106.4624785000924,
+  "peak_cuda_allocated_mb": 1191.59521484375,
+  "images_evaluated_from_classifier_test": false,
+  "finished_at": "2026-12-11T09:14:21.777034+00:00"
+}

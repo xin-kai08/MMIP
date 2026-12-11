@@ -1,0 +1,422 @@
+{
+  "metrics": {
+    "all": {
+      "waste": {
+        "n": 180,
+        "loss": 0.14165682037362584,
+        "accuracy": 0.9666666666666667,
+        "macro_f1": 0.9620957845305781,
+        "per_class": [
+          {
+            "label": "general",
+            "precision": 1.0,
+            "recall": 0.9375,
+            "f1": 0.967741935483871,
+            "support": 32
+          },
+          {
+            "label": "glass",
+            "precision": 0.9545454545454546,
+            "recall": 0.9130434782608695,
+            "f1": 0.9333333333333332,
+            "support": 23
+          },
+          {
+            "label": "food_waste",
+            "precision": 1.0,
+            "recall": 0.9523809523809523,
+            "f1": 0.975609756097561,
+            "support": 21
+          },
+          {
+            "label": "other_recycling",
+            "precision": 0.9537037037037037,
+            "recall": 0.9903846153846154,
+            "f1": 0.9716981132075472,
+            "support": 104
+          }
+        ],
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            21,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            20,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            103
+          ]
+        ],
+        "classes": [
+          "general",
+          "glass",
+          "food_waste",
+          "other_recycling"
+        ]
+      },
+      "residual": {
+        "n": 112,
+        "loss": 0.2651113223901242,
+        "accuracy": 0.9017857142857143,
+        "macro_f1": 0.8612581024221978,
+        "per_class": [
+          {
+            "label": "none",
+            "precision": 0.9,
+            "recall": 0.6923076923076923,
+            "f1": 0.7826086956521738,
+            "support": 13
+          },
+          {
+            "label": "food",
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9,
+            "support": 20
+          },
+          {
+            "label": "liquid",
+            "precision": 0.75,
+            "recall": 0.8823529411764706,
+            "f1": 0.8108108108108107,
+            "support": 17
+          },
+          {
+            "label": "not_assessable",
+            "precision": 0.9516129032258065,
+            "recall": 0.9516129032258065,
+            "f1": 0.9516129032258065,
+            "support": 62
+          }
+        ],
+        "confusion_matrix": [
+          [
+            9,
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            18,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            15,
+            1
+          ],
+          [
+            0,
+            2,
+            1,
+            59
+          ]
+        ],
+        "classes": [
+          "none",
+          "food",
+          "liquid",
+          "not_assessable"
+        ]
+      }
+    },
+    "original": {
+      "waste": {
+        "n": 176,
+        "loss": 0.14452187812058914,
+        "accuracy": 0.9659090909090909,
+        "macro_f1": 0.9618183150522207,
+        "per_class": [
+          {
+            "label": "general",
+            "precision": 1.0,
+            "recall": 0.9375,
+            "f1": 0.967741935483871,
+            "support": 32
+          },
+          {
+            "label": "glass",
+            "precision": 0.9545454545454546,
+            "recall": 0.9130434782608695,
+            "f1": 0.9333333333333332,
+            "support": 23
+          },
+          {
+            "label": "food_waste",
+            "precision": 1.0,
+            "recall": 0.9523809523809523,
+            "f1": 0.975609756097561,
+            "support": 21
+          },
+          {
+            "label": "other_recycling",
+            "precision": 0.9519230769230769,
+            "recall": 0.99,
+            "f1": 0.9705882352941176,
+            "support": 100
+          }
+        ],
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            21,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            20,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            99
+          ]
+        ],
+        "classes": [
+          "general",
+          "glass",
+          "food_waste",
+          "other_recycling"
+        ]
+      },
+      "residual": {
+        "n": 108,
+        "loss": 0.23908863547790218,
+        "accuracy": 0.9074074074074074,
+        "macro_f1": 0.8705532555153048,
+        "per_class": [
+          {
+            "label": "none",
+            "precision": 0.9,
+            "recall": 0.75,
+            "f1": 0.8181818181818182,
+            "support": 12
+          },
+          {
+            "label": "food",
+            "precision": 0.8888888888888888,
+            "recall": 0.8888888888888888,
+            "f1": 0.8888888888888888,
+            "support": 18
+          },
+          {
+            "label": "liquid",
+            "precision": 0.7777777777777778,
+            "recall": 0.875,
+            "f1": 0.823529411764706,
+            "support": 16
+          },
+          {
+            "label": "not_assessable",
+            "precision": 0.9516129032258065,
+            "recall": 0.9516129032258065,
+            "f1": 0.9516129032258065,
+            "support": 62
+          }
+        ],
+        "confusion_matrix": [
+          [
+            9,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            16,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            14,
+            1
+          ],
+          [
+            0,
+            2,
+            1,
+            59
+          ]
+        ],
+        "classes": [
+          "none",
+          "food",
+          "liquid",
+          "not_assessable"
+        ]
+      }
+    },
+    "generated": {
+      "waste": {
+        "n": 4,
+        "loss": 0.015594279507240572,
+        "accuracy": 1.0,
+        "macro_f1": 0.25,
+        "per_class": [
+          {
+            "label": "general",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          {
+            "label": "glass",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          {
+            "label": "food_waste",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          {
+            "label": "other_recycling",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 4
+          }
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "classes": [
+          "general",
+          "glass",
+          "food_waste",
+          "other_recycling"
+        ]
+      },
+      "residual": {
+        "n": 4,
+        "loss": 0.9677238690201193,
+        "accuracy": 0.75,
+        "macro_f1": 0.41666666666666663,
+        "per_class": [
+          {
+            "label": "none",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          },
+          {
+            "label": "food",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          },
+          {
+            "label": "liquid",
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "support": 1
+          },
+          {
+            "label": "not_assessable",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "classes": [
+          "none",
+          "food",
+          "liquid",
+          "not_assessable"
+        ]
+      }
+    }
+  },
+  "seconds": 1.931408799951896,
+  "peak_memory_mb": 147.37109375,
+  "source": "single_frozen_checkpoint_evaluation",
+  "evaluated_again": false
+}

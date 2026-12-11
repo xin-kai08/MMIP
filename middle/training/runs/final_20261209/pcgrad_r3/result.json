@@ -1,0 +1,15 @@
+{
+  "status": "early_stopped",
+  "task": null,
+  "mode": "pcgrad",
+  "completed_epochs": 26,
+  "best_score": 0.947412781813467,
+  "seconds": 1028.2444678000174,
+  "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r3\\best.pt",
+  "peak_memory_mb": 1629.162109375,
+  "test_used": false,
+  "ended_at": "2026-12-09T17:02:46.314186+00:00",
+  "deleted_files": [
+    "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r3\\last.pt"
+  ]
+}

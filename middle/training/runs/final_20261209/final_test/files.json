@@ -1,0 +1,68 @@
+{
+  "total_bytes": 210544,
+  "files": [
+    {
+      "path": "comparison.csv",
+      "bytes": 648
+    },
+    {
+      "path": "delivery.json",
+      "bytes": 2441
+    },
+    {
+      "path": "independent_metrics.json",
+      "bytes": 9212
+    },
+    {
+      "path": "independent_predictions.csv",
+      "bytes": 28108
+    },
+    {
+      "path": "joint_metrics.json",
+      "bytes": 9181
+    },
+    {
+      "path": "joint_predictions.csv",
+      "bytes": 28024
+    },
+    {
+      "path": "locked_policy_predictions.csv",
+      "bytes": 28068
+    },
+    {
+      "path": "locked_policy_test.json",
+      "bytes": 4044
+    },
+    {
+      "path": "pcgrad_metrics.json",
+      "bytes": 9183
+    },
+    {
+      "path": "pcgrad_predictions.csv",
+      "bytes": 28069
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 6971
+    },
+    {
+      "path": "results.json",
+      "bytes": 40216
+    },
+    {
+      "path": "selection_lock.json",
+      "bytes": 3908
+    },
+    {
+      "path": "status.json",
+      "bytes": 245
+    },
+    {
+      "path": "validation_complementarity.json",
+      "bytes": 12226
+    }
+  ],
+  "deleted_files": [],
+  "new_weight_files": [],
+  "old_outputs_overwritten": false
+}

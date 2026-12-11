@@ -1,0 +1,53 @@
+{
+  "selection": "original validation Macro-F1 mean, unchanged predeclared criterion",
+  "best_validation_candidate": "pcgrad",
+  "strategies": {
+    "joint": {
+      "round": 2,
+      "validation_macro_f1_average": 0.943634195069324,
+      "checkpoints": [
+        {
+          "path": "joint_r2\\best.pt",
+          "sha256": "7e8f91846e7ad8dc55fd0a02d8d54ac0372e9fa1b0ebc000d2373116a29096e5",
+          "bytes": 16371806,
+          "task": null,
+          "epoch": 14
+        }
+      ]
+    },
+    "pcgrad": {
+      "round": 3,
+      "validation_macro_f1_average": 0.947412781813467,
+      "checkpoints": [
+        {
+          "path": "pcgrad_r3\\best.pt",
+          "sha256": "41214626032b3439b4a44c1a615c01048fed3bdf246db3aa30e3fda61cfb482a",
+          "bytes": 16371806,
+          "task": null,
+          "epoch": 21
+        }
+      ]
+    },
+    "independent": {
+      "round": 1,
+      "validation_macro_f1_average": 0.9443234960522608,
+      "checkpoints": [
+        {
+          "path": "independent_r1\\waste\\best.pt",
+          "sha256": "33ba3eb90eeef688770b8d05b2ca01e5f1d39fc9b6a530b456546d403c0f9c96",
+          "bytes": 16350562,
+          "task": "waste",
+          "epoch": 13
+        },
+        {
+          "path": "independent_r1\\residual\\best.pt",
+          "sha256": "72439e6c6cc05ab48db856b21d4b12fc40666893fdb677575e0839a6f4f5e01a",
+          "bytes": 16350562,
+          "task": "residual",
+          "epoch": 19
+        }
+      ]
+    }
+  },
+  "test_used": false
+}

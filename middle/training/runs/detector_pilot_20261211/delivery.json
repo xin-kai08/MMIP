@@ -1,0 +1,150 @@
+{
+  "status": "passed",
+  "generated_at": "2026-12-11T09:25:46.351468+00:00",
+  "environment": {
+    "python": "3.12.13 (main, Aug  7 2026, 02:26:41) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121"
+  },
+  "source_sha256": {
+    "vision/__init__.py": "974a0e299c7928b292bdd40f5ed2361141ab7c6d42b31e8b804b489f1741c3ab",
+    "vision/detector_pilot.py": "a7244f86362ef9f57ac49182ef13d8d05d2228e8356535a25fdac68bdf8335fe",
+    "vision/test_detector_pilot.py": "fc5cc87a51fe50f1eb2e408a8642773094bf71f375400cba85ce4dcad7e76b82",
+    "vision/pilot_cases_20261211.json": "6da98447291c08c56be2641d455ba7796bb8e90ba2357d1071a960000dbe29d9",
+    "vision/requirements.txt": "3512bd95779ff06ffba71d75985df500784dfc9a0ae2834ba20770337c738587",
+    "vision/README.md": "d5b9f0c64fd6e294a271280c01f349d371065e84ed45843a429d9a27b31d6e4f",
+    "README.md": "d856446fd165f6dcc1ae6619dbcc81080e9c3b3601dbb0f7cb78bb40d06aa4b7",
+    "training/README.md": "c888931c32613fbf563930af71b83192c335f206e1626d7f12aaeb6fc01a3c18"
+  },
+  "new_versioned_files": [
+    "vision/__init__.py",
+    "vision/detector_pilot.py",
+    "vision/test_detector_pilot.py",
+    "vision/pilot_cases_20261211.json",
+    "vision/requirements.txt",
+    "vision/README.md"
+  ],
+  "modified_documentation": [
+    "README.md",
+    "training/README.md"
+  ],
+  "dependency_changes": {
+    "added": {
+      "urllib3": "2.8.0",
+      "charset-normalizer": "3.5.3",
+      "ultralytics-thop": "2.2.5",
+      "tqdm": "4.70.1",
+      "safetensors": "0.8.0",
+      "PyYAML": "6.0.4",
+      "scipy": "1.18.1",
+      "kiwisolver": "1.5.1",
+      "cycler": "0.12.1",
+      "huggingface_hub": "0.36.2",
+      "psutil": "7.2.2",
+      "tzdata": "2026.6",
+      "opencv-python": "4.11.0.86",
+      "ultralytics": "8.3.203",
+      "contourpy": "1.4.0",
+      "regex": "2026.12.10",
+      "packaging": "26.4",
+      "requests": "2.34.2",
+      "matplotlib": "3.11.2",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "4.0.0",
+      "polars-runtime-32": "2.2.0",
+      "fonttools": "4.69.1",
+      "tokenizers": "0.21.4",
+      "polars": "2.2.0",
+      "transformers": "4.51.3",
+      "colorama": "0.4.6"
+    },
+    "changed": {},
+    "removed": {}
+  },
+  "new_installed_packages_logical_bytes": 495419995,
+  "weights": [
+    {
+      "model": "yolo",
+      "path": ".cache\\detectors\\yolo11n.pt",
+      "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "bytes": 5613764
+    },
+    {
+      "model": "grounding",
+      "path": ".cache\\detectors\\grounding-dino-tiny\\model.safetensors",
+      "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+      "bytes": 689359096
+    }
+  ],
+  "new_raw_images": 0,
+  "new_classifier_weights": 0,
+  "classifier_test_reevaluated": false,
+  "original_labels_manifest_images_verified": true,
+  "selected_classification_weights_and_legacy_unchanged": true,
+  "samples_sha256": "4b4151fe80bf423a504bcccc15f088ab938321edeb5ad71108cb58cfbe1159da",
+  "annotations_sha256": "3d514855d51bda1d1732a9daea3789ca76d6f4efc76700e81d50c96a5200b69f",
+  "reference_status": "provisional Codex visual reference, not independent human ground truth",
+  "reference_created_before_detector_inference": true,
+  "completed_model_runs": {
+    "yolo": 30,
+    "grounding": 30
+  },
+  "test_checks": {
+    "vision": 8,
+    "training_new": 6,
+    "evaluation": 7,
+    "training_original": 9,
+    "total": 30,
+    "pip_check": "passed"
+  },
+  "dependency_import_after_cache_cleanup": "passed",
+  "cache_cleanup": {
+    "path": ".cache/uv",
+    "action": "uv cache clean",
+    "files_reported_removed": 6337,
+    "logical_MiB_reported_removed": 486.5,
+    "actual_disk_release_not_claimed_due_to_possible_hardlinks": true,
+    "guard": "resolved project-local cache; creation time within 5 seconds of this pilot"
+  },
+  "moved_settings": [
+    {
+      "source": "Ultralytics/settings.json",
+      "destination": "training/runs/detector_pilot_20261211/ultralytics_settings/Ultralytics/settings.json"
+    },
+    {
+      "source": "Ultralytics/persistent_cache.json",
+      "destination": "training/runs/detector_pilot_20261211/ultralytics_settings/Ultralytics/persistent_cache.json"
+    }
+  ],
+  "removed_empty_directories": [
+    "Ultralytics"
+  ],
+  "deleted_existing_user_data": [],
+  "new_environments": 0,
+  "engineering_notes": [
+    "Original model runs both completed without inference exceptions",
+    "Ultralytics initial config-parent absence caused cwd fallback; settings moved into pilot and mkdir fixed",
+    "A curl HEAD diagnostic under sandbox failed SEC_E_NO_CREDENTIALS; actual approved PowerShell weight download completed",
+    "Grounding API keyword checked before inference: threshold replaces stale model-card box_threshold parameter name, same numeric value",
+    "Grounding labels FutureWarning addressed after run by conditional text_labels access; no raw predictions changed",
+    "Post-run additions were prepare-from-versioned-inputs, report/UI rendering and file/provenance reporting; detector settings and reference boxes unchanged"
+  ],
+  "unsupported_claims": [
+    "No independently human-validated bbox ground truth",
+    "No formal detector mAP",
+    "No LLM or VLM evaluated",
+    "No deployed Agent selection or automatic two-detector routing validated"
+  ],
+  "real_classifier_retraining_performed": false,
+  "unit_tests_include_synthetic_optimizer_steps": true,
+  "artifact_checks": {
+    "all_60_model_previews_decode": true,
+    "all_60_html_image_links_exist": true,
+    "rescored_geometry_matches_saved_predictions": true,
+    "all_10_model_contact_sheets_visually_inspected": true,
+    "original_5_source_contact_sheets_inspected_before_inference": true,
+    "bundle_hashes_match_frozen_references": true,
+    "raw_predictions_unchanged": true
+  }
+}

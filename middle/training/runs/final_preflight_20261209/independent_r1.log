@@ -1,0 +1,2 @@
+{"run": "waste", "task": "waste", "epoch": 1, "score": 0.08333333333333333, "best": 0.08333333333333333, "conflict": null, "seconds": 1.121483499999158}
+{"run": "residual", "task": "residual", "epoch": 1, "score": 0.29166666666666663, "best": 0.29166666666666663, "conflict": null, "seconds": 0.4134617999661714}

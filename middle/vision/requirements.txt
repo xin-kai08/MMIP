@@ -1,0 +1,5 @@
+# Add to the existing .venv with the pilot's constraints.txt; retain torch/torchvision.
+ultralytics==8.3.203
+opencv-python==4.11.0.86
+# Install the following only if YOLO's predefined fallback trigger is reached.
+transformers==4.51.3

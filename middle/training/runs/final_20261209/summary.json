@@ -1,0 +1,677 @@
+[
+  {
+    "mode": "joint",
+    "round": 1,
+    "config": {
+      "seed": 42,
+      "split_ratios": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "model": "efficientnet_b0",
+      "weights": "IMAGENET1K_V1",
+      "waste_classes": [
+        "general",
+        "glass",
+        "food_waste",
+        "other_recycling"
+      ],
+      "residual_classes": [
+        "none",
+        "food",
+        "liquid",
+        "not_assessable"
+      ],
+      "input_size": 224,
+      "dropout": 0.2,
+      "batch_size": 8,
+      "num_workers": 0,
+      "backbone_lr": 1e-05,
+      "head_lr": 0.0001,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "patience": 5,
+      "min_delta": 0.0,
+      "amp": false,
+      "device": "cuda",
+      "preprocessing": "letterbox_bicubic_224_imagenet_normalize",
+      "horizontal_flip": 0.5,
+      "brightness_contrast": 0.05,
+      "confidence_threshold": 0.6,
+      "eval_plan": [
+        "stage1_best",
+        "stage2_best"
+      ],
+      "allow_weight_download": false,
+      "residual_loss_weight": 1.0
+    },
+    "score": 0.9418936603618098,
+    "status": "early_stopped",
+    "return_code": 0,
+    "result": {
+      "status": "early_stopped",
+      "task": null,
+      "mode": "joint",
+      "completed_epochs": 29,
+      "best_score": 0.9418936603618098,
+      "seconds": 1343.0331643999089,
+      "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\joint_r1\\best.pt",
+      "peak_memory_mb": 917.0126953125,
+      "test_used": false,
+      "ended_at": "2026-12-09T15:19:18.465904+00:00",
+      "deleted_files": [
+        "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\joint_r1\\last.pt"
+      ]
+    },
+    "directory": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\joint_r1"
+  },
+  {
+    "mode": "pcgrad",
+    "round": 1,
+    "config": {
+      "seed": 42,
+      "split_ratios": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "model": "efficientnet_b0",
+      "weights": "IMAGENET1K_V1",
+      "waste_classes": [
+        "general",
+        "glass",
+        "food_waste",
+        "other_recycling"
+      ],
+      "residual_classes": [
+        "none",
+        "food",
+        "liquid",
+        "not_assessable"
+      ],
+      "input_size": 224,
+      "dropout": 0.2,
+      "batch_size": 8,
+      "num_workers": 0,
+      "backbone_lr": 1e-05,
+      "head_lr": 0.0001,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "patience": 5,
+      "min_delta": 0.0,
+      "amp": false,
+      "device": "cuda",
+      "preprocessing": "letterbox_bicubic_224_imagenet_normalize",
+      "horizontal_flip": 0.5,
+      "brightness_contrast": 0.05,
+      "confidence_threshold": 0.6,
+      "eval_plan": [
+        "stage1_best",
+        "stage2_best"
+      ],
+      "allow_weight_download": false,
+      "residual_loss_weight": 1.0
+    },
+    "score": 0.9423976751555567,
+    "status": "early_stopped",
+    "return_code": 0,
+    "result": {
+      "status": "early_stopped",
+      "task": null,
+      "mode": "pcgrad",
+      "completed_epochs": 26,
+      "best_score": 0.9423976751555567,
+      "seconds": 1084.3859943000134,
+      "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r1\\best.pt",
+      "peak_memory_mb": 1629.162109375,
+      "test_used": false,
+      "ended_at": "2026-12-09T15:37:27.860510+00:00",
+      "deleted_files": [
+        "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r1\\last.pt"
+      ]
+    },
+    "directory": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r1"
+  },
+  {
+    "mode": "independent",
+    "round": 1,
+    "config": {
+      "seed": 42,
+      "split_ratios": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "model": "efficientnet_b0",
+      "weights": "IMAGENET1K_V1",
+      "waste_classes": [
+        "general",
+        "glass",
+        "food_waste",
+        "other_recycling"
+      ],
+      "residual_classes": [
+        "none",
+        "food",
+        "liquid",
+        "not_assessable"
+      ],
+      "input_size": 224,
+      "dropout": 0.2,
+      "batch_size": 8,
+      "num_workers": 0,
+      "backbone_lr": 1e-05,
+      "head_lr": 0.0001,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "patience": 5,
+      "min_delta": 0.0,
+      "amp": false,
+      "device": "cuda",
+      "preprocessing": "letterbox_bicubic_224_imagenet_normalize",
+      "horizontal_flip": 0.5,
+      "brightness_contrast": 0.05,
+      "confidence_threshold": 0.6,
+      "eval_plan": [
+        "stage1_best",
+        "stage2_best"
+      ],
+      "allow_weight_download": false,
+      "residual_loss_weight": 1.0
+    },
+    "score": 0.9443234960522608,
+    "status": "completed",
+    "return_code": 0,
+    "result": {
+      "status": "completed",
+      "tasks": [
+        {
+          "status": "early_stopped",
+          "task": "waste",
+          "mode": "independent",
+          "completed_epochs": 18,
+          "best_score": 0.9644887704634627,
+          "seconds": 535.541572200018,
+          "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r1\\waste\\best.pt",
+          "peak_memory_mb": 805.76708984375,
+          "test_used": false,
+          "ended_at": "2026-12-09T15:46:27.896547+00:00",
+          "deleted_files": [
+            "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r1\\waste\\last.pt"
+          ]
+        },
+        {
+          "status": "early_stopped",
+          "task": "residual",
+          "mode": "independent",
+          "completed_epochs": 24,
+          "best_score": 0.9241582216410591,
+          "seconds": 493.7719009000575,
+          "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r1\\residual\\best.pt",
+          "peak_memory_mb": 804.361328125,
+          "test_used": false,
+          "ended_at": "2026-12-09T15:54:41.898448+00:00",
+          "deleted_files": [
+            "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r1\\residual\\last.pt"
+          ]
+        }
+      ],
+      "best_score": 0.9443234960522608,
+      "seconds": 1029.3134731000755,
+      "test_used": false,
+      "ended_at": "2026-12-09T15:54:41.965094+00:00"
+    },
+    "directory": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r1"
+  },
+  {
+    "mode": "joint",
+    "round": 2,
+    "config": {
+      "seed": 42,
+      "split_ratios": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "model": "efficientnet_b0",
+      "weights": "IMAGENET1K_V1",
+      "waste_classes": [
+        "general",
+        "glass",
+        "food_waste",
+        "other_recycling"
+      ],
+      "residual_classes": [
+        "none",
+        "food",
+        "liquid",
+        "not_assessable"
+      ],
+      "input_size": 224,
+      "dropout": 0.2,
+      "batch_size": 8,
+      "num_workers": 0,
+      "backbone_lr": 3.0000000000000004e-05,
+      "head_lr": 0.00030000000000000003,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "patience": 5,
+      "min_delta": 0.0,
+      "amp": false,
+      "device": "cuda",
+      "preprocessing": "letterbox_bicubic_224_imagenet_normalize",
+      "horizontal_flip": 0.5,
+      "brightness_contrast": 0.05,
+      "confidence_threshold": 0.6,
+      "eval_plan": [
+        "stage1_best",
+        "stage2_best"
+      ],
+      "allow_weight_download": false,
+      "residual_loss_weight": 1.0
+    },
+    "score": 0.943634195069324,
+    "status": "early_stopped",
+    "return_code": 0,
+    "result": {
+      "status": "early_stopped",
+      "task": null,
+      "mode": "joint",
+      "completed_epochs": 19,
+      "best_score": 0.943634195069324,
+      "seconds": 877.1635530000785,
+      "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\joint_r2\\best.pt",
+      "peak_memory_mb": 917.0126953125,
+      "test_used": false,
+      "ended_at": "2026-12-09T16:09:23.432332+00:00",
+      "deleted_files": [
+        "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\joint_r2\\last.pt"
+      ]
+    },
+    "directory": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\joint_r2"
+  },
+  {
+    "mode": "pcgrad",
+    "round": 2,
+    "config": {
+      "seed": 42,
+      "split_ratios": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "model": "efficientnet_b0",
+      "weights": "IMAGENET1K_V1",
+      "waste_classes": [
+        "general",
+        "glass",
+        "food_waste",
+        "other_recycling"
+      ],
+      "residual_classes": [
+        "none",
+        "food",
+        "liquid",
+        "not_assessable"
+      ],
+      "input_size": 224,
+      "dropout": 0.2,
+      "batch_size": 8,
+      "num_workers": 0,
+      "backbone_lr": 3.0000000000000004e-05,
+      "head_lr": 0.00030000000000000003,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "patience": 5,
+      "min_delta": 0.0,
+      "amp": false,
+      "device": "cuda",
+      "preprocessing": "letterbox_bicubic_224_imagenet_normalize",
+      "horizontal_flip": 0.5,
+      "brightness_contrast": 0.05,
+      "confidence_threshold": 0.6,
+      "eval_plan": [
+        "stage1_best",
+        "stage2_best"
+      ],
+      "allow_weight_download": false,
+      "residual_loss_weight": 1.0
+    },
+    "score": 0.943634195069324,
+    "status": "early_stopped",
+    "return_code": 0,
+    "result": {
+      "status": "early_stopped",
+      "task": null,
+      "mode": "pcgrad",
+      "completed_epochs": 19,
+      "best_score": 0.943634195069324,
+      "seconds": 755.7561543999473,
+      "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r2\\best.pt",
+      "peak_memory_mb": 1625.126953125,
+      "test_used": false,
+      "ended_at": "2026-12-09T16:22:03.466880+00:00",
+      "deleted_files": [
+        "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r2\\last.pt"
+      ]
+    },
+    "directory": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r2"
+  },
+  {
+    "mode": "independent",
+    "round": 2,
+    "config": {
+      "seed": 42,
+      "split_ratios": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "model": "efficientnet_b0",
+      "weights": "IMAGENET1K_V1",
+      "waste_classes": [
+        "general",
+        "glass",
+        "food_waste",
+        "other_recycling"
+      ],
+      "residual_classes": [
+        "none",
+        "food",
+        "liquid",
+        "not_assessable"
+      ],
+      "input_size": 224,
+      "dropout": 0.2,
+      "batch_size": 8,
+      "num_workers": 0,
+      "backbone_lr": 3.0000000000000004e-05,
+      "head_lr": 0.00030000000000000003,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "patience": 5,
+      "min_delta": 0.0,
+      "amp": false,
+      "device": "cuda",
+      "preprocessing": "letterbox_bicubic_224_imagenet_normalize",
+      "horizontal_flip": 0.5,
+      "brightness_contrast": 0.05,
+      "confidence_threshold": 0.6,
+      "eval_plan": [
+        "stage1_best",
+        "stage2_best"
+      ],
+      "allow_weight_download": false,
+      "residual_loss_weight": 1.0
+    },
+    "score": 0.9417133493453202,
+    "status": "completed",
+    "return_code": 0,
+    "result": {
+      "status": "completed",
+      "tasks": [
+        {
+          "status": "early_stopped",
+          "task": "waste",
+          "mode": "independent",
+          "completed_epochs": 11,
+          "best_score": 0.9645714083810332,
+          "seconds": 327.0280534999911,
+          "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r2\\waste\\best.pt",
+          "peak_memory_mb": 805.76708984375,
+          "test_used": false,
+          "ended_at": "2026-12-09T16:27:35.108850+00:00",
+          "deleted_files": [
+            "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r2\\waste\\last.pt"
+          ]
+        },
+        {
+          "status": "early_stopped",
+          "task": "residual",
+          "mode": "independent",
+          "completed_epochs": 10,
+          "best_score": 0.9188552903096072,
+          "seconds": 205.92091109999456,
+          "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r2\\residual\\best.pt",
+          "peak_memory_mb": 804.361328125,
+          "test_used": false,
+          "ended_at": "2026-12-09T16:31:01.248527+00:00",
+          "deleted_files": [
+            "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r2\\residual\\last.pt"
+          ]
+        }
+      ],
+      "best_score": 0.9417133493453202,
+      "seconds": 532.9489645999856,
+      "test_used": false,
+      "ended_at": "2026-12-09T16:31:01.315633+00:00"
+    },
+    "directory": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r2"
+  },
+  {
+    "mode": "joint",
+    "round": 3,
+    "config": {
+      "seed": 42,
+      "split_ratios": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "model": "efficientnet_b0",
+      "weights": "IMAGENET1K_V1",
+      "waste_classes": [
+        "general",
+        "glass",
+        "food_waste",
+        "other_recycling"
+      ],
+      "residual_classes": [
+        "none",
+        "food",
+        "liquid",
+        "not_assessable"
+      ],
+      "input_size": 224,
+      "dropout": 0.2,
+      "batch_size": 8,
+      "num_workers": 0,
+      "backbone_lr": 1.5000000000000002e-05,
+      "head_lr": 0.00015000000000000001,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "patience": 5,
+      "min_delta": 0.0,
+      "amp": false,
+      "device": "cuda",
+      "preprocessing": "letterbox_bicubic_224_imagenet_normalize",
+      "horizontal_flip": 0.5,
+      "brightness_contrast": 0.05,
+      "confidence_threshold": 0.6,
+      "eval_plan": [
+        "stage1_best",
+        "stage2_best"
+      ],
+      "allow_weight_download": false,
+      "residual_loss_weight": 1.0
+    },
+    "score": 0.9373645283661758,
+    "status": "early_stopped",
+    "return_code": 0,
+    "result": {
+      "status": "early_stopped",
+      "task": null,
+      "mode": "joint",
+      "completed_epochs": 19,
+      "best_score": 0.9373645283661758,
+      "seconds": 868.1656485000858,
+      "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\joint_r3\\best.pt",
+      "peak_memory_mb": 917.0126953125,
+      "test_used": false,
+      "ended_at": "2026-12-09T16:45:33.739566+00:00",
+      "deleted_files": [
+        "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\joint_r3\\last.pt"
+      ]
+    },
+    "directory": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\joint_r3"
+  },
+  {
+    "mode": "pcgrad",
+    "round": 3,
+    "config": {
+      "seed": 42,
+      "split_ratios": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "model": "efficientnet_b0",
+      "weights": "IMAGENET1K_V1",
+      "waste_classes": [
+        "general",
+        "glass",
+        "food_waste",
+        "other_recycling"
+      ],
+      "residual_classes": [
+        "none",
+        "food",
+        "liquid",
+        "not_assessable"
+      ],
+      "input_size": 224,
+      "dropout": 0.2,
+      "batch_size": 8,
+      "num_workers": 0,
+      "backbone_lr": 1.5000000000000002e-05,
+      "head_lr": 0.00015000000000000001,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "patience": 5,
+      "min_delta": 0.0,
+      "amp": false,
+      "device": "cuda",
+      "preprocessing": "letterbox_bicubic_224_imagenet_normalize",
+      "horizontal_flip": 0.5,
+      "brightness_contrast": 0.05,
+      "confidence_threshold": 0.6,
+      "eval_plan": [
+        "stage1_best",
+        "stage2_best"
+      ],
+      "allow_weight_download": false,
+      "residual_loss_weight": 1.0
+    },
+    "score": 0.947412781813467,
+    "status": "early_stopped",
+    "return_code": 0,
+    "result": {
+      "status": "early_stopped",
+      "task": null,
+      "mode": "pcgrad",
+      "completed_epochs": 26,
+      "best_score": 0.947412781813467,
+      "seconds": 1028.2444678000174,
+      "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r3\\best.pt",
+      "peak_memory_mb": 1629.162109375,
+      "test_used": false,
+      "ended_at": "2026-12-09T17:02:46.314186+00:00",
+      "deleted_files": [
+        "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r3\\last.pt"
+      ]
+    },
+    "directory": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r3"
+  },
+  {
+    "mode": "independent",
+    "round": 3,
+    "config": {
+      "seed": 42,
+      "split_ratios": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "model": "efficientnet_b0",
+      "weights": "IMAGENET1K_V1",
+      "waste_classes": [
+        "general",
+        "glass",
+        "food_waste",
+        "other_recycling"
+      ],
+      "residual_classes": [
+        "none",
+        "food",
+        "liquid",
+        "not_assessable"
+      ],
+      "input_size": 224,
+      "dropout": 0.2,
+      "batch_size": 8,
+      "num_workers": 0,
+      "backbone_lr": 5e-06,
+      "head_lr": 5e-05,
+      "weight_decay": 0.0001,
+      "max_epochs": 30,
+      "patience": 5,
+      "min_delta": 0.0,
+      "amp": false,
+      "device": "cuda",
+      "preprocessing": "letterbox_bicubic_224_imagenet_normalize",
+      "horizontal_flip": 0.5,
+      "brightness_contrast": 0.05,
+      "confidence_threshold": 0.6,
+      "eval_plan": [
+        "stage1_best",
+        "stage2_best"
+      ],
+      "allow_weight_download": false,
+      "residual_loss_weight": 1.0
+    },
+    "score": 0.9180618465202584,
+    "status": "completed",
+    "return_code": 0,
+    "result": {
+      "status": "completed",
+      "tasks": [
+        {
+          "status": "early_stopped",
+          "task": "waste",
+          "mode": "independent",
+          "completed_epochs": 18,
+          "best_score": 0.9481594579168093,
+          "seconds": 500.65015350002795,
+          "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r3\\waste\\best.pt",
+          "peak_memory_mb": 805.76708984375,
+          "test_used": false,
+          "ended_at": "2026-12-09T17:11:11.267685+00:00",
+          "deleted_files": [
+            "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r3\\waste\\last.pt"
+          ]
+        },
+        {
+          "status": "early_stopped",
+          "task": "residual",
+          "mode": "independent",
+          "completed_epochs": 24,
+          "best_score": 0.8879642351237073,
+          "seconds": 462.84660179994535,
+          "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r3\\residual\\best.pt",
+          "peak_memory_mb": 804.361328125,
+          "test_used": false,
+          "ended_at": "2026-12-09T17:18:54.306539+00:00",
+          "deleted_files": [
+            "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r3\\residual\\last.pt"
+          ]
+        }
+      ],
+      "best_score": 0.9180618465202584,
+      "seconds": 963.4967552999733,
+      "test_used": false,
+      "ended_at": "2026-12-09T17:18:54.370142+00:00"
+    },
+    "directory": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r3"
+  }
+]

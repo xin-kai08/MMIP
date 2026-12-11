@@ -1,0 +1,474 @@
+{
+  "generated_at": "2026-12-09T17:22:29.894956+00:00",
+  "total_bytes": 199809894,
+  "files": [
+    {
+      "path": "code_provenance.json",
+      "bytes": 780
+    },
+    {
+      "path": "comparison.csv",
+      "bytes": 2677
+    },
+    {
+      "path": "environment.json",
+      "bytes": 367
+    },
+    {
+      "path": "independent_r1.log",
+      "bytes": 6573
+    },
+    {
+      "path": "independent_r1_spec.json",
+      "bytes": 1207
+    },
+    {
+      "path": "independent_r2.log",
+      "bytes": 3268
+    },
+    {
+      "path": "independent_r2_spec.json",
+      "bytes": 1240
+    },
+    {
+      "path": "independent_r3.log",
+      "bytes": 6580
+    },
+    {
+      "path": "independent_r3_spec.json",
+      "bytes": 1206
+    },
+    {
+      "path": "joint_r1.log",
+      "bytes": 4840
+    },
+    {
+      "path": "joint_r1_spec.json",
+      "bytes": 1195
+    },
+    {
+      "path": "joint_r2.log",
+      "bytes": 3165
+    },
+    {
+      "path": "joint_r2_spec.json",
+      "bytes": 1228
+    },
+    {
+      "path": "joint_r3.log",
+      "bytes": 3178
+    },
+    {
+      "path": "joint_r3_spec.json",
+      "bytes": 1228
+    },
+    {
+      "path": "orchestration_patch.json",
+      "bytes": 217
+    },
+    {
+      "path": "pcgrad_r1.log",
+      "bytes": 4371
+    },
+    {
+      "path": "pcgrad_r1_spec.json",
+      "bytes": 1197
+    },
+    {
+      "path": "pcgrad_r2.log",
+      "bytes": 3188
+    },
+    {
+      "path": "pcgrad_r2_spec.json",
+      "bytes": 1230
+    },
+    {
+      "path": "pcgrad_r3.log",
+      "bytes": 4368
+    },
+    {
+      "path": "pcgrad_r3_spec.json",
+      "bytes": 1230
+    },
+    {
+      "path": "plan.json",
+      "bytes": 1655
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 15835
+    },
+    {
+      "path": "selected_models.json",
+      "bytes": 1541
+    },
+    {
+      "path": "status.json",
+      "bytes": 1879
+    },
+    {
+      "path": "summary.csv",
+      "bytes": 1293
+    },
+    {
+      "path": "summary.json",
+      "bytes": 19811
+    },
+    {
+      "path": "tie_verification.json",
+      "bytes": 385
+    },
+    {
+      "path": "verification.json",
+      "bytes": 2443
+    },
+    {
+      "path": "independent_r1\\result.json",
+      "bytes": 1381
+    },
+    {
+      "path": "independent_r2\\result.json",
+      "bytes": 1382
+    },
+    {
+      "path": "independent_r3\\result.json",
+      "bytes": 1383
+    },
+    {
+      "path": "joint_r1\\best.pt",
+      "bytes": 16371806
+    },
+    {
+      "path": "joint_r1\\best_validation.json",
+      "bytes": 8319
+    },
+    {
+      "path": "joint_r1\\best_validation_predictions.csv",
+      "bytes": 58364
+    },
+    {
+      "path": "joint_r1\\config.json",
+      "bytes": 932
+    },
+    {
+      "path": "joint_r1\\history.csv",
+      "bytes": 6068
+    },
+    {
+      "path": "joint_r1\\history.json",
+      "bytes": 307525
+    },
+    {
+      "path": "joint_r1\\result.json",
+      "bytes": 493
+    },
+    {
+      "path": "joint_r2\\best.pt",
+      "bytes": 16371806
+    },
+    {
+      "path": "joint_r2\\best_validation.json",
+      "bytes": 8375
+    },
+    {
+      "path": "joint_r2\\best_validation_predictions.csv",
+      "bytes": 58151
+    },
+    {
+      "path": "joint_r2\\config.json",
+      "bytes": 965
+    },
+    {
+      "path": "joint_r2\\history.csv",
+      "bytes": 4660
+    },
+    {
+      "path": "joint_r2\\history.json",
+      "bytes": 202190
+    },
+    {
+      "path": "joint_r2\\result.json",
+      "bytes": 491
+    },
+    {
+      "path": "joint_r3\\best.pt",
+      "bytes": 16371806
+    },
+    {
+      "path": "joint_r3\\best_validation.json",
+      "bytes": 8345
+    },
+    {
+      "path": "joint_r3\\best_validation_predictions.csv",
+      "bytes": 58247
+    },
+    {
+      "path": "joint_r3\\config.json",
+      "bytes": 965
+    },
+    {
+      "path": "joint_r3\\history.csv",
+      "bytes": 4671
+    },
+    {
+      "path": "joint_r3\\history.json",
+      "bytes": 202236
+    },
+    {
+      "path": "joint_r3\\result.json",
+      "bytes": 492
+    },
+    {
+      "path": "pcgrad_r1\\best.pt",
+      "bytes": 16371806
+    },
+    {
+      "path": "pcgrad_r1\\best_validation.json",
+      "bytes": 8361
+    },
+    {
+      "path": "pcgrad_r1\\best_validation_predictions.csv",
+      "bytes": 58299
+    },
+    {
+      "path": "pcgrad_r1\\config.json",
+      "bytes": 933
+    },
+    {
+      "path": "pcgrad_r1\\history.csv",
+      "bytes": 5478
+    },
+    {
+      "path": "pcgrad_r1\\history.json",
+      "bytes": 275818
+    },
+    {
+      "path": "pcgrad_r1\\result.json",
+      "bytes": 496
+    },
+    {
+      "path": "pcgrad_r2\\best.pt",
+      "bytes": 16371806
+    },
+    {
+      "path": "pcgrad_r2\\best_validation.json",
+      "bytes": 8375
+    },
+    {
+      "path": "pcgrad_r2\\best_validation_predictions.csv",
+      "bytes": 58152
+    },
+    {
+      "path": "pcgrad_r2\\config.json",
+      "bytes": 966
+    },
+    {
+      "path": "pcgrad_r2\\history.csv",
+      "bytes": 4667
+    },
+    {
+      "path": "pcgrad_r2\\history.json",
+      "bytes": 202127
+    },
+    {
+      "path": "pcgrad_r2\\result.json",
+      "bytes": 494
+    },
+    {
+      "path": "pcgrad_r3\\best.pt",
+      "bytes": 16371806
+    },
+    {
+      "path": "pcgrad_r3\\best_validation.json",
+      "bytes": 8361
+    },
+    {
+      "path": "pcgrad_r3\\best_validation_predictions.csv",
+      "bytes": 58287
+    },
+    {
+      "path": "pcgrad_r3\\config.json",
+      "bytes": 966
+    },
+    {
+      "path": "pcgrad_r3\\history.csv",
+      "bytes": 6327
+    },
+    {
+      "path": "pcgrad_r3\\history.json",
+      "bytes": 276850
+    },
+    {
+      "path": "pcgrad_r3\\result.json",
+      "bytes": 495
+    },
+    {
+      "path": "independent_r1\\residual\\best.pt",
+      "bytes": 16350562
+    },
+    {
+      "path": "independent_r1\\residual\\best_validation.json",
+      "bytes": 7909
+    },
+    {
+      "path": "independent_r1\\residual\\best_validation_predictions.csv",
+      "bytes": 53487
+    },
+    {
+      "path": "independent_r1\\residual\\config.json",
+      "bytes": 943
+    },
+    {
+      "path": "independent_r1\\residual\\history.csv",
+      "bytes": 3648
+    },
+    {
+      "path": "independent_r1\\residual\\history.json",
+      "bytes": 242162
+    },
+    {
+      "path": "independent_r1\\residual\\result.json",
+      "bytes": 535
+    },
+    {
+      "path": "independent_r1\\waste\\best.pt",
+      "bytes": 16350562
+    },
+    {
+      "path": "independent_r1\\waste\\best_validation.json",
+      "bytes": 7866
+    },
+    {
+      "path": "independent_r1\\waste\\best_validation_predictions.csv",
+      "bytes": 56633
+    },
+    {
+      "path": "independent_r1\\waste\\config.json",
+      "bytes": 941
+    },
+    {
+      "path": "independent_r1\\waste\\history.csv",
+      "bytes": 2838
+    },
+    {
+      "path": "independent_r1\\waste\\history.json",
+      "bytes": 182089
+    },
+    {
+      "path": "independent_r1\\waste\\result.json",
+      "bytes": 527
+    },
+    {
+      "path": "independent_r2\\residual\\best.pt",
+      "bytes": 16350562
+    },
+    {
+      "path": "independent_r2\\residual\\best_validation.json",
+      "bytes": 7911
+    },
+    {
+      "path": "independent_r2\\residual\\best_validation_predictions.csv",
+      "bytes": 53393
+    },
+    {
+      "path": "independent_r2\\residual\\config.json",
+      "bytes": 976
+    },
+    {
+      "path": "independent_r2\\residual\\history.csv",
+      "bytes": 1959
+    },
+    {
+      "path": "independent_r2\\residual\\history.json",
+      "bytes": 101471
+    },
+    {
+      "path": "independent_r2\\residual\\result.json",
+      "bytes": 536
+    },
+    {
+      "path": "independent_r2\\waste\\best.pt",
+      "bytes": 16350562
+    },
+    {
+      "path": "independent_r2\\waste\\best_validation.json",
+      "bytes": 7896
+    },
+    {
+      "path": "independent_r2\\waste\\best_validation_predictions.csv",
+      "bytes": 56604
+    },
+    {
+      "path": "independent_r2\\waste\\config.json",
+      "bytes": 974
+    },
+    {
+      "path": "independent_r2\\waste\\history.csv",
+      "bytes": 2167
+    },
+    {
+      "path": "independent_r2\\waste\\history.json",
+      "bytes": 111685
+    },
+    {
+      "path": "independent_r2\\waste\\result.json",
+      "bytes": 528
+    },
+    {
+      "path": "independent_r3\\residual\\best.pt",
+      "bytes": 16350562
+    },
+    {
+      "path": "independent_r3\\residual\\best_validation.json",
+      "bytes": 7869
+    },
+    {
+      "path": "independent_r3\\residual\\best_validation_predictions.csv",
+      "bytes": 53524
+    },
+    {
+      "path": "independent_r3\\residual\\config.json",
+      "bytes": 942
+    },
+    {
+      "path": "independent_r3\\residual\\history.csv",
+      "bytes": 3643
+    },
+    {
+      "path": "independent_r3\\residual\\history.json",
+      "bytes": 242088
+    },
+    {
+      "path": "independent_r3\\residual\\result.json",
+      "bytes": 536
+    },
+    {
+      "path": "independent_r3\\waste\\best.pt",
+      "bytes": 16350562
+    },
+    {
+      "path": "independent_r3\\waste\\best_validation.json",
+      "bytes": 7923
+    },
+    {
+      "path": "independent_r3\\waste\\best_validation_predictions.csv",
+      "bytes": 56645
+    },
+    {
+      "path": "independent_r3\\waste\\config.json",
+      "bytes": 940
+    },
+    {
+      "path": "independent_r3\\waste\\history.csv",
+      "bytes": 2832
+    },
+    {
+      "path": "independent_r3\\waste\\history.json",
+      "bytes": 182075
+    },
+    {
+      "path": "independent_r3\\waste\\result.json",
+      "bytes": 529
+    }
+  ]
+}

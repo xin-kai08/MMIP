@@ -1,0 +1,512 @@
+{
+  "total_bytes": 4901485,
+  "file_count": 101,
+  "jpegs": 76,
+  "files": [
+    {
+      "path": "annotations.json",
+      "bytes": 14783,
+      "derived_preview": false
+    },
+    {
+      "path": "comparison.csv",
+      "bytes": 318,
+      "derived_preview": false
+    },
+    {
+      "path": "comparison.json",
+      "bytes": 1372,
+      "derived_preview": false
+    },
+    {
+      "path": "comparison_examples.jpg",
+      "bytes": 248030,
+      "derived_preview": true
+    },
+    {
+      "path": "constraints.txt",
+      "bytes": 127,
+      "derived_preview": false
+    },
+    {
+      "path": "delivery.json",
+      "bytes": 6028,
+      "derived_preview": false
+    },
+    {
+      "path": "environment_after.json",
+      "bytes": 1493,
+      "derived_preview": false
+    },
+    {
+      "path": "environment_before.json",
+      "bytes": 780,
+      "derived_preview": false
+    },
+    {
+      "path": "glass_beverage_bottles_source.jpg",
+      "bytes": 98075,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding_glass_beverage_bottles.jpg",
+      "bytes": 135584,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding_paper_cups.jpg",
+      "bytes": 150589,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding_plastic_food_containers.jpg",
+      "bytes": 212123,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding_plastic_water_bottles.jpg",
+      "bytes": 191315,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding_styrofoam_food_containers.jpg",
+      "bytes": 133973,
+      "derived_preview": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 16616,
+      "derived_preview": true
+    },
+    {
+      "path": "paper_cups_source.jpg",
+      "bytes": 107872,
+      "derived_preview": true
+    },
+    {
+      "path": "plastic_food_containers_source.jpg",
+      "bytes": 148370,
+      "derived_preview": true
+    },
+    {
+      "path": "plastic_water_bottles_source.jpg",
+      "bytes": 137695,
+      "derived_preview": true
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 1892,
+      "derived_preview": false
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 10424,
+      "derived_preview": false
+    },
+    {
+      "path": "samples.json",
+      "bytes": 16499,
+      "derived_preview": false
+    },
+    {
+      "path": "styrofoam_food_containers_source.jpg",
+      "bytes": 93500,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo_glass_beverage_bottles.jpg",
+      "bytes": 132877,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo_paper_cups.jpg",
+      "bytes": 155020,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo_plastic_food_containers.jpg",
+      "bytes": 201136,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo_plastic_water_bottles.jpg",
+      "bytes": 185060,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo_styrofoam_food_containers.jpg",
+      "bytes": 129656,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\1-1.jpg",
+      "bytes": 33978,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\1-2.jpg",
+      "bytes": 14980,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\1-3.jpg",
+      "bytes": 40222,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\1-4.jpg",
+      "bytes": 23694,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\1-5.jpg",
+      "bytes": 35678,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\1-6.jpg",
+      "bytes": 34161,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\2-1.jpg",
+      "bytes": 50142,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\2-2.jpg",
+      "bytes": 42464,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\2-3.jpg",
+      "bytes": 29402,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\2-4.jpg",
+      "bytes": 17120,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\2-5.jpg",
+      "bytes": 33140,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\2-6.jpg",
+      "bytes": 36775,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\3-1.jpg",
+      "bytes": 31083,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\3-2.jpg",
+      "bytes": 65694,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\3-3.jpg",
+      "bytes": 28401,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\3-4.jpg",
+      "bytes": 56340,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\3-5.jpg",
+      "bytes": 58121,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\3-6.jpg",
+      "bytes": 35272,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\4-1.jpg",
+      "bytes": 63742,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\4-2.jpg",
+      "bytes": 29311,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\4-3.jpg",
+      "bytes": 30587,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\4-4.jpg",
+      "bytes": 45436,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\4-5.jpg",
+      "bytes": 66518,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\4-6.jpg",
+      "bytes": 69565,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\5-1.jpg",
+      "bytes": 26485,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\5-2.jpg",
+      "bytes": 30456,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\5-3.jpg",
+      "bytes": 30077,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\5-4.jpg",
+      "bytes": 35741,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\5-5.jpg",
+      "bytes": 21580,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\5-6.jpg",
+      "bytes": 31718,
+      "derived_preview": true
+    },
+    {
+      "path": "grounding\\cases.csv",
+      "bytes": 6512,
+      "derived_preview": false
+    },
+    {
+      "path": "grounding\\cases.json",
+      "bytes": 35917,
+      "derived_preview": false
+    },
+    {
+      "path": "grounding\\model.json",
+      "bytes": 670,
+      "derived_preview": false
+    },
+    {
+      "path": "grounding\\result.json",
+      "bytes": 1567,
+      "derived_preview": false
+    },
+    {
+      "path": "grounding\\status.json",
+      "bytes": 29,
+      "derived_preview": false
+    },
+    {
+      "path": "grounding\\summary.csv",
+      "bytes": 286,
+      "derived_preview": false
+    },
+    {
+      "path": "yolo\\1-1.jpg",
+      "bytes": 32272,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\1-2.jpg",
+      "bytes": 16161,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\1-3.jpg",
+      "bytes": 39757,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\1-4.jpg",
+      "bytes": 23769,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\1-5.jpg",
+      "bytes": 36092,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\1-6.jpg",
+      "bytes": 35391,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\2-1.jpg",
+      "bytes": 48908,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\2-2.jpg",
+      "bytes": 49653,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\2-3.jpg",
+      "bytes": 28944,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\2-4.jpg",
+      "bytes": 15743,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\2-5.jpg",
+      "bytes": 36738,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\2-6.jpg",
+      "bytes": 39045,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\3-1.jpg",
+      "bytes": 25031,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\3-2.jpg",
+      "bytes": 57604,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\3-3.jpg",
+      "bytes": 29959,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\3-4.jpg",
+      "bytes": 58973,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\3-5.jpg",
+      "bytes": 56008,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\3-6.jpg",
+      "bytes": 33775,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\4-1.jpg",
+      "bytes": 73320,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\4-2.jpg",
+      "bytes": 25183,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\4-3.jpg",
+      "bytes": 20659,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\4-4.jpg",
+      "bytes": 34412,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\4-5.jpg",
+      "bytes": 65512,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\4-6.jpg",
+      "bytes": 68725,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\5-1.jpg",
+      "bytes": 25416,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\5-2.jpg",
+      "bytes": 31249,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\5-3.jpg",
+      "bytes": 28570,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\5-4.jpg",
+      "bytes": 34437,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\5-5.jpg",
+      "bytes": 23331,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\5-6.jpg",
+      "bytes": 26744,
+      "derived_preview": true
+    },
+    {
+      "path": "yolo\\cases.csv",
+      "bytes": 6539,
+      "derived_preview": false
+    },
+    {
+      "path": "yolo\\cases.json",
+      "bytes": 44874,
+      "derived_preview": false
+    },
+    {
+      "path": "yolo\\model.json",
+      "bytes": 2153,
+      "derived_preview": false
+    },
+    {
+      "path": "yolo\\result.json",
+      "bytes": 1561,
+      "derived_preview": false
+    },
+    {
+      "path": "yolo\\status.json",
+      "bytes": 29,
+      "derived_preview": false
+    },
+    {
+      "path": "yolo\\summary.csv",
+      "bytes": 286,
+      "derived_preview": false
+    },
+    {
+      "path": "ultralytics_settings\\Ultralytics\\persistent_cache.json",
+      "bytes": 61,
+      "derived_preview": false
+    },
+    {
+      "path": "ultralytics_settings\\Ultralytics\\settings.json",
+      "bytes": 530,
+      "derived_preview": false
+    }
+  ]
+}

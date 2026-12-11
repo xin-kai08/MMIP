@@ -1,0 +1,534 @@
+[
+  {
+    "id": "1-1",
+    "image_path": "glass_beverage_bottles/Image_144.png",
+    "box_xyxy": [
+      137,
+      14,
+      225,
+      236
+    ],
+    "click_xy": [
+      180,
+      150
+    ],
+    "note": "Two filled bottles; select larger right bottle.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "1-2",
+    "image_path": "glass_beverage_bottles/Image_11.png",
+    "box_xyxy": [
+      94,
+      0,
+      162,
+      255
+    ],
+    "click_xy": [
+      128,
+      150
+    ],
+    "note": "Single clear bottle; touches top edge.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "1-3",
+    "image_path": "glass_beverage_bottles/Image_204.png",
+    "box_xyxy": [
+      88,
+      23,
+      166,
+      240
+    ],
+    "click_xy": [
+      125,
+      170
+    ],
+    "note": "Decorated glass bottle.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "1-4",
+    "image_path": "glass_beverage_bottles/Image_193.png",
+    "box_xyxy": [
+      22,
+      10,
+      117,
+      247
+    ],
+    "click_xy": [
+      70,
+      165
+    ],
+    "note": "Single bottle; loose stoppers are background.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "1-5",
+    "image_path": "glass_beverage_bottles/Image_185.png",
+    "box_xyxy": [
+      7,
+      65,
+      68,
+      221
+    ],
+    "click_xy": [
+      37,
+      157
+    ],
+    "note": "Crowded rows; select front-left green jar.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "1-6",
+    "image_path": "glass_beverage_bottles/Image_150.png",
+    "box_xyxy": [
+      84,
+      23,
+      205,
+      242
+    ],
+    "click_xy": [
+      144,
+      172
+    ],
+    "note": "Single glass jug.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "2-1",
+    "image_path": "paper_cups/Image_69.png",
+    "box_xyxy": [
+      59,
+      128,
+      145,
+      247
+    ],
+    "click_xy": [
+      100,
+      196
+    ],
+    "note": "Multiple stacked cups; select complete foreground lidded cup.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "2-2",
+    "image_path": "paper_cups/Image_115.png",
+    "box_xyxy": [
+      87,
+      120,
+      133,
+      197
+    ],
+    "click_xy": [
+      108,
+      159
+    ],
+    "note": "Many cups; select foreground central brown cup.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "2-3",
+    "image_path": "paper_cups/Image_59.png",
+    "box_xyxy": [
+      19,
+      106,
+      127,
+      207
+    ],
+    "click_xy": [
+      74,
+      165
+    ],
+    "note": "Multiple cups; select open foreground left cup.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "2-4",
+    "image_path": "paper_cups/Image_238.png",
+    "box_xyxy": [
+      85,
+      101,
+      171,
+      182
+    ],
+    "click_xy": [
+      128,
+      146
+    ],
+    "note": "Small isolated cup.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "2-5",
+    "image_path": "paper_cups/Image_113.png",
+    "box_xyxy": [
+      42,
+      94,
+      190,
+      218
+    ],
+    "click_xy": [
+      116,
+      174
+    ],
+    "note": "Cup held by hand; material not independently verified.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "2-6",
+    "image_path": "paper_cups/Image_246.png",
+    "box_xyxy": [
+      45,
+      75,
+      153,
+      226
+    ],
+    "click_xy": [
+      100,
+      160
+    ],
+    "note": "Three cups; select foreground cup.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "3-1",
+    "image_path": "plastic_water_bottles/Image_226.png",
+    "box_xyxy": [
+      13,
+      74,
+      83,
+      204
+    ],
+    "click_xy": [
+      48,
+      155
+    ],
+    "note": "Three bottles; select leftmost.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "3-2",
+    "image_path": "plastic_water_bottles/Image_109.png",
+    "box_xyxy": [
+      74,
+      119,
+      177,
+      256
+    ],
+    "click_xy": [
+      128,
+      211
+    ],
+    "note": "Crowded bottles; select front-center green-cap bottle, truncated at bottom.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "3-3",
+    "image_path": "plastic_water_bottles/Image_105.png",
+    "box_xyxy": [
+      27,
+      75,
+      209,
+      181
+    ],
+    "click_xy": [
+      130,
+      137
+    ],
+    "note": "Crushed horizontal bottle.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "3-4",
+    "image_path": "plastic_water_bottles/Image_13.png",
+    "box_xyxy": [
+      85,
+      18,
+      159,
+      244
+    ],
+    "click_xy": [
+      120,
+      160
+    ],
+    "note": "Single outdoor bottle.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "3-5",
+    "image_path": "plastic_water_bottles/Image_160.png",
+    "box_xyxy": null,
+    "click_xy": null,
+    "note": "Heap of tiny bottles: no defensible individual reference target; preserve as target-selection/retake challenge.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "3-6",
+    "image_path": "plastic_water_bottles/Image_162.png",
+    "box_xyxy": [
+      60,
+      69,
+      115,
+      190
+    ],
+    "click_xy": [
+      88,
+      132
+    ],
+    "note": "Four crushed bottles; select center-left green bottle.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "4-1",
+    "image_path": "plastic_food_containers/Image_67.png",
+    "box_xyxy": [
+      0,
+      156,
+      91,
+      251
+    ],
+    "click_xy": [
+      44,
+      204
+    ],
+    "note": "Catalog stacks; select separate foreground round bowl at lower left.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "4-2",
+    "image_path": "plastic_food_containers/Image_110.png",
+    "box_xyxy": [
+      32,
+      31,
+      230,
+      211
+    ],
+    "click_xy": [
+      130,
+      142
+    ],
+    "note": "Single square food container.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "4-3",
+    "image_path": "plastic_food_containers/Image_87.png",
+    "box_xyxy": [
+      41,
+      129,
+      215,
+      224
+    ],
+    "click_xy": [
+      125,
+      192
+    ],
+    "note": "Nested stack; select bottom box visible extent.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "4-4",
+    "image_path": "plastic_food_containers/Image_177.png",
+    "box_xyxy": [
+      32,
+      151,
+      223,
+      245
+    ],
+    "click_xy": [
+      128,
+      204
+    ],
+    "note": "Stacked boxes; select bottom container visible extent.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "4-5",
+    "image_path": "plastic_food_containers/Image_82.png",
+    "box_xyxy": [
+      0,
+      24,
+      64,
+      221
+    ],
+    "click_xy": [
+      30,
+      146
+    ],
+    "note": "Several jars; select left tall spaghetti container.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "4-6",
+    "image_path": "plastic_food_containers/Image_40.png",
+    "box_xyxy": [
+      125,
+      128,
+      255,
+      255
+    ],
+    "click_xy": [
+      189,
+      196
+    ],
+    "note": "Stacked boxes; select front compartment tray at lower right.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "5-1",
+    "image_path": "styrofoam_food_containers/Image_186.png",
+    "box_xyxy": [
+      30,
+      66,
+      224,
+      211
+    ],
+    "click_xy": [
+      126,
+      181
+    ],
+    "note": "Open foam clamshell: include lid and tray.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "5-2",
+    "image_path": "styrofoam_food_containers/Image_43.png",
+    "box_xyxy": [
+      13,
+      43,
+      246,
+      223
+    ],
+    "click_xy": [
+      145,
+      168
+    ],
+    "note": "Open white clamshell: include lid and tray.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "5-3",
+    "image_path": "styrofoam_food_containers/Image_94.png",
+    "box_xyxy": [
+      43,
+      36,
+      206,
+      115
+    ],
+    "click_xy": [
+      130,
+      77
+    ],
+    "note": "Stacked closed foam boxes; select top fully visible box.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "5-4",
+    "image_path": "styrofoam_food_containers/Image_206.png",
+    "box_xyxy": [
+      68,
+      9,
+      198,
+      253
+    ],
+    "click_xy": [
+      132,
+      186
+    ],
+    "note": "Open compartment clamshell; include lid and tray.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "5-5",
+    "image_path": "styrofoam_food_containers/Image_10.png",
+    "box_xyxy": [
+      144,
+      66,
+      227,
+      182
+    ],
+    "click_xy": [
+      189,
+      154
+    ],
+    "note": "Three boxes; select largest right open clamshell.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  },
+  {
+    "id": "5-6",
+    "image_path": "styrofoam_food_containers/Image_162.png",
+    "box_xyxy": [
+      56,
+      135,
+      225,
+      242
+    ],
+    "click_xy": [
+      141,
+      201
+    ],
+    "note": "Stacked foam boxes; select bottom largest visible box.",
+    "review_status": "provisional_codex_reference_not_independent_human_gt",
+    "annotated_before_inference": true,
+    "reference_scope": "visible extent of designated single container; includes attached lid when open"
+  }
+]

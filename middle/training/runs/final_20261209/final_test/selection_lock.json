@@ -1,0 +1,80 @@
+{
+  "created_at": "2026-12-11T07:48:47.296171+00:00",
+  "manifest_sha256": "39ba1b44ccf46c083d8f4e99efc7c3ee6bc5fcdecb55bc8d838f4e89dedfede8",
+  "selected_models_sha256": "20b18519a3fda7b97c04d52a35fa7319be7f1fcef3663a056ed6b82d39fede56",
+  "strategies": {
+    "joint": {
+      "round": 2,
+      "validation_macro_f1_average": 0.943634195069324,
+      "checkpoints": [
+        {
+          "path": "joint_r2\\best.pt",
+          "sha256": "7e8f91846e7ad8dc55fd0a02d8d54ac0372e9fa1b0ebc000d2373116a29096e5",
+          "bytes": 16371806,
+          "task": null,
+          "epoch": 14
+        }
+      ]
+    },
+    "pcgrad": {
+      "round": 3,
+      "validation_macro_f1_average": 0.947412781813467,
+      "checkpoints": [
+        {
+          "path": "pcgrad_r3\\best.pt",
+          "sha256": "41214626032b3439b4a44c1a615c01048fed3bdf246db3aa30e3fda61cfb482a",
+          "bytes": 16371806,
+          "task": null,
+          "epoch": 21
+        }
+      ]
+    },
+    "independent": {
+      "round": 1,
+      "validation_macro_f1_average": 0.9443234960522608,
+      "checkpoints": [
+        {
+          "path": "independent_r1\\waste\\best.pt",
+          "sha256": "33ba3eb90eeef688770b8d05b2ca01e5f1d39fc9b6a530b456546d403c0f9c96",
+          "bytes": 16350562,
+          "task": "waste",
+          "epoch": 13
+        },
+        {
+          "path": "independent_r1\\residual\\best.pt",
+          "sha256": "72439e6c6cc05ab48db856b21d4b12fc40666893fdb677575e0839a6f4f5e01a",
+          "bytes": 16350562,
+          "task": "residual",
+          "epoch": 19
+        }
+      ]
+    }
+  },
+  "primary": "pcgrad",
+  "secondary": "joint",
+  "selection_data": "original validation only",
+  "validation_input_sha256": {
+    "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\joint_r2\\best_validation_predictions.csv": "8f84d17a8c56d9fba02f1fb4d9027377d848985247cfcd49a4e7f4029532c15b",
+    "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\pcgrad_r3\\best_validation_predictions.csv": "579819a362f8c143d0fb568a3097bbe3665b1b7bb1f09d3aac62c17d2bc240a7",
+    "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r1\\waste\\best_validation_predictions.csv": "c0da3fdd4ef3679c0f12ad82c8804a7bdaff7a11d0f10d32d25e3ae043437431",
+    "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r1\\residual\\best_validation_predictions.csv": "4faedd8a3fec2c639656e9db84785cb8a1160ff5dbe55d4c11aba9a4a9384c26",
+    "D:\\project\\MMIP\\middle\\training\\runs\\experiment_v3\\stage2_best_validation_predictions.csv": "433874dc22ab8735e66fb7a83547b06a184598ca984288798a13049b76d3f965"
+  },
+  "secondary_rule": "max fixed-0.6-switch val mean Macro-F1; tie rescue fraction; tie fewer backbones; tie joint/independent/midterm order",
+  "fixed_threshold": 0.6,
+  "primary_validation_mean": 0.947412781813467,
+  "fixed_switch_validation_mean": 0.9485745244372767,
+  "automatic_switch_improved_validation": true,
+  "website_role": "second_opinion; retain both predictions; Agent/user resolves disagreement",
+  "historical_test_reused": true,
+  "historical_test_predictions_sha256": "3934b4b7594d186fca06f0e2dba93fb6fef7fbcfe2f4515e2e07e73f41f7e8b0",
+  "historical_checkpoint_sha256": "572144ea31c0663c3e952e8f8ebd5fb608cca6772ecb5a9bac298f72b4758805",
+  "test_used_to_select_pair": false,
+  "sources_sha256": {
+    "training\\final_evaluation.py": "96d212197d60b6b4456ca0e2ee1399ea235b4fa0db5f472bdcb82746d04c9548",
+    "training\\model.py": "9377530d36be3ec3a376a22509b874bf085c93ef59e63b02586777c43cc39427",
+    "training\\engine.py": "889ac40f41b9c9eed3057c368d41f536f282ba2c37c8d1b0a80cfdab7f329372",
+    "training\\metrics.py": "a879d2a66ef8c472af4176c18b55ec0bf7ebc559906cd308e7a85441844c06dd",
+    "training\\final_experiments.py": "69b9f771cbd8e80085b37d7504311d3992fe310d5ab1b8e930d39e4f3c75a18a"
+  }
+}

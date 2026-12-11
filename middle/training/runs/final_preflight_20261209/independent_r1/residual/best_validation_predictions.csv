@@ -1,0 +1,15 @@
+﻿image_path,origin,group_id,split,stage,waste_true,waste_predicted,waste_confidence,waste_valid,residual_true,residual_predicted,residual_confidence,residual_valid
+plastic_straws/Image_9.png,original,g_161cb635f788a3ca183d,val,,,other_recycling,0.3327544629573822,0,not_assessable,not_assessable,0.3327544629573822,1
+plastic_straws/Image_12.png,original,g_7bb1be62fc8dd0661efb,val,,,general,0.33258411288261414,0,not_assessable,none,0.33258411288261414,1
+glass_beverage_bottles/Image_4.png,original,g_c60b0a4b0c5e1f84312a,val,,,food_waste,0.3122754395008087,0,,liquid,0.3122754395008087,0
+glass_beverage_bottles/Image_5.png,original,g_b175cd2cbe54c4693bbd,val,,,food_waste,0.3826325535774231,0,,liquid,0.3826325535774231,0
+food_waste/Image_4.png,original,g_50010b762b580faab743,val,,,other_recycling,0.3703326880931854,0,not_assessable,not_assessable,0.3703326880931854,1
+food_waste/Image_10.png,original,g_feab4e31bfcc453a8a02,val,,,glass,0.32229694724082947,0,not_assessable,food,0.32229694724082947,1
+cardboard_boxes/Image_9.png,original,g_8ad573bb0d64ba7f011d,val,,,general,0.3638209104537964,0,,none,0.3638209104537964,0
+cardboard_boxes/Image_10.png,original,g_b1ecafeadcc119097859,val,,,general,0.31749415397644043,0,,none,0.31749415397644043,0
+glass_beverage_bottles/Image_18.png,original,g_c8d6606f1159f85efad4,val,,,food_waste,0.3209593892097473,0,none,liquid,0.3209593892097473,1
+glass_beverage_bottles/Image_25.png,original,g_d957894d615305268ea7,val,,,food_waste,0.35110291838645935,0,none,liquid,0.35110291838645935,1
+plastic_food_containers/Image_5.png,original,g_62231cf0814a885be8ac,val,,,food_waste,0.36837056279182434,0,food,liquid,0.36837056279182434,1
+plastic_food_containers/Image_25.png,original,g_4be654ea1def3db28a6c,val,,,food_waste,0.3072047829627991,0,food,liquid,0.3072047829627991,1
+glass_beverage_bottles/Image_14.png,original,g_af4f502ffa6452be84f9,val,,,food_waste,0.34053558111190796,0,liquid,liquid,0.34053558111190796,1
+glass_beverage_bottles/Image_22.png,original,g_977976bcbc429e279109,val,,,food_waste,0.31485724449157715,0,liquid,liquid,0.31485724449157715,1

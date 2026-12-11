@@ -1,0 +1,2 @@
+﻿epoch,score,best_score,bad_epochs,train_loss,valid_train_counts,updates,conflict_batches,gradient_batches,conflict_ratio,mean_gradient_cosine,seconds,peak_memory_mb,learning_rates
+1,0.29166666666666663,0.29166666666666663,0,"[None, 1.3417219320933025]","[0, 12]",2,0,0,,,0.4134617999661714,772.50830078125,"[1e-05, 0.0001]"

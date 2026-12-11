@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "task": "residual",
+  "mode": "independent",
+  "completed_epochs": 1,
+  "best_score": 0.29166666666666663,
+  "seconds": 0.7566120000556111,
+  "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_preflight_20261209\\independent_r1\\residual\\best.pt",
+  "peak_memory_mb": 772.50830078125,
+  "test_used": false,
+  "ended_at": "2026-12-09T14:55:33.344925+00:00",
+  "deleted_files": [
+    "D:\\project\\MMIP\\middle\\training\\runs\\final_preflight_20261209\\independent_r1\\residual\\last.pt"
+  ]
+}

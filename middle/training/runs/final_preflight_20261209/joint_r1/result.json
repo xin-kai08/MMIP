@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "task": null,
+  "mode": "joint",
+  "completed_epochs": 1,
+  "best_score": 0.18749999999999997,
+  "seconds": 1.7289710999466479,
+  "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_preflight_20261209\\joint_r1\\best.pt",
+  "peak_memory_mb": 883.9990234375,
+  "test_used": false,
+  "ended_at": "2026-12-09T14:55:20.114290+00:00",
+  "deleted_files": [
+    "D:\\project\\MMIP\\middle\\training\\runs\\final_preflight_20261209\\joint_r1\\last.pt"
+  ]
+}

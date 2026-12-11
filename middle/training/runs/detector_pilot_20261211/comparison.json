@@ -1,0 +1,46 @@
+{
+  "models": {
+    "yolo": {
+      "images": 30,
+      "reference_cases": 29,
+      "any_proposal_iou50": 22,
+      "click_selected_iou50": 22,
+      "click_crop_diagnostic_pass": 17,
+      "first_image_seconds": 12.479474700056016,
+      "warm_median_seconds": 0.06040670000948012,
+      "peak_cuda_allocated_mb": 69.59814453125,
+      "selected_label_counts": {
+        "vase": 4,
+        "toothbrush": 1,
+        "cup": 6,
+        "bottle": 5,
+        "snowboard": 1,
+        "bowl": 2,
+        "cell phone": 2,
+        "cake": 1,
+        "toilet": 1
+      }
+    },
+    "grounding": {
+      "images": 30,
+      "reference_cases": 29,
+      "any_proposal_iou50": 22,
+      "click_selected_iou50": 17,
+      "click_crop_diagnostic_pass": 16,
+      "first_image_seconds": 15.637086699949577,
+      "warm_median_seconds": 2.192013199906796,
+      "peak_cuda_allocated_mb": 1191.59521484375,
+      "selected_label_counts": {
+        "bottle": 7,
+        "food container": 10,
+        "cup": 4,
+        "takeout container": 2,
+        "container takeout container": 1,
+        "food container takeout container": 1
+      }
+    }
+  },
+  "union_oracle_proposal_hit": 26,
+  "union_is_hindsight_potential_not_implemented_routing": true,
+  "reference_status": "provisional Codex visual reference, not independent human ground truth"
+}

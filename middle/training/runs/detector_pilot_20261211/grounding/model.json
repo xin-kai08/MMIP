@@ -1,0 +1,18 @@
+{
+  "model": "Grounding DINO Tiny",
+  "weights": "D:\\project\\MMIP\\middle\\.cache\\detectors\\grounding-dino-tiny\\model.safetensors",
+  "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+  "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "device": "cuda",
+  "precision": "float32",
+  "disable_custom_kernels": true,
+  "settings": {
+    "repo": "IDEA-Research/grounding-dino-tiny",
+    "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "prompt": "bottle. cup. food container. takeout container.",
+    "box_threshold": 0.4,
+    "text_threshold": 0.3,
+    "shortest_edge": 640,
+    "longest_edge": 960
+  }
+}

@@ -1,0 +1,1354 @@
+[
+  {
+    "id": "1-1",
+    "image_path": "glass_beverage_bottles/Image_144.png",
+    "folder": "glass_beverage_bottles",
+    "source_sha256": "b5f754da144c706245e586fb0cc339c0ff23d81e388a8b996c955d4a94375779",
+    "seconds": 15.637086699949577,
+    "boxes": [
+      {
+        "xyxy": [
+          39.502864837646484,
+          14.463394165039062,
+          99.75141906738281,
+          234.70993041992188
+        ],
+        "score": 0.47234439849853516,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          135.57302856445312,
+          13.057136535644531,
+          223.00576782226562,
+          234.79022216796875
+        ],
+        "score": 0.48578712344169617,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          38.96504211425781,
+          14.28521728515625,
+          100.35812377929688,
+          234.88522338867188
+        ],
+        "score": 0.4368751347064972,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9526291939339191,
+    "oracle_hit": true,
+    "click_iou": 0.9526291939339191,
+    "click_coverage": 0.9720123149674839,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        135.57302856445312,
+        13.057136535644531,
+        223.00576782226562,
+        234.79022216796875
+      ],
+      "score": 0.48578712344169617,
+      "label": "bottle"
+    }
+  },
+  {
+    "id": "1-2",
+    "image_path": "glass_beverage_bottles/Image_11.png",
+    "folder": "glass_beverage_bottles",
+    "source_sha256": "7d4ad42328af6941282907242f853d61d9e7d6226170cfb6092cc7ce313f4795",
+    "seconds": 2.132916299859062,
+    "boxes": [
+      {
+        "xyxy": [
+          93.97242736816406,
+          -0.105987548828125,
+          161.99574279785156,
+          255.64761352539062
+        ],
+        "score": 0.5935404300689697,
+        "label": "bottle"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9965870761194923,
+    "oracle_hit": true,
+    "click_iou": 0.9965870761194923,
+    "click_coverage": 0.9999373940860524,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        93.97242736816406,
+        -0.105987548828125,
+        161.99574279785156,
+        255.64761352539062
+      ],
+      "score": 0.5935404300689697,
+      "label": "bottle"
+    }
+  },
+  {
+    "id": "1-3",
+    "image_path": "glass_beverage_bottles/Image_204.png",
+    "folder": "glass_beverage_bottles",
+    "source_sha256": "753409a81f5c359f3dab4f90e2001ba9559d8fb69a963a09a6e6e8b2b825e949",
+    "seconds": 2.1174302001018077,
+    "boxes": [
+      {
+        "xyxy": [
+          83.73631286621094,
+          23.7349853515625,
+          166.41612243652344,
+          237.78341674804688
+        ],
+        "score": 0.4110555946826935,
+        "label": "bottle"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9312835531852509,
+    "oracle_hit": true,
+    "click_iou": 0.9312835531852509,
+    "click_coverage": 0.9863983013662875,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        83.73631286621094,
+        23.7349853515625,
+        166.41612243652344,
+        237.78341674804688
+      ],
+      "score": 0.4110555946826935,
+      "label": "bottle"
+    }
+  },
+  {
+    "id": "1-4",
+    "image_path": "glass_beverage_bottles/Image_193.png",
+    "folder": "glass_beverage_bottles",
+    "source_sha256": "392647fd846b80a82c7d62a8babd512809d6598e586ded29cff657a32f2f3588",
+    "seconds": 2.079753099940717,
+    "boxes": [
+      {
+        "xyxy": [
+          23.715255737304688,
+          8.537628173828125,
+          114.5933837890625,
+          246.62429809570312
+        ],
+        "score": 0.5934813022613525,
+        "label": "bottle"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9494909253356728,
+    "oracle_hit": true,
+    "click_iou": 0.9494909253356728,
+    "click_coverage": 0.9550954147234564,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        23.715255737304688,
+        8.537628173828125,
+        114.5933837890625,
+        246.62429809570312
+      ],
+      "score": 0.5934813022613525,
+      "label": "bottle"
+    }
+  },
+  {
+    "id": "1-5",
+    "image_path": "glass_beverage_bottles/Image_185.png",
+    "folder": "glass_beverage_bottles",
+    "source_sha256": "93d0ba5461a42bfbf3893c4dbee93d67fc481c00c17ea68eddd9c5f572abfa5b",
+    "seconds": 2.057263999944553,
+    "boxes": [
+      {
+        "xyxy": [
+          -0.03701019287109375,
+          29.11193084716797,
+          255.96292114257812,
+          222.24066162109375
+        ],
+        "score": 0.5197127461433411,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.19247206162085467,
+    "oracle_hit": false,
+    "click_iou": 0.19247206162085467,
+    "click_coverage": 1.0,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": {
+      "xyxy": [
+        -0.03701019287109375,
+        29.11193084716797,
+        255.96292114257812,
+        222.24066162109375
+      ],
+      "score": 0.5197127461433411,
+      "label": "food container"
+    }
+  },
+  {
+    "id": "1-6",
+    "image_path": "glass_beverage_bottles/Image_150.png",
+    "folder": "glass_beverage_bottles",
+    "source_sha256": "fe7323000ba37d457d01298f04c48d95f0f6e2922ab3205b9fdadd36bdb84990",
+    "seconds": 2.03334640013054,
+    "boxes": [],
+    "reference_defined": true,
+    "oracle_iou": 0.0,
+    "oracle_hit": false,
+    "click_iou": 0.0,
+    "click_coverage": 0.0,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": null
+  },
+  {
+    "id": "2-1",
+    "image_path": "paper_cups/Image_69.png",
+    "folder": "paper_cups",
+    "source_sha256": "437558fa9842c87fc959c696c7f067f0d3542c98ee2165a10d680c5802ed17cd",
+    "seconds": 2.1174109000712633,
+    "boxes": [
+      {
+        "xyxy": [
+          136.75440979003906,
+          137.64596557617188,
+          210.4039764404297,
+          237.9036865234375
+        ],
+        "score": 0.578446090221405,
+        "label": "cup"
+      },
+      {
+        "xyxy": [
+          57.46141815185547,
+          128.45709228515625,
+          134.82412719726562,
+          246.38333129882812
+        ],
+        "score": 0.4194427728652954,
+        "label": "cup"
+      },
+      {
+        "xyxy": [
+          7.7438201904296875,
+          15.404144287109375,
+          250.44081115722656,
+          245.58877563476562
+        ],
+        "score": 0.4858338236808777,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.8584999633971132,
+    "oracle_hit": true,
+    "click_iou": 0.180626362269122,
+    "click_coverage": 0.9881409717207196,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": {
+      "xyxy": [
+        7.7438201904296875,
+        15.404144287109375,
+        250.44081115722656,
+        245.58877563476562
+      ],
+      "score": 0.4858338236808777,
+      "label": "food container"
+    }
+  },
+  {
+    "id": "2-2",
+    "image_path": "paper_cups/Image_115.png",
+    "folder": "paper_cups",
+    "source_sha256": "f555e5da7b28c217665abb82d63881c87717990511a61f240f532699852c3d9d",
+    "seconds": 2.0859507999848574,
+    "boxes": [
+      {
+        "xyxy": [
+          0.0683135986328125,
+          61.98545837402344,
+          256.06829833984375,
+          201.3931121826172
+        ],
+        "score": 0.43885335326194763,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.0992480537954027,
+    "oracle_hit": false,
+    "click_iou": 0.0992480537954027,
+    "click_coverage": 1.0,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": {
+      "xyxy": [
+        0.0683135986328125,
+        61.98545837402344,
+        256.06829833984375,
+        201.3931121826172
+      ],
+      "score": 0.43885335326194763,
+      "label": "food container"
+    }
+  },
+  {
+    "id": "2-3",
+    "image_path": "paper_cups/Image_59.png",
+    "folder": "paper_cups",
+    "source_sha256": "9c7c5dd9c191a46cc6e6feef7253595470bde4ed40c2196ea1cfc97e09d27469",
+    "seconds": 2.1050507999025285,
+    "boxes": [
+      {
+        "xyxy": [
+          21.219722747802734,
+          106.70570373535156,
+          124.99053955078125,
+          200.65562438964844
+        ],
+        "score": 0.6152178049087524,
+        "label": "cup"
+      },
+      {
+        "xyxy": [
+          127.04063415527344,
+          53.96806335449219,
+          218.2483367919922,
+          171.39678955078125
+        ],
+        "score": 0.531789243221283,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.8937715442676392,
+    "oracle_hit": true,
+    "click_iou": 0.8937715442676392,
+    "click_coverage": 0.8937715442676392,
+    "click_hit": true,
+    "crop_diagnostic_pass": false,
+    "selected": {
+      "xyxy": [
+        21.219722747802734,
+        106.70570373535156,
+        124.99053955078125,
+        200.65562438964844
+      ],
+      "score": 0.6152178049087524,
+      "label": "cup"
+    }
+  },
+  {
+    "id": "2-4",
+    "image_path": "paper_cups/Image_238.png",
+    "folder": "paper_cups",
+    "source_sha256": "b3112f67a65a3cf190cc36435a0f336c7020cd48eeba499c30208ae16b561174",
+    "seconds": 2.159993600100279,
+    "boxes": [
+      {
+        "xyxy": [
+          85.09452819824219,
+          103.99821472167969,
+          171.8695831298828,
+          179.3503875732422
+        ],
+        "score": 0.5252723097801208,
+        "label": "cup"
+      },
+      {
+        "xyxy": [
+          84.63565063476562,
+          103.68635559082031,
+          172.34539794921875,
+          179.5779266357422
+        ],
+        "score": 0.4074306786060333,
+        "label": "food container takeout container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9205917606873507,
+    "oracle_hit": true,
+    "click_iou": 0.9205917606873507,
+    "click_coverage": 0.9292512144847951,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        85.09452819824219,
+        103.99821472167969,
+        171.8695831298828,
+        179.3503875732422
+      ],
+      "score": 0.5252723097801208,
+      "label": "cup"
+    }
+  },
+  {
+    "id": "2-5",
+    "image_path": "paper_cups/Image_113.png",
+    "folder": "paper_cups",
+    "source_sha256": "66059c391a77b40c0690ff5912ac257f115765981355094b0f82b949454b6e87",
+    "seconds": 2.095095600001514,
+    "boxes": [
+      {
+        "xyxy": [
+          42.62041473388672,
+          95.2694091796875,
+          188.94583129882812,
+          212.87960815429688
+        ],
+        "score": 0.4871651530265808,
+        "label": "cup"
+      },
+      {
+        "xyxy": [
+          201.7423095703125,
+          132.34381103515625,
+          243.11444091796875,
+          194.08660888671875
+        ],
+        "score": 0.4043695032596588,
+        "label": "cup"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9377376502422277,
+    "oracle_hit": true,
+    "click_iou": 0.9377376502422277,
+    "click_coverage": 0.9377376502422277,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        42.62041473388672,
+        95.2694091796875,
+        188.94583129882812,
+        212.87960815429688
+      ],
+      "score": 0.4871651530265808,
+      "label": "cup"
+    }
+  },
+  {
+    "id": "2-6",
+    "image_path": "paper_cups/Image_246.png",
+    "folder": "paper_cups",
+    "source_sha256": "f60fc76d0d7e3055294d88ffcb34da0c022b60581f494f43677d48a41f927433",
+    "seconds": 2.213774099946022,
+    "boxes": [
+      {
+        "xyxy": [
+          25.376529693603516,
+          75.33275604248047,
+          151.19293212890625,
+          223.49322509765625
+        ],
+        "score": 0.5139714479446411,
+        "label": "cup"
+      },
+      {
+        "xyxy": [
+          105.15996551513672,
+          50.82947540283203,
+          216.69662475585938,
+          182.9083251953125
+        ],
+        "score": 0.46507614850997925,
+        "label": "container takeout container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.8188003454657707,
+    "oracle_hit": true,
+    "click_iou": 0.8188003454657707,
+    "click_coverage": 0.9647776940497422,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        25.376529693603516,
+        75.33275604248047,
+        151.19293212890625,
+        223.49322509765625
+      ],
+      "score": 0.5139714479446411,
+      "label": "cup"
+    }
+  },
+  {
+    "id": "3-1",
+    "image_path": "plastic_water_bottles/Image_226.png",
+    "folder": "plastic_water_bottles",
+    "source_sha256": "d8bca482a179264b46ec6e7f4f9beced1bd7ba43763d3c17be19a6db54cde004",
+    "seconds": 2.157276000129059,
+    "boxes": [
+      {
+        "xyxy": [
+          13.65640640258789,
+          73.70347595214844,
+          82.67033386230469,
+          201.0652618408203
+        ],
+        "score": 0.5095223188400269,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          172.1468048095703,
+          72.7108383178711,
+          243.2179718017578,
+          201.11993408203125
+        ],
+        "score": 0.5062099099159241,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          12.330238342285156,
+          68.39027404785156,
+          244.62881469726562,
+          202.93687438964844
+        ],
+        "score": 0.4056864082813263,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9614941175511412,
+    "oracle_hit": true,
+    "click_iou": 0.9614941175511412,
+    "click_coverage": 0.9636563476189334,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        13.65640640258789,
+        73.70347595214844,
+        82.67033386230469,
+        201.0652618408203
+      ],
+      "score": 0.5095223188400269,
+      "label": "bottle"
+    }
+  },
+  {
+    "id": "3-2",
+    "image_path": "plastic_water_bottles/Image_109.png",
+    "folder": "plastic_water_bottles",
+    "source_sha256": "79ea76b7dd60ee8cf186b796641481aa07c495f6d979fb0827aa6179480a3e62",
+    "seconds": 1.994815899990499,
+    "boxes": [
+      {
+        "xyxy": [
+          178.04458618164062,
+          126.47869873046875,
+          256.0308532714844,
+          255.96591186523438
+        ],
+        "score": 0.5015384554862976,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          -0.034900665283203125,
+          124.50109100341797,
+          77.2733154296875,
+          255.98007202148438
+        ],
+        "score": 0.5049256086349487,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          0.0130767822265625,
+          0.0301055908203125,
+          256.0130615234375,
+          256.03009033203125
+        ],
+        "score": 0.5046061277389526,
+        "label": "food container"
+      },
+      {
+        "xyxy": [
+          78.32392883300781,
+          121.3641586303711,
+          177.77293395996094,
+          256.02520751953125
+        ],
+        "score": 0.49518030881881714,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          93.52188110351562,
+          47.859928131103516,
+          166.05941772460938,
+          130.64430236816406
+        ],
+        "score": 0.485745370388031,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          140.95648193359375,
+          15.48836898803711,
+          203.52044677734375,
+          86.05511474609375
+        ],
+        "score": 0.4666745662689209,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          42.30302810668945,
+          83.5886001586914,
+          111.3203125,
+          208.27337646484375
+        ],
+        "score": 0.43243208527565,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          185.86477661132812,
+          -0.05083465576171875,
+          244.09182739257812,
+          64.071533203125
+        ],
+        "score": 0.43508484959602356,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          49.59334182739258,
+          11.587158203125,
+          114.14450073242188,
+          91.00956726074219
+        ],
+        "score": 0.4448637366294861,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          13.418085098266602,
+          -0.0396881103515625,
+          71.54899597167969,
+          54.49460983276367
+        ],
+        "score": 0.40935447812080383,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          99.72409057617188,
+          -0.05734443664550781,
+          158.33428955078125,
+          53.95613098144531
+        ],
+        "score": 0.4373103678226471,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          189.6557159423828,
+          44.574398040771484,
+          255.9232940673828,
+          139.0612335205078
+        ],
+        "score": 0.449456125497818,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          136.50917053222656,
+          80.07957458496094,
+          214.0832977294922,
+          208.72657775878906
+        ],
+        "score": 0.4108712077140808,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          233.62266540527344,
+          12.258613586425781,
+          256.00860595703125,
+          111.8609619140625
+        ],
+        "score": 0.41754311323165894,
+        "label": "bottle"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9344307420104796,
+    "oracle_hit": true,
+    "click_iou": 0.21531679812869928,
+    "click_coverage": 1.0,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": {
+      "xyxy": [
+        0.0130767822265625,
+        0.0301055908203125,
+        256.0130615234375,
+        256.03009033203125
+      ],
+      "score": 0.5046061277389526,
+      "label": "food container"
+    }
+  },
+  {
+    "id": "3-3",
+    "image_path": "plastic_water_bottles/Image_105.png",
+    "folder": "plastic_water_bottles",
+    "source_sha256": "e2a2665ac9bad3c42a8575b366c8de8b65dfbc1c61851d3939bf1c85586085ef",
+    "seconds": 2.086056800093502,
+    "boxes": [],
+    "reference_defined": true,
+    "oracle_iou": 0.0,
+    "oracle_hit": false,
+    "click_iou": 0.0,
+    "click_coverage": 0.0,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": null
+  },
+  {
+    "id": "3-4",
+    "image_path": "plastic_water_bottles/Image_13.png",
+    "folder": "plastic_water_bottles",
+    "source_sha256": "56d5b793d5be026fc6f7b67586b6013a1c3d70216dad7ab4ff69e3419c9ebf46",
+    "seconds": 2.4520109998993576,
+    "boxes": [
+      {
+        "xyxy": [
+          86.4468994140625,
+          19.388221740722656,
+          158.75816345214844,
+          243.21224975585938
+        ],
+        "score": 0.5539848208427429,
+        "label": "bottle"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9677707718171786,
+    "oracle_hit": true,
+    "click_iou": 0.9677707718171786,
+    "click_coverage": 0.9677707718171786,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        86.4468994140625,
+        19.388221740722656,
+        158.75816345214844,
+        243.21224975585938
+      ],
+      "score": 0.5539848208427429,
+      "label": "bottle"
+    }
+  },
+  {
+    "id": "3-5",
+    "image_path": "plastic_water_bottles/Image_160.png",
+    "folder": "plastic_water_bottles",
+    "source_sha256": "f87eaef88f47c2fac4af6151d5e79722b2b6039f998158b453d883ed0d8467c2",
+    "seconds": 2.2822895999997854,
+    "boxes": [
+      {
+        "xyxy": [
+          0.0088958740234375,
+          56.316497802734375,
+          256.0089111328125,
+          199.8194580078125
+        ],
+        "score": 0.5517795085906982,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": false,
+    "oracle_iou": null,
+    "oracle_hit": null,
+    "click_iou": null,
+    "click_coverage": null,
+    "click_hit": null,
+    "crop_diagnostic_pass": null,
+    "selected": null
+  },
+  {
+    "id": "3-6",
+    "image_path": "plastic_water_bottles/Image_162.png",
+    "folder": "plastic_water_bottles",
+    "source_sha256": "ecdc231cd35fc7664e9a80b71aa93b24c2da2c47ad813fa17a47dfa1bcd9cd95",
+    "seconds": 2.313913700170815,
+    "boxes": [
+      {
+        "xyxy": [
+          61.02345657348633,
+          70.28912353515625,
+          114.29177856445312,
+          184.45545959472656
+        ],
+        "score": 0.5656903982162476,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          6.383506774902344,
+          72.95423889160156,
+          48.048667907714844,
+          183.96192932128906
+        ],
+        "score": 0.5672917366027832,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          181.48416137695312,
+          90.10008239746094,
+          249.28924560546875,
+          171.96669006347656
+        ],
+        "score": 0.46403995156288147,
+        "label": "takeout container"
+      },
+      {
+        "xyxy": [
+          128.83578491210938,
+          72.195556640625,
+          177.84695434570312,
+          185.8494873046875
+        ],
+        "score": 0.4573434889316559,
+        "label": "bottle"
+      },
+      {
+        "xyxy": [
+          181.42874145507812,
+          90.09327697753906,
+          249.3653564453125,
+          172.1251983642578
+        ],
+        "score": 0.4431096613407135,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9138165514275154,
+    "oracle_hit": true,
+    "click_iou": 0.9138165514275154,
+    "click_coverage": 0.9138165514275154,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        61.02345657348633,
+        70.28912353515625,
+        114.29177856445312,
+        184.45545959472656
+      ],
+      "score": 0.5656903982162476,
+      "label": "bottle"
+    }
+  },
+  {
+    "id": "4-1",
+    "image_path": "plastic_food_containers/Image_67.png",
+    "folder": "plastic_food_containers",
+    "source_sha256": "6016b1a1026d41777ae0fde78f8164769bbda6f9b0148bdf2aea5fd7630fa2d9",
+    "seconds": 2.2554806999396533,
+    "boxes": [
+      {
+        "xyxy": [
+          0.5845794677734375,
+          154.77813720703125,
+          93.94562530517578,
+          248.13018798828125
+        ],
+        "score": 0.4891827702522278,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.922432958303129,
+    "oracle_hit": true,
+    "click_iou": 0.922432958303129,
+    "click_coverage": 0.9635615605174711,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        0.5845794677734375,
+        154.77813720703125,
+        93.94562530517578,
+        248.13018798828125
+      ],
+      "score": 0.4891827702522278,
+      "label": "food container"
+    }
+  },
+  {
+    "id": "4-2",
+    "image_path": "plastic_food_containers/Image_110.png",
+    "folder": "plastic_food_containers",
+    "source_sha256": "7e09b9531915076bb180fa25963fc1c979a33124ed7511385288ffb0ffb6a8fa",
+    "seconds": 2.30777890002355,
+    "boxes": [
+      {
+        "xyxy": [
+          33.100067138671875,
+          32.15234375,
+          229.0361328125,
+          199.5559539794922
+        ],
+        "score": 0.5267823934555054,
+        "label": "takeout container"
+      },
+      {
+        "xyxy": [
+          32.70945739746094,
+          32.01103973388672,
+          229.50950622558594,
+          200.14895629882812
+        ],
+        "score": 0.5082207322120667,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9284385575151424,
+    "oracle_hit": true,
+    "click_iou": 0.9203256107733363,
+    "click_coverage": 0.9203256107733363,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        33.100067138671875,
+        32.15234375,
+        229.0361328125,
+        199.5559539794922
+      ],
+      "score": 0.5267823934555054,
+      "label": "takeout container"
+    }
+  },
+  {
+    "id": "4-3",
+    "image_path": "plastic_food_containers/Image_87.png",
+    "folder": "plastic_food_containers",
+    "source_sha256": "63ea9c2ad06bc9494fb94746f09510942bb1dfadbf8106e34573f0fff7d95845",
+    "seconds": 1.9059641000349075,
+    "boxes": [
+      {
+        "xyxy": [
+          65.32649993896484,
+          55.98680877685547,
+          196.46115112304688,
+          108.17072296142578
+        ],
+        "score": 0.45365434885025024,
+        "label": "takeout container"
+      },
+      {
+        "xyxy": [
+          39.606956481933594,
+          54.95759582519531,
+          222.25717163085938,
+          213.3350067138672
+        ],
+        "score": 0.5044185519218445,
+        "label": "food container"
+      },
+      {
+        "xyxy": [
+          40.30108642578125,
+          129.38961791992188,
+          221.11358642578125,
+          213.31326293945312
+        ],
+        "score": 0.40958747267723083,
+        "label": "container takeout container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.8538735190597176,
+    "oracle_hit": true,
+    "click_iou": 0.47669530102791347,
+    "click_coverage": 0.8877369127775493,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": {
+      "xyxy": [
+        39.606956481933594,
+        54.95759582519531,
+        222.25717163085938,
+        213.3350067138672
+      ],
+      "score": 0.5044185519218445,
+      "label": "food container"
+    }
+  },
+  {
+    "id": "4-4",
+    "image_path": "plastic_food_containers/Image_177.png",
+    "folder": "plastic_food_containers",
+    "source_sha256": "ce2fef27159b5d643e562237d3270fbd53b3ebb3e7cfc590eee24cad3a517c06",
+    "seconds": 2.192013199906796,
+    "boxes": [
+      {
+        "xyxy": [
+          21.334190368652344,
+          16.901912689208984,
+          238.6962890625,
+          92.54606628417969
+        ],
+        "score": 0.4451923072338104,
+        "label": "takeout container"
+      },
+      {
+        "xyxy": [
+          19.26744842529297,
+          17.225357055664062,
+          238.63247680664062,
+          241.3220672607422
+        ],
+        "score": 0.552727997303009,
+        "label": "food container"
+      },
+      {
+        "xyxy": [
+          21.16443634033203,
+          133.73434448242188,
+          231.10745239257812,
+          241.40243530273438
+        ],
+        "score": 0.41504523158073425,
+        "label": "takeout container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.7413440296619436,
+    "oracle_hit": true,
+    "click_iou": 0.3459889191097985,
+    "click_coverage": 0.9608730559653424,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": {
+      "xyxy": [
+        19.26744842529297,
+        17.225357055664062,
+        238.63247680664062,
+        241.3220672607422
+      ],
+      "score": 0.552727997303009,
+      "label": "food container"
+    }
+  },
+  {
+    "id": "4-5",
+    "image_path": "plastic_food_containers/Image_82.png",
+    "folder": "plastic_food_containers",
+    "source_sha256": "d2c19b9550f2cbcdc4b94aebb9434de3f906a9bfcedddae5f296032b545b1203",
+    "seconds": 2.76463310001418,
+    "boxes": [
+      {
+        "xyxy": [
+          173.20692443847656,
+          118.46583557128906,
+          254.14466857910156,
+          226.46961975097656
+        ],
+        "score": 0.40487006306648254,
+        "label": "container takeout container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.0,
+    "oracle_hit": false,
+    "click_iou": 0.0,
+    "click_coverage": 0.0,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": null
+  },
+  {
+    "id": "4-6",
+    "image_path": "plastic_food_containers/Image_40.png",
+    "folder": "plastic_food_containers",
+    "source_sha256": "c4039b096cc5ede762f5e74bdb8e9a7a997d7314ef826be2e86fcda76e09ec32",
+    "seconds": 2.862233400112018,
+    "boxes": [
+      {
+        "xyxy": [
+          124.76740264892578,
+          138.04454040527344,
+          255.85247802734375,
+          254.0444793701172
+        ],
+        "score": 0.49598124623298645,
+        "label": "container takeout container"
+      },
+      {
+        "xyxy": [
+          1.732635498046875,
+          0.9518356323242188,
+          255.68304443359375,
+          254.49966430664062
+        ],
+        "score": 0.43951478600502014,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9064745795734975,
+    "oracle_hit": true,
+    "click_iou": 0.9064745795734975,
+    "click_coverage": 0.913385346179872,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        124.76740264892578,
+        138.04454040527344,
+        255.85247802734375,
+        254.0444793701172
+      ],
+      "score": 0.49598124623298645,
+      "label": "container takeout container"
+    }
+  },
+  {
+    "id": "5-1",
+    "image_path": "styrofoam_food_containers/Image_186.png",
+    "folder": "styrofoam_food_containers",
+    "source_sha256": "90b89eb9da247daefe1296e7fa96671e9a99d2c6ff45cfa7d399f74089e2cb3c",
+    "seconds": 2.7704082999844104,
+    "boxes": [
+      {
+        "xyxy": [
+          37.735618591308594,
+          67.07963562011719,
+          212.81790161132812,
+          157.75299072265625
+        ],
+        "score": 0.4727109670639038,
+        "label": "takeout container"
+      },
+      {
+        "xyxy": [
+          30.18701934814453,
+          66.05913543701172,
+          221.15673828125,
+          209.02413940429688
+        ],
+        "score": 0.5750933885574341,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9705647573730094,
+    "oracle_hit": true,
+    "click_iou": 0.9705647573730094,
+    "click_coverage": 0.9705647573730094,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        30.18701934814453,
+        66.05913543701172,
+        221.15673828125,
+        209.02413940429688
+      ],
+      "score": 0.5750933885574341,
+      "label": "food container"
+    }
+  },
+  {
+    "id": "5-2",
+    "image_path": "styrofoam_food_containers/Image_43.png",
+    "folder": "styrofoam_food_containers",
+    "source_sha256": "657b37af63257c9e0cfc4c5020eff492cba88ccd2548ad5daa1e8bfbb90492b9",
+    "seconds": 3.033169199945405,
+    "boxes": [
+      {
+        "xyxy": [
+          13.395294189453125,
+          45.62510681152344,
+          245.35845947265625,
+          218.9359893798828
+        ],
+        "score": 0.4775417447090149,
+        "label": "takeout container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9585536694940905,
+    "oracle_hit": true,
+    "click_iou": 0.9585536694940905,
+    "click_coverage": 0.9585536694940905,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        13.395294189453125,
+        45.62510681152344,
+        245.35845947265625,
+        218.9359893798828
+      ],
+      "score": 0.4775417447090149,
+      "label": "takeout container"
+    }
+  },
+  {
+    "id": "5-3",
+    "image_path": "styrofoam_food_containers/Image_94.png",
+    "folder": "styrofoam_food_containers",
+    "source_sha256": "79fd7df43070f1a18d64997e91672111e7821d332d71b5e6543b8a076a81b9d2",
+    "seconds": 2.800226300023496,
+    "boxes": [
+      {
+        "xyxy": [
+          42.63447570800781,
+          34.98046875,
+          202.05245971679688,
+          115.06230163574219
+        ],
+        "score": 0.4779311716556549,
+        "label": "takeout container"
+      },
+      {
+        "xyxy": [
+          41.523216247558594,
+          34.58586120605469,
+          211.00698852539062,
+          204.81280517578125
+        ],
+        "score": 0.5796337723731995,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.9607598733724685,
+    "oracle_hit": true,
+    "click_iou": 0.44633225341520605,
+    "click_coverage": 1.0,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": {
+      "xyxy": [
+        41.523216247558594,
+        34.58586120605469,
+        211.00698852539062,
+        204.81280517578125
+      ],
+      "score": 0.5796337723731995,
+      "label": "food container"
+    }
+  },
+  {
+    "id": "5-4",
+    "image_path": "styrofoam_food_containers/Image_206.png",
+    "folder": "styrofoam_food_containers",
+    "source_sha256": "dc063a40d7ad38ddca9f8b8473ef5bcffc4ad0e712c3f828c26e6040b590e9e8",
+    "seconds": 2.7259315999690443,
+    "boxes": [
+      {
+        "xyxy": [
+          66.83125305175781,
+          6.960105895996094,
+          211.16017150878906,
+          235.66409301757812
+        ],
+        "score": 0.4018511474132538,
+        "label": "food container takeout container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.8356335138377764,
+    "oracle_hit": true,
+    "click_iou": 0.8356335138377764,
+    "click_coverage": 0.9289512008917137,
+    "click_hit": true,
+    "crop_diagnostic_pass": true,
+    "selected": {
+      "xyxy": [
+        66.83125305175781,
+        6.960105895996094,
+        211.16017150878906,
+        235.66409301757812
+      ],
+      "score": 0.4018511474132538,
+      "label": "food container takeout container"
+    }
+  },
+  {
+    "id": "5-5",
+    "image_path": "styrofoam_food_containers/Image_10.png",
+    "folder": "styrofoam_food_containers",
+    "source_sha256": "c89f2179b3735a1dac40532a8007bb29e8fd652dad0fb6137aaa3bb0107da2d2",
+    "seconds": 2.792534700129181,
+    "boxes": [],
+    "reference_defined": true,
+    "oracle_iou": 0.0,
+    "oracle_hit": false,
+    "click_iou": 0.0,
+    "click_coverage": 0.0,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": null
+  },
+  {
+    "id": "5-6",
+    "image_path": "styrofoam_food_containers/Image_162.png",
+    "folder": "styrofoam_food_containers",
+    "source_sha256": "06dbb5aeffa93ae3d7a993afb2a05e02cbf78e98a8f9bbe581c6f933095ee2e4",
+    "seconds": 2.224744899896905,
+    "boxes": [
+      {
+        "xyxy": [
+          34.535064697265625,
+          27.677337646484375,
+          225.00015258789062,
+          228.70327758789062
+        ],
+        "score": 0.5383647680282593,
+        "label": "food container"
+      }
+    ],
+    "reference_defined": true,
+    "oracle_iou": 0.39066563376472474,
+    "oracle_hit": false,
+    "click_iou": 0.39066563376472474,
+    "click_coverage": 0.8757315662419685,
+    "click_hit": false,
+    "crop_diagnostic_pass": false,
+    "selected": {
+      "xyxy": [
+        34.535064697265625,
+        27.677337646484375,
+        225.00015258789062,
+        228.70327758789062
+      ],
+      "score": 0.5383647680282593,
+      "label": "food container"
+    }
+  }
+]

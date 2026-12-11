@@ -1,0 +1,67 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-09T14:55:13.737365+00:00",
+  "deadline": "2026-12-10T08:00:00+08:00",
+  "rounds": 3,
+  "modes": [
+    "joint",
+    "pcgrad",
+    "independent"
+  ],
+  "ordering": "round-robin: each strategy first, then next round",
+  "initial_config": {
+    "seed": 42,
+    "split_ratios": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "model": "efficientnet_b0",
+    "weights": "IMAGENET1K_V1",
+    "waste_classes": [
+      "general",
+      "glass",
+      "food_waste",
+      "other_recycling"
+    ],
+    "residual_classes": [
+      "none",
+      "food",
+      "liquid",
+      "not_assessable"
+    ],
+    "input_size": 224,
+    "dropout": 0.2,
+    "batch_size": 8,
+    "num_workers": 0,
+    "backbone_lr": 1e-05,
+    "head_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "max_epochs": 1,
+    "patience": 5,
+    "min_delta": 0.0,
+    "amp": false,
+    "device": "cuda",
+    "preprocessing": "letterbox_bicubic_224_imagenet_normalize",
+    "horizontal_flip": 0.5,
+    "brightness_contrast": 0.05,
+    "confidence_threshold": 0.6,
+    "eval_plan": [
+      "stage1_best",
+      "stage2_best"
+    ],
+    "allow_weight_download": false
+  },
+  "image_data_verified": true,
+  "manifest_sha256": "39ba1b44ccf46c083d8f4e99efc7c3ee6bc5fcdecb55bc8d838f4e89dedfede8",
+  "selection": "original validation macro-F1 average; single models selected per task",
+  "search": "round1 baseline; round2 learning rates x3; round3 half the best prior learning rates per strategy",
+  "test_used": false,
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "output": "D:\\project\\MMIP\\middle\\training\\runs\\final_preflight_20261209",
+  "current": "independent_r1",
+  "updated_at": "2026-12-09T14:55:26.939656+00:00",
+  "ended_at": "2026-12-09T14:55:33.958591+00:00",
+  "attempted_experiments": 3,
+  "completed_experiments": 3
+}

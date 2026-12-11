@@ -1,0 +1,37 @@
+{
+  "samples": 30,
+  "defined_reference_targets": 29,
+  "seed": 42,
+  "split": "train",
+  "origin": "original",
+  "sampling": "six random canonical approved original train rows per target folder, seed=42, no substitution after viewing",
+  "target_rule": "designate one visually separable representative container; prefer large complete foreground instance; similar instances use leftmost; ambiguous heap has no reference",
+  "annotation_status": "provisional Codex visual reference, not independent human ground truth",
+  "annotation_sha256": "3d514855d51bda1d1732a9daea3789ca76d6f4efc76700e81d50c96a5200b69f",
+  "samples_sha256": "4b4151fe80bf423a504bcccc15f088ab938321edeb5ad71108cb58cfbe1159da",
+  "yolo": {
+    "version": "8.3.203",
+    "weights": ".cache/detectors/yolo11n.pt",
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.7,
+    "batch": 1,
+    "half": false
+  },
+  "localization_hit": "class-agnostic best proposal IoU >=0.5, oracle proposal availability only",
+  "crop_diagnostic": "IoU >=0.5 and reference box coverage >=0.9; not semantic visibility or real GT available at runtime",
+  "click_policy": "highest-confidence proposal containing predesignated simulated user click; no class whitelist; separate from oracle best-box score",
+  "grounding_trigger": "any defined target has no proposal IoU>=0.5 OR click-selected reference coverage <0.9",
+  "grounding_if_triggered": {
+    "repo": "IDEA-Research/grounding-dino-tiny",
+    "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "prompt": "bottle. cup. food container. takeout container.",
+    "box_threshold": 0.4,
+    "text_threshold": 0.3,
+    "shortest_edge": 640,
+    "longest_edge": 960
+  },
+  "compare": "if triggered, run same 30 cases with common prompt, no per-folder target hints or threshold sweep",
+  "classifier_test_used": false,
+  "new_classifier_training": false
+}

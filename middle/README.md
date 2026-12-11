@@ -12,6 +12,35 @@
 | [模型與訓練說明](training/README.md) | 模型架構、資料切分、兩階段訓練、參數設定、評估與推論 |
 | [網站操作與開發說明](website/README.md) | 網站啟動、前後端開發、人工標註、歷史查詢、統計與 CSV 匯出 |
 | [安全清理操作說明](maintenance/README.md) | 標籤備份封存、ZIP 驗證與還原、快取清理及保留規則 |
+| [期末分類模型實驗](training/FINAL_EXPERIMENTS.md) | 共同訓練、PCGrad、獨立模型的設定與重現方式 |
+| [定位工具與試驗](vision/README.md) | YOLO11n／Grounding DINO 的定位測試與限制 |
+| [本次 Git checkpoint 與整理盤點](maintenance/CHECKPOINT_20261211.md) | 資料夾大小、可清理項目、Git 收錄範圍與上傳方式 |
+
+## 2026-12-11 期末 checkpoint
+
+本節是目前期末進度；下方期中架構與成果保留為歷史基準。工作目錄已確認為 `D:\project\MMIP\middle`，Git 倉庫根目錄為上一層 `D:\project\MMIP`。
+
+### 已完成並驗證
+
+- 期中 EfficientNet-B0 兩階段模型保留。期末共同訓練、PCGrad、兩個獨立模型各完成三輪，沿用固定 v3 分組、資料增強及有效標籤遮罩，使用完整 train；只依 val 選權重。參見[訓練交付](training/runs/final_20261209/REPORT.md)及[候選權重與 SHA256](training/runs/final_20261209/selected_models.json)。
+- 三組新模型各完成一次保留 test 評估；期中沿用既有 test 紀錄。測試前依 val 鎖定 **PCGrad 第三輪為主模型、joint 第二輪為第二意見**。獨立模型保留比較，不依 test 排名改選。兩模型互補增益有限，不能宣稱 Agent 已提升準確率。參見[最終比較](training/runs/final_20261209/final_test/REPORT.md)。
+- YOLO11n 與 Grounding DINO Tiny 均完成同一批 30 張原始 train 圖的本機定位 pilot。29 張有暫定參考目標：兩者各有 22 張含合適候選框；目前點選規則選對框分別為 22／29、17／29；裁切幾何診斷通過為 17／29、16／29。暖機後耗時中位數約 0.06／2.19 秒。定位評分不要求 detector 類別名稱正確；這是暫定參考框的小規模試驗，不是正式 mAP benchmark。參見[定位報告](training/runs/detector_pilot_20261211/REPORT.md)。
+
+### 本次決定的系統方向（尚未整合）
+
+- 保留三套架構比較：①通用 VLM；②VLM Agent＋專用分類模型；③CV 工具＋文字 LLM Agent＋專用分類模型。
+- CV 定位先使用 **YOLO11n**。Grounding 保留程式、結果與權重作為研究紀錄，暫不加入正式流程，也不設計成低分就自動切換 Grounding。
+- CV 路徑：`輸入圖片 → YOLO 候選框 → Agent 協調選目標 → 程式裁切 → 專用分類模型 → 結果／第二意見／補拍`。多物品或重疊框可請使用者點選、確認目標；裁切由程式執行。偵測器名稱錯誤不直接決定垃圾分類。
+- Agent 不把 YOLO 信心當成殘留可見性或照片品質。沒有框也可能是偵測器能力不足；請使用者確認目標、換照片或補拍時須交代原因，不能一律認定圖片差。文字 LLM 只讀工具的結構化資訊，不能假裝直接看見圖片；VLM 才可看圖輔助判讀。
+- 專用分類預計以 PCGrad 為主、joint 為第二意見，保留原始預測。分歧時不能直接比較不同模型的最大 softmax 分數就認定誰正確；實際 Agent 決策及停止條件仍待實作驗證。
+- VLM／LLM 暫定候選分別為 `Qwen/Qwen3-VL-4B-Instruct`、`Qwen/Qwen3-4B-Instruct-2507`，尚未下載、執行或鎖定部署版本；仍須確認實驗室 GPU、驅動、顯存與套件相容性。預計使用預訓練模型，不另行微調。三套系統依序執行，不要求同時駐留 GPU。
+- Prompt injection 防禦列入各套架構：圖片文字與工具結果視為不可信輸入、工具白名單、參數檢查、有限重試；最後用攻擊案例測試，不把規劃當成已驗證防禦。
+
+### 下一步與 Git 保存範圍
+
+下一步先確認遠端環境及模型可載入，再串接工具、Agent 和網站，使用新的開發案例測試；分類 test 不反覆用來調 Agent。現有本機網站仍使用期中 `stage2_best.pt`，新版分類權重的 format_version=2 尚未接入網站。
+
+本次 Git 保存程式、README、固定資料分配，以及指定實驗的小型 JSON／CSV／log／報告；不收錄 `.venv`、模型權重、快取、圖庫預覽、使用者上傳圖或 SQLite。**GitHub checkpoint 不等於可離線執行的完整模型備份**；搬到遠端時仍須另外傳送選定權重及必要資料。完整大小盤點及清理建議見[本次整理紀錄](maintenance/CHECKPOINT_20261211.md)。
 
 磁碟整理與標籤備份封存請見 [安全清理操作說明](maintenance/README.md)：預設 dry-run、保留最近 20 份自動備份與全部特殊命名備份，舊備份逐檔驗證 ZIP 解壓 SHA-256 後才移除。既有儲存前備份機制保持不變。
 
@@ -262,6 +291,8 @@ middle/
 
 - [本機網站操作與備份](website/README.md)
 - [兩階段訓練與推論操作](training/README.md)
+- [期末三策略本機實驗、截止時間與檔案異動](training/FINAL_EXPERIMENTS.md)：共同訓練、PCGrad、兩個獨立模型已各完成三輪（2026-12-10）；詳見[訓練交付報告](training/runs/final_20261209/REPORT.md)。2026-12-11 已鎖定最佳權重並完成一次性[測試集比較與互補模型分析](training/runs/final_20261209/final_test/REPORT.md)，主模型 PCGrad、第二意見 joint，依驗證集選擇，網站與遠端 Agent 尚未更新（結果為本機產物，不隨 Git 上傳）。
+- [本機 CV 目標定位試驗](vision/README.md)：2026-12-11 已用相同 30 張原始 train 圖比較 YOLO11n 與 Grounding DINO Tiny；見[七項交付報告](training/runs/detector_pilot_20261211/REPORT.md)與[逐張框選對照](training/runs/detector_pilot_20261211/index.html)。這是暫定參考框的定位 pilot，不是分類 test、正式偵測 benchmark 或已完成的 Agent。
 - [實際驗證及尚未完成事項](training/RUN_REPORT.md)
 - [首次資料整理與生成報告](dataset_generate/RUN_REPORT.md)
 - [保麗龍食物殘留批次生成紀錄（2026-10-17）](dataset_generate/BALANCE_GENERATION_REPORT.md)：2026-10-17 的歷史生成報告；後續已驗收並完成 v3 訓練。

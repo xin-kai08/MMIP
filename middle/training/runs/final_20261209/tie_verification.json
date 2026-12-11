@@ -1,0 +1,10 @@
+{
+  "reason": "Joint and PCGrad round2 have identical validation metrics; verify distinct trained tensors rather than assuming the two algorithms are identical",
+  "changed_shared_float_tensors": 309,
+  "maximum_shared_tensor_absolute_difference": 1.8496246337890625,
+  "original_valid_prediction_disagreements": {
+    "waste": 0,
+    "residual": 0
+  },
+  "test_used": false
+}

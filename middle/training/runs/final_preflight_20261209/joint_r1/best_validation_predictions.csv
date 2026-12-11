@@ -1,0 +1,15 @@
+﻿image_path,origin,group_id,split,stage,waste_true,waste_predicted,waste_confidence,waste_valid,residual_true,residual_predicted,residual_confidence,residual_valid
+plastic_straws/Image_9.png,original,g_161cb635f788a3ca183d,val,,general,food_waste,0.29284167289733887,1,not_assessable,not_assessable,0.33791056275367737,1
+plastic_straws/Image_12.png,original,g_7bb1be62fc8dd0661efb,val,,general,general,0.2776068150997162,1,not_assessable,none,0.32200706005096436,1
+glass_beverage_bottles/Image_4.png,original,g_c60b0a4b0c5e1f84312a,val,,glass,general,0.32474637031555176,1,,liquid,0.31458237767219543,0
+glass_beverage_bottles/Image_5.png,original,g_b175cd2cbe54c4693bbd,val,,glass,other_recycling,0.31340721249580383,1,,liquid,0.37553414702415466,0
+food_waste/Image_4.png,original,g_50010b762b580faab743,val,,food_waste,general,0.32238805294036865,1,not_assessable,not_assessable,0.3678378760814667,1
+food_waste/Image_10.png,original,g_feab4e31bfcc453a8a02,val,,food_waste,glass,0.34939372539520264,1,not_assessable,food,0.3398395776748657,1
+cardboard_boxes/Image_9.png,original,g_8ad573bb0d64ba7f011d,val,,other_recycling,glass,0.30157092213630676,1,,none,0.36615487933158875,0
+cardboard_boxes/Image_10.png,original,g_b1ecafeadcc119097859,val,,other_recycling,glass,0.28210213780403137,1,,none,0.3236180245876312,0
+glass_beverage_bottles/Image_18.png,original,g_c8d6606f1159f85efad4,val,,glass,food_waste,0.2850015461444855,1,none,liquid,0.3191494345664978,1
+glass_beverage_bottles/Image_25.png,original,g_d957894d615305268ea7,val,,glass,food_waste,0.29511743783950806,1,none,liquid,0.3444995880126953,1
+plastic_food_containers/Image_5.png,original,g_62231cf0814a885be8ac,val,,other_recycling,general,0.3051081895828247,1,food,liquid,0.36439743638038635,1
+plastic_food_containers/Image_25.png,original,g_4be654ea1def3db28a6c,val,,other_recycling,food_waste,0.3046388328075409,1,food,liquid,0.3127155900001526,1
+glass_beverage_bottles/Image_14.png,original,g_af4f502ffa6452be84f9,val,,glass,food_waste,0.30376413464546204,1,liquid,liquid,0.33740562200546265,1
+glass_beverage_bottles/Image_22.png,original,g_977976bcbc429e279109,val,,glass,food_waste,0.2892872095108032,1,liquid,liquid,0.3183693289756775,1

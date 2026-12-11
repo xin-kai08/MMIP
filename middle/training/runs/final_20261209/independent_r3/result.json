@@ -1,0 +1,39 @@
+{
+  "status": "completed",
+  "tasks": [
+    {
+      "status": "early_stopped",
+      "task": "waste",
+      "mode": "independent",
+      "completed_epochs": 18,
+      "best_score": 0.9481594579168093,
+      "seconds": 500.65015350002795,
+      "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r3\\waste\\best.pt",
+      "peak_memory_mb": 805.76708984375,
+      "test_used": false,
+      "ended_at": "2026-12-09T17:11:11.267685+00:00",
+      "deleted_files": [
+        "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r3\\waste\\last.pt"
+      ]
+    },
+    {
+      "status": "early_stopped",
+      "task": "residual",
+      "mode": "independent",
+      "completed_epochs": 24,
+      "best_score": 0.8879642351237073,
+      "seconds": 462.84660179994535,
+      "best_checkpoint": "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r3\\residual\\best.pt",
+      "peak_memory_mb": 804.361328125,
+      "test_used": false,
+      "ended_at": "2026-12-09T17:18:54.306539+00:00",
+      "deleted_files": [
+        "D:\\project\\MMIP\\middle\\training\\runs\\final_20261209\\independent_r3\\residual\\last.pt"
+      ]
+    }
+  ],
+  "best_score": 0.9180618465202584,
+  "seconds": 963.4967552999733,
+  "test_used": false,
+  "ended_at": "2026-12-09T17:18:54.370142+00:00"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "D:\\project\\MMIP\\middle\\training\\runs\\final_preflight_20261209\\joint_r1\\best.pt",
+    "bytes": 16371806,
+    "reason": "preflight checkpoint reload passed; not a formal result"
+  },
+  {
+    "path": "D:\\project\\MMIP\\middle\\training\\runs\\final_preflight_20261209\\pcgrad_r1\\best.pt",
+    "bytes": 16371806,
+    "reason": "preflight checkpoint reload passed; not a formal result"
+  },
+  {
+    "path": "D:\\project\\MMIP\\middle\\training\\runs\\final_preflight_20261209\\independent_r1\\waste\\best.pt",
+    "bytes": 16350562,
+    "reason": "preflight checkpoint reload passed; not a formal result"
+  },
+  {
+    "path": "D:\\project\\MMIP\\middle\\training\\runs\\final_preflight_20261209\\independent_r1\\residual\\best.pt",
+    "bytes": 16350562,
+    "reason": "preflight checkpoint reload passed; not a formal result"
+  }
+]

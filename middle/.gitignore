@@ -17,10 +17,23 @@ __pycache__/
 
 # Large or machine-local training outputs; fixed manifests remain versionable.
 training/backups/
-training/runs/
+# Keep selected experiment evidence in Git; weights/previews remain local.
+/training/runs/*
+!/training/runs/experiment_v3/
+!/training/runs/final_preflight_20261209/
+!/training/runs/final_20261209/
+!/training/runs/detector_pilot_20261211/
+/training/runs/**/*.pt
+/training/runs/**/*.pth
+/training/runs/**/*.safetensors
+/training/runs/**/*.jpg
+/training/runs/**/*.png
+/training/runs/**/*.html
+/training/runs/detector_pilot_20261211/ultralytics_settings/
+/training/runs/detector_pilot_20261211/matplotlib_cache/
 training/artifacts/**/smoke/
 
-# Website runtime data and portable build tools stay local on F:.
+# Website runtime data and portable build tools stay local.
 uploads/
 website/data/
 website/.tools/

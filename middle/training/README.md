@@ -264,3 +264,11 @@ readiness=true 不表示風險消失：仍有 820 組未解近似候選、688 �
 ~~~
 
 Predictor(checkpoint,device,confidence_threshold=None) 啟動時載入一次、eval；predict(paths) 逐圖 inference_mode，同次 forward 產生兩頭，損壞圖片逐筆 error。網站已重用此介面，詳見 [網站 README](../website/README.md)。前端人工選單規則不限制模型 softmax 或改寫預測。
+
+期末三策略的完整 train 實驗另由 `python -m training.final_experiments` 執行，保留上述期中流程及權重。詳見 [期末實驗規則、調參、停止時間與檔案異動](FINAL_EXPERIMENTS.md)。新權重使用 format_version=2，遠端部署時須另接推論載入介面；目前不替換網站權重。
+
+2026-12-10 已完成三策略各三輪，佇列在 01:19（台灣時間）停止。[七項交付報告](runs/final_20261209/REPORT.md)記錄所有結果、修改理由、測試、限制與理解檢查問題；`comparison.csv` 是詳細比較，`selected_models.json` 是最佳候選權重與 SHA256 清單。2026-12-11 checkpoint 已將指定實驗的小型報告、JSON／CSV／log 納入 Git 收錄範圍，權重與圖庫預覽仍忽略；實際推送由使用者執行。該訓練階段未評估保留 test 或部署遠端系統，後續狀態見下段。
+
+後續更新（2026-12-11）：已由 `python -m training.final_evaluation` 對鎖定的三組新模型各評估一次 test，期中 stage2 沿用既有紀錄；見[最終比較與互補模型交付](runs/final_20261209/final_test/REPORT.md)。PCGrad 主模型與 joint 第二意見在 test 之前依 val 鎖定；不可依 test 排名回頭改選。`final_test/selection_lock.json` 保存規則與指紋，`validation_complementarity.json` 保存錯誤補救／傷害統計。要重看報告可用 `python -m training.final_evaluation --report-only`，不再執行推論；正常評估命令遇到既有輸出即拒絕重跑。網站、遠端部署尚未變更。
+
+同日另完成 [CV 定位 pilot](../vision/README.md)：程式位於 `vision/`，輸出位於 `runs/detector_pilot_20261211/`，使用原始 train 圖，不是新的分類訓練或重跑分類 test。來源圖片、標籤、固定切分及既有分類權重保留；實際新增依賴、權重大小與可清理檔案見該次 REPORT.md／delivery.json。

@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-11T07:52:39.425014+00:00",
+  "new_cpu_tests_passed": 7,
+  "data_and_checkpoint_fingerprints_unchanged": true,
+  "new_test_strategy_count": 3,
+  "predictions_per_strategy": 180,
+  "report_uses_original_test_counts": {
+    "waste": 176,
+    "residual": 108
+  },
+  "existing_baseline_reused": true,
+  "model_and_pair_selection_before_new_test": true,
+  "new_source_files": [
+    "training/final_evaluation.py",
+    "training/test_final_evaluation.py"
+  ],
+  "modified_documentation": [
+    "README.md",
+    "training/README.md",
+    "training/FINAL_EXPERIMENTS.md"
+  ],
+  "new_weights": [],
+  "new_images": [],
+  "deleted_existing_project_files": [],
+  "temporary_cleanup": [
+    "C:/Users/USER20~1/AppData/Local/Temp/tmpldeh_i4q (empty failed unit-test folder removed)"
+  ],
+  "prior_training_outputs_overwritten": false,
+  "environment": {
+    "python": "3.12.13 (main, Aug  7 2026, 02:26:41) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "cuda_build": "12.1",
+    "gpu": "NVIDIA GeForce GTX 1650, 4096 MiB, 537.58"
+  },
+  "evaluation_source_at_test_start": {
+    "training\\final_evaluation.py": "96d212197d60b6b4456ca0e2ee1399ea235b4fa0db5f472bdcb82746d04c9548",
+    "training\\model.py": "9377530d36be3ec3a376a22509b874bf085c93ef59e63b02586777c43cc39427",
+    "training\\engine.py": "889ac40f41b9c9eed3057c368d41f536f282ba2c37c8d1b0a80cfdab7f329372",
+    "training\\metrics.py": "a879d2a66ef8c472af4176c18b55ec0bf7ebc559906cd308e7a85441844c06dd",
+    "training\\final_experiments.py": "69b9f771cbd8e80085b37d7504311d3992fe310d5ab1b8e930d39e4f3c75a18a"
+  },
+  "delivery_source_sha256": {
+    "training/final_evaluation.py": "a9db7be2b469a8bb02b0dddce72f96d6c77606e484ebe7d77d8daddeb202f289",
+    "training/test_final_evaluation.py": "390863d8c9fa8277e79b9de5e6c8f30bb310eb924bac3bf8e1eea45ef7caab7d",
+    "README.md": "5e578947b831426c2a26a808231bbdf728c91cc3f0ad3d644a93cf03ed7fc045",
+    "training/README.md": "1a0032101e0c6494e648647aa26e4f7db433eb9d78eec842623b6900809a84f3",
+    "training/FINAL_EXPERIMENTS.md": "cb223a6a1d42654351dc1b242146f20adc7fea67ba61b3b392d2985fadf62275"
+  },
+  "after_test_source_change": "Added report-only CLI and corrected/expanded report wording; model inference and selection math unchanged; no test rerun"
+}

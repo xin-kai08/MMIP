@@ -1,0 +1,10 @@
+{
+  "stage": "stage1",
+  "best_checkpoint": "training\\runs\\experiment_v3\\stage1_best.pt",
+  "last_checkpoint": "training\\runs\\experiment_v3\\stage1_last.pt",
+  "best_validation_macro_f1": 0.9526117914259442,
+  "completed_epochs": 23,
+  "early_stopped": true,
+  "manifest_sha256": "39ba1b44ccf46c083d8f4e99efc7c3ee6bc5fcdecb55bc8d838f4e89dedfede8",
+  "config_sha256": "ecc2b5237e8296f93125296ed945e35058ec330d41e6742851d10bf5f54560e8"
+}

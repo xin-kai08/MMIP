@@ -1,0 +1,15 @@
+﻿image_path,origin,group_id,split,stage,waste_true,waste_predicted,waste_confidence,waste_valid,residual_true,residual_predicted,residual_confidence,residual_valid
+plastic_straws/Image_9.png,original,g_161cb635f788a3ca183d,val,,general,food_waste,0.2946872115135193,1,,liquid,0.2946872115135193,0
+plastic_straws/Image_12.png,original,g_7bb1be62fc8dd0661efb,val,,general,general,0.27662089467048645,1,,none,0.27662089467048645,0
+glass_beverage_bottles/Image_4.png,original,g_c60b0a4b0c5e1f84312a,val,,glass,general,0.32341665029525757,1,,none,0.32341665029525757,0
+glass_beverage_bottles/Image_5.png,original,g_b175cd2cbe54c4693bbd,val,,glass,other_recycling,0.3131936192512512,1,,not_assessable,0.3131936192512512,0
+food_waste/Image_4.png,original,g_50010b762b580faab743,val,,food_waste,general,0.321929395198822,1,,none,0.321929395198822,0
+food_waste/Image_10.png,original,g_feab4e31bfcc453a8a02,val,,food_waste,glass,0.35116174817085266,1,,food,0.35116174817085266,0
+cardboard_boxes/Image_9.png,original,g_8ad573bb0d64ba7f011d,val,,other_recycling,glass,0.3017145097255707,1,,food,0.3017145097255707,0
+cardboard_boxes/Image_10.png,original,g_b1ecafeadcc119097859,val,,other_recycling,glass,0.2815931439399719,1,,food,0.2815931439399719,0
+glass_beverage_bottles/Image_18.png,original,g_c8d6606f1159f85efad4,val,,glass,food_waste,0.28499919176101685,1,,liquid,0.28499919176101685,0
+glass_beverage_bottles/Image_25.png,original,g_d957894d615305268ea7,val,,glass,food_waste,0.2969735562801361,1,,liquid,0.2969735562801361,0
+plastic_food_containers/Image_5.png,original,g_62231cf0814a885be8ac,val,,other_recycling,general,0.3063085079193115,1,,none,0.3063085079193115,0
+plastic_food_containers/Image_25.png,original,g_4be654ea1def3db28a6c,val,,other_recycling,food_waste,0.30552855134010315,1,,liquid,0.30552855134010315,0
+glass_beverage_bottles/Image_14.png,original,g_af4f502ffa6452be84f9,val,,glass,food_waste,0.30351048707962036,1,,liquid,0.30351048707962036,0
+glass_beverage_bottles/Image_22.png,original,g_977976bcbc429e279109,val,,glass,food_waste,0.2900792360305786,1,,liquid,0.2900792360305786,0

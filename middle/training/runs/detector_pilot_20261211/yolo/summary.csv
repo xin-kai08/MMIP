@@ -1,0 +1,6 @@
+﻿folder,images,reference_cases,any_proposal_iou50,click_selected_iou50,click_crop_diagnostic_pass,no_detections
+glass_beverage_bottles,6,6,6,6,5,0
+paper_cups,6,6,6,6,4,0
+plastic_water_bottles,6,5,5,5,5,0
+plastic_food_containers,6,6,2,2,1,4
+styrofoam_food_containers,6,6,3,3,2,1
